@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-11-27T02:17:52.768Z",
-  "total_datasets": 640,
-  "total_records": 470946,
+  "generated": "2026-11-30T02:17:42.620Z",
+  "total_datasets": 641,
+  "total_records": 471366,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1482,6 +1482,33 @@
         "xlsx": {
           "name": "ja-honya-taisho_JA.xlsx",
           "size": 27672
+        }
+      }
+    },
+    {
+      "id": "ja-kono-manga-ga-sugoi-joi",
+      "name": "このマンガがすごい! 歴代ランキング上位作品（オトコ編・オンナ編）",
+      "category": "entertainment",
+      "record_count": 420,
+      "columns": [
+        "nendo",
+        "bumon",
+        "juni",
+        "title",
+        "sakusha",
+        "shuppansha"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/このマンガがすごい!",
+      "updated": "2026-11",
+      "size": 83185,
+      "files": {
+        "csv": {
+          "name": "ja-kono-manga-ga-sugoi-joi_JA.csv",
+          "size": 34872
+        },
+        "xlsx": {
+          "name": "ja-kono-manga-ga-sugoi-joi_JA.xlsx",
+          "size": 26086
         }
       }
     },
