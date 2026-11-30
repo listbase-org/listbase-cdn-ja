@@ -1,0 +1,277 @@
+{
+  "id": "ja-kunimochi-daimyo",
+  "name": "国持大名（国主・国持）一覧",
+  "title": "国持大名（国主・国持）一覧",
+  "description": "江戸時代の国主（国持大名）の家名・領国・城地・石高・江戸城での伺候席・初官・極官の一覧。",
+  "category": "history",
+  "source": "https://ja.wikipedia.org/wiki/国主",
+  "source_url": "https://ja.wikipedia.org/wiki/国主",
+  "updated": "2026-11",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "kamei",
+      "label": "Kamei",
+      "type": "string"
+    },
+    {
+      "key": "ryogoku",
+      "label": "Ryogoku",
+      "type": "string"
+    },
+    {
+      "key": "jochi",
+      "label": "Jochi",
+      "type": "string"
+    },
+    {
+      "key": "kokudaka",
+      "label": "Kokudaka",
+      "type": "string"
+    },
+    {
+      "key": "shikoseki",
+      "label": "Shikoseki",
+      "type": "string"
+    },
+    {
+      "key": "shokan",
+      "label": "Shokan",
+      "type": "string"
+    },
+    {
+      "key": "kyokkan",
+      "label": "Kyokkan",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kamei": "松平加賀守 前田家",
+      "ryogoku": "加賀・能登・越中",
+      "jochi": "金沢",
+      "kokudaka": "102万5,000石",
+      "shikoseki": "大廊下-下",
+      "shokan": "正四位 下 権少将",
+      "kyokkan": "従三位"
+    },
+    {
+      "kamei": "松平薩摩守（大隅守） 島津家",
+      "ryogoku": "薩摩・大隅・日向",
+      "jochi": "鹿児島",
+      "kokudaka": "72万石",
+      "shikoseki": "大広間",
+      "shokan": "従四位 下 侍従",
+      "kyokkan": "従四位上権中将"
+    },
+    {
+      "kamei": "松平大膳大夫 毛利家",
+      "ryogoku": "長門・周防",
+      "jochi": "萩",
+      "kokudaka": "36万9,000石（関ヶ原後は29万石、江戸初期に高直し）",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平相模守 因幡池田家",
+      "ryogoku": "因幡・伯耆",
+      "jochi": "鳥取",
+      "kokudaka": "32万5,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平阿波守 蜂須賀家",
+      "ryogoku": "阿波・淡路",
+      "jochi": "徳島",
+      "kokudaka": "25万7,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平筑前守 黒田家",
+      "ryogoku": "筑前",
+      "jochi": "福岡",
+      "kokudaka": "47万3,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平安芸守 浅野家",
+      "ryogoku": "安芸",
+      "jochi": "広島",
+      "kokudaka": "42万6,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平備前守 備前池田家",
+      "ryogoku": "備前",
+      "jochi": "岡山",
+      "kokudaka": "31万5,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平土佐守 山内家",
+      "ryogoku": "土佐",
+      "jochi": "高知",
+      "kokudaka": "24万2,000石（関ケ原後は9.8万石、江戸初期に高直し）",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "宗対馬守 宗家",
+      "ryogoku": "対馬",
+      "jochi": "府中 (厳原)",
+      "kokudaka": "10万石格",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平陸奥守 伊達家",
+      "ryogoku": "陸奥",
+      "jochi": "仙台",
+      "kokudaka": "62万石→1869年に28万石に減封",
+      "shikoseki": "大広間",
+      "shokan": "従四位下侍従",
+      "kyokkan": "従四位上権中将"
+    },
+    {
+      "kamei": "細川越中守 細川家",
+      "ryogoku": "肥後",
+      "jochi": "熊本",
+      "kokudaka": "54万石（支藩含）",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平信濃守 鍋島家",
+      "ryogoku": "肥前",
+      "jochi": "佐賀",
+      "kokudaka": "35万7,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "藤堂和泉守 藤堂家",
+      "ryogoku": "伊勢・伊賀",
+      "jochi": "津",
+      "kokudaka": "32万3,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "有馬中務大輔 有馬家",
+      "ryogoku": "筑後",
+      "jochi": "久留米",
+      "kokudaka": "21万8,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "佐竹右京大夫 佐竹家",
+      "ryogoku": "出羽",
+      "jochi": "秋田",
+      "kokudaka": "20万5,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "上杉民部大輔 上杉家",
+      "ryogoku": "出羽",
+      "jochi": "米沢",
+      "kokudaka": "30万石（1664年に15万石に減封、1866年に18万7千石に加増、1869年に14万7千石に減封）",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平甲斐守 柳沢家",
+      "ryogoku": "大和郡山",
+      "jochi": "郡山",
+      "kokudaka": "15万1,200石",
+      "shikoseki": "帝鑑間",
+      "shokan": "五位",
+      "kyokkan": "従四位下侍従"
+    },
+    {
+      "kamei": "松平兵部大輔 福井松平家",
+      "ryogoku": "越前",
+      "jochi": "福井",
+      "kokudaka": "50万石（1686年に25万石、1721年に30万石、1818年に32万石に加増）",
+      "shikoseki": "大廊下-下",
+      "shokan": "四品",
+      "kyokkan": "従四位下権中将"
+    },
+    {
+      "kamei": "松平出羽守 雲州松平家",
+      "ryogoku": "出雲",
+      "jochi": "松江",
+      "kokudaka": "18万6,000石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "松平越後守 津山松平家",
+      "ryogoku": "美作",
+      "jochi": "津山",
+      "kokudaka": "10万石",
+      "shikoseki": "大廊下-下",
+      "shokan": "四品",
+      "kyokkan": "従四位下権中将"
+    },
+    {
+      "kamei": "伊達遠江守 宇和島伊達家",
+      "ryogoku": "伊予",
+      "jochi": "宇和島",
+      "kokudaka": "10万石",
+      "shikoseki": "大広間",
+      "shokan": "四品",
+      "kyokkan": "従四位下権少将"
+    },
+    {
+      "kamei": "立花左近将監 立花家",
+      "ryogoku": "筑後",
+      "jochi": "柳河",
+      "kokudaka": "10万9,000石",
+      "shikoseki": "柳間→大広間",
+      "shokan": "五位",
+      "kyokkan": "従四位下侍従"
+    },
+    {
+      "kamei": "丹羽左京大夫 児玉丹羽家",
+      "ryogoku": "陸奥",
+      "jochi": "二本松",
+      "kokudaka": "10万3,000石",
+      "shikoseki": "柳間→大広間",
+      "shokan": "五位",
+      "kyokkan": "従四位下侍従"
+    }
+  ],
+  "meta": {
+    "title": "国持大名（国主・国持）一覧 - Free Download",
+    "description": "江戸時代の国主（国持大名）の家名・領国・城地・石高・江戸城での伺候席・初官・極官の一覧。 Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "国持大名（国主・国持）一覧 | ListBase",
+    "seo_description": "Download 国持大名（国主・国持）一覧 — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/国主"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-11-30T02:17:42.620Z",
-  "total_datasets": 641,
-  "total_records": 471366,
+  "generated": "2026-11-30T02:17:54.118Z",
+  "total_datasets": 642,
+  "total_records": 471390,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -7543,6 +7543,34 @@
         "xlsx": {
           "name": "ja-kofun-ichiran_JA.xlsx",
           "size": 40473
+        }
+      }
+    },
+    {
+      "id": "ja-kunimochi-daimyo",
+      "name": "国持大名（国主・国持）一覧",
+      "category": "history",
+      "record_count": 24,
+      "columns": [
+        "kamei",
+        "ryogoku",
+        "jochi",
+        "kokudaka",
+        "shikoseki",
+        "shokan",
+        "kyokkan"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/国主",
+      "updated": "2026-11",
+      "size": 8161,
+      "files": {
+        "csv": {
+          "name": "ja-kunimochi-daimyo_JA.csv",
+          "size": 3159
+        },
+        "xlsx": {
+          "name": "ja-kunimochi-daimyo_JA.xlsx",
+          "size": 8613
         }
       }
     },
