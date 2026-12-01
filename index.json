@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-01T02:15:41.841Z",
-  "total_datasets": 643,
-  "total_records": 471421,
+  "generated": "2026-12-01T02:15:53.122Z",
+  "total_datasets": 644,
+  "total_records": 471468,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -16218,6 +16218,31 @@
         "xlsx": {
           "name": "ja-rekidai-kosei-rodo-daijin_JA.xlsx",
           "size": 8738
+        }
+      }
+    },
+    {
+      "id": "ja-rengo-kosei-soshiki",
+      "name": "連合（日本労働組合総連合会）の構成組織と組合員数",
+      "category": "society",
+      "record_count": 47,
+      "columns": [
+        "kumiai_mei",
+        "ryakusho",
+        "kumiaiin_su",
+        "sangyo"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本労働組合総連合会",
+      "updated": "2026-12",
+      "size": 10249,
+      "files": {
+        "csv": {
+          "name": "ja-rengo-kosei-soshiki_JA.csv",
+          "size": 3925
+        },
+        "xlsx": {
+          "name": "ja-rengo-kosei-soshiki_JA.xlsx",
+          "size": 9149
         }
       }
     },

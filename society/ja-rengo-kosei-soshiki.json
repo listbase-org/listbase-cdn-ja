@@ -1,0 +1,328 @@
+{
+  "id": "ja-rengo-kosei-soshiki",
+  "name": "連合（日本労働組合総連合会）の構成組織と組合員数",
+  "title": "連合（日本労働組合総連合会）の構成組織と組合員数",
+  "description": "日本最大の労働組合中央組織である連合（日本労働組合総連合会）に加盟する産業別労働組合（構成組織・友好参加組織）の一覧。組合名、略称、組合員数、産業・企業分野を収録（連合「構成組織の一覧」2026年8月時点の数値に基づく）。",
+  "category": "society",
+  "source": "https://ja.wikipedia.org/wiki/日本労働組合総連合会",
+  "source_url": "https://ja.wikipedia.org/wiki/日本労働組合総連合会",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "kumiai_mei",
+      "label": "Kumiai Mei",
+      "type": "string"
+    },
+    {
+      "key": "ryakusho",
+      "label": "Ryakusho",
+      "type": "string"
+    },
+    {
+      "key": "kumiaiin_su",
+      "label": "Kumiaiin Su",
+      "type": "number"
+    },
+    {
+      "key": "sangyo",
+      "label": "Sangyo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kumiai_mei": "全国繊維化学食品流通サービス一般労働組合同盟",
+      "ryakusho": "UAゼンセン",
+      "kumiaiin_su": 1939075,
+      "sangyo": "繊維、化学工業、流通、サービス等"
+    },
+    {
+      "kumiai_mei": "全日本自動車産業労働組合総連合会",
+      "ryakusho": "自動車総連",
+      "kumiaiin_su": 784183,
+      "sangyo": "輸送用機械"
+    },
+    {
+      "kumiai_mei": "全日本自治団体労働組合",
+      "ryakusho": "自治労",
+      "kumiaiin_su": 665269,
+      "sangyo": "地方公務"
+    },
+    {
+      "kumiai_mei": "全日本電機・電子・情報関連産業労働組合連合会",
+      "ryakusho": "電機連合",
+      "kumiaiin_su": 565178,
+      "sangyo": "電気機械"
+    },
+    {
+      "kumiai_mei": "JAM",
+      "ryakusho": "JAM",
+      "kumiaiin_su": 355270,
+      "sangyo": "機械"
+    },
+    {
+      "kumiai_mei": "日本基幹産業労働組合連合会",
+      "ryakusho": "基幹労連",
+      "kumiaiin_su": 272765,
+      "sangyo": "鉄鋼、非鉄金属、造船"
+    },
+    {
+      "kumiai_mei": "日本郵政グループ労働組合",
+      "ryakusho": "JP労組",
+      "kumiaiin_su": 209767,
+      "sangyo": "日本郵政"
+    },
+    {
+      "kumiai_mei": "全国生命保険労働組合連合会",
+      "ryakusho": "生保労連",
+      "kumiaiin_su": 206376,
+      "sangyo": "保険"
+    },
+    {
+      "kumiai_mei": "全国電力関連産業労働組合総連合",
+      "ryakusho": "電力総連",
+      "kumiaiin_su": 196262,
+      "sangyo": "電気業"
+    },
+    {
+      "kumiai_mei": "情報産業労働組合連合会",
+      "ryakusho": "情報労連",
+      "kumiaiin_su": 185806,
+      "sangyo": "情報通信"
+    },
+    {
+      "kumiai_mei": "日本教職員組合",
+      "ryakusho": "日教組",
+      "kumiaiin_su": 172703,
+      "sangyo": "教育"
+    },
+    {
+      "kumiai_mei": "日本化学エネルギー産業労働組合連合会",
+      "ryakusho": "JEC連合",
+      "kumiaiin_su": 141037,
+      "sangyo": "化学工業、鉱業"
+    },
+    {
+      "kumiai_mei": "日本食品関連産業労働組合総連合会",
+      "ryakusho": "フード連合",
+      "kumiaiin_su": 119901,
+      "sangyo": "食品"
+    },
+    {
+      "kumiai_mei": "全日本運輸産業労働組合連合会",
+      "ryakusho": "運輸労連",
+      "kumiaiin_su": 117998,
+      "sangyo": "運輸"
+    },
+    {
+      "kumiai_mei": "日本私鉄労働組合総連合会",
+      "ryakusho": "私鉄総連",
+      "kumiaiin_su": 107689,
+      "sangyo": "私営公共交通、自動車学校"
+    },
+    {
+      "kumiai_mei": "損害保険労働組合連合会",
+      "ryakusho": "損保労連",
+      "kumiaiin_su": 83640,
+      "sangyo": "保険"
+    },
+    {
+      "kumiai_mei": "日本鉄道労働組合連合会",
+      "ryakusho": "JR連合",
+      "kumiaiin_su": 77185,
+      "sangyo": "JR"
+    },
+    {
+      "kumiai_mei": "国公関連労働組合連合会",
+      "ryakusho": "国公連合",
+      "kumiaiin_su": 61741,
+      "sangyo": "国家公務"
+    },
+    {
+      "kumiai_mei": "航空連合",
+      "ryakusho": "航空連合",
+      "kumiaiin_su": 48350,
+      "sangyo": "航空運輸"
+    },
+    {
+      "kumiai_mei": "全日本海員組合",
+      "ryakusho": "海員組合",
+      "kumiaiin_su": 45000,
+      "sangyo": "水運"
+    },
+    {
+      "kumiai_mei": "全日本ゴム産業労働組合総連合",
+      "ryakusho": "ゴム連合",
+      "kumiaiin_su": 44421,
+      "sangyo": "ゴム"
+    },
+    {
+      "kumiai_mei": "全国交通運輸労働組合総連合",
+      "ryakusho": "交通労連",
+      "kumiaiin_su": 41505,
+      "sangyo": "運輸、私営公共交通"
+    },
+    {
+      "kumiai_mei": "サービス・ツーリズム産業労働組合連合会",
+      "ryakusho": "サービス連合",
+      "kumiaiin_su": 40564,
+      "sangyo": "旅行、宿泊"
+    },
+    {
+      "kumiai_mei": "医薬化粧品産業労働組合連合会",
+      "ryakusho": "薬粧連合",
+      "kumiaiin_su": 33581,
+      "sangyo": "製薬（友好参加組織）"
+    },
+    {
+      "kumiai_mei": "全日本電線関連産業労働組合連合会",
+      "ryakusho": "全電線",
+      "kumiaiin_su": 28101,
+      "sangyo": "電線"
+    },
+    {
+      "kumiai_mei": "日本紙パルプ紙加工産業労働組合連合会",
+      "ryakusho": "紙パ連合",
+      "kumiaiin_su": 23640,
+      "sangyo": "パルプ・紙"
+    },
+    {
+      "kumiai_mei": "全国ガス労働組合連合会",
+      "ryakusho": "全国ガス",
+      "kumiaiin_su": 22806,
+      "sangyo": "ガス"
+    },
+    {
+      "kumiai_mei": "印刷情報メディア産業労働組合連合会",
+      "ryakusho": "印刷労連",
+      "kumiaiin_su": 19567,
+      "sangyo": "印刷"
+    },
+    {
+      "kumiai_mei": "セラミックス産業労働組合連合会",
+      "ryakusho": "セラミックス連合",
+      "kumiaiin_su": 19516,
+      "sangyo": "窯業・土石"
+    },
+    {
+      "kumiai_mei": "全日本水道労働組合",
+      "ryakusho": "全水道",
+      "kumiaiin_su": 13056,
+      "sangyo": "公営水道・ガス"
+    },
+    {
+      "kumiai_mei": "全日本鉄道労働組合総連合会",
+      "ryakusho": "JR総連",
+      "kumiaiin_su": 12020,
+      "sangyo": "JR"
+    },
+    {
+      "kumiai_mei": "全国農林漁業団体職員労働組合連合",
+      "ryakusho": "全国農団労",
+      "kumiaiin_su": 10255,
+      "sangyo": "農林水産業協同組合"
+    },
+    {
+      "kumiai_mei": "メディア・広告・映画演劇労働組合連合会",
+      "ryakusho": "メディア労連",
+      "kumiaiin_su": 8864,
+      "sangyo": "放送、映画"
+    },
+    {
+      "kumiai_mei": "全国労働金庫労働組合連合会",
+      "ryakusho": "全労金",
+      "kumiaiin_su": 8864,
+      "sangyo": "労働金庫"
+    },
+    {
+      "kumiai_mei": "全国自動車交通労働組合連合会",
+      "ryakusho": "全自交労連",
+      "kumiaiin_su": 8647,
+      "sangyo": "道路旅客運送"
+    },
+    {
+      "kumiai_mei": "保健医療福祉労働組合協議会",
+      "ryakusho": "ヘルスケア労協",
+      "kumiaiin_su": 7041,
+      "sangyo": "医療、福祉"
+    },
+    {
+      "kumiai_mei": "日本高等学校教職員組合",
+      "ryakusho": "日高教",
+      "kumiaiin_su": 5622,
+      "sangyo": "教育（友好参加組織）"
+    },
+    {
+      "kumiai_mei": "全国労供事業労働組合連合会",
+      "ryakusho": "労供労連",
+      "kumiaiin_su": 4277,
+      "sangyo": "労働者供給事業"
+    },
+    {
+      "kumiai_mei": "全国労済労働組合連合会",
+      "ryakusho": "労済労連",
+      "kumiaiin_su": 4184,
+      "sangyo": "共済 事業"
+    },
+    {
+      "kumiai_mei": "全国コミュニティ・ユニオン連合会",
+      "ryakusho": "全国ユニオン",
+      "kumiaiin_su": 4146,
+      "sangyo": "一般"
+    },
+    {
+      "kumiai_mei": "全日本森林林業木材関連産業労働組合連合会",
+      "ryakusho": "森林労連",
+      "kumiaiin_su": 3818,
+      "sangyo": "林業、国有林野事業"
+    },
+    {
+      "kumiai_mei": "全印刷局労働組合",
+      "ryakusho": "全印刷",
+      "kumiaiin_su": 3668,
+      "sangyo": "国立印刷局"
+    },
+    {
+      "kumiai_mei": "全国自治団体労働組合連合",
+      "ryakusho": "自治労連",
+      "kumiaiin_su": 2291,
+      "sangyo": "地方公務"
+    },
+    {
+      "kumiai_mei": "全国競馬産業労働組合連合会",
+      "ryakusho": "全国競馬連合",
+      "kumiaiin_su": 1659,
+      "sangyo": "競馬"
+    },
+    {
+      "kumiai_mei": "全日本港湾運輸労働組合同盟",
+      "ryakusho": "港運同盟",
+      "kumiaiin_su": 1200,
+      "sangyo": "港湾"
+    },
+    {
+      "kumiai_mei": "JAスタッフズユニオン",
+      "ryakusho": "JA連合",
+      "kumiaiin_su": 1143,
+      "sangyo": "農協"
+    },
+    {
+      "kumiai_mei": "全造幣労働組合",
+      "ryakusho": "全造幣",
+      "kumiaiin_su": 738,
+      "sangyo": "造幣局"
+    }
+  ],
+  "meta": {
+    "title": "連合（日本労働組合総連合会）の構成組織と組合員数 - Free Download",
+    "description": "日本最大の労働組合中央組織である連合（日本労働組合総連合会）に加盟する産業別労働組合（構成組織・友好参加組織）の一覧。組合名、略称、組合員数、産業・企業分野を収録（連合「構成組織の一覧」2026年8月時点の数値に基づく）。 Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "連合（日本労働組合総連合会）の構成組織と組合員数 | ListBase",
+    "seo_description": "Download 連合（日本労働組合総連合会）の構成組織と組合員数 — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本労働組合総連合会"
+    ]
+  }
+}
