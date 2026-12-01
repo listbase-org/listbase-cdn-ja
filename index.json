@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-11-30T02:17:54.118Z",
-  "total_datasets": 642,
-  "total_records": 471390,
+  "generated": "2026-12-01T02:15:41.841Z",
+  "total_datasets": 643,
+  "total_records": 471421,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -7895,6 +7895,35 @@
         "xlsx": {
           "name": "ja-jukujikun_JA.xlsx",
           "size": 13260
+        }
+      }
+    },
+    {
+      "id": "ja-kotoshi-no-kanji",
+      "name": "今年の漢字 歴代一覧（1995年〜2025年）",
+      "category": "language",
+      "record_count": 31,
+      "columns": [
+        "nen",
+        "kanji",
+        "yomi",
+        "senko_riyu",
+        "hyosu",
+        "oubo_sosu",
+        "dai2i",
+        "dai3i"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/今年の漢字",
+      "updated": "2026-12",
+      "size": 21395,
+      "files": {
+        "csv": {
+          "name": "ja-kotoshi-no-kanji_JA.csv",
+          "size": 15009
+        },
+        "xlsx": {
+          "name": "ja-kotoshi-no-kanji_JA.xlsx",
+          "size": 14762
         }
       }
     },
