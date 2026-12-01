@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-01T02:15:53.122Z",
-  "total_datasets": 644,
-  "total_records": 471468,
+  "generated": "2026-12-01T02:16:02.894Z",
+  "total_datasets": 645,
+  "total_records": 471940,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -7989,6 +7989,33 @@
         "xlsx": {
           "name": "ja-romaji-hoshiki-hyoki-hikaku_JA.xlsx",
           "size": 7873
+        }
+      }
+    },
+    {
+      "id": "ja-shingo-ryukogo-taisho",
+      "name": "新語・流行語大賞 歴代受賞語一覧",
+      "category": "language",
+      "record_count": 472,
+      "columns": [
+        "kai",
+        "nendo",
+        "bumon",
+        "sho",
+        "jushogo",
+        "jushosha"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/新語・流行語大賞",
+      "updated": "2026-12",
+      "size": 100516,
+      "files": {
+        "csv": {
+          "name": "ja-shingo-ryukogo-taisho_JA.csv",
+          "size": 48950
+        },
+        "xlsx": {
+          "name": "ja-shingo-ryukogo-taisho_JA.xlsx",
+          "size": 34575
         }
       }
     },
