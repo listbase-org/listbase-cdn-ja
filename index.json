@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-01T02:16:02.894Z",
-  "total_datasets": 645,
-  "total_records": 471940,
+  "generated": "2026-12-02T02:23:46.848Z",
+  "total_datasets": 646,
+  "total_records": 472202,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1652,6 +1652,31 @@
         "xlsx": {
           "name": "ja-renzoku-terebi-shosetsu_JA.xlsx",
           "size": 22319
+        }
+      }
+    },
+    {
+      "id": "ja-seiyu-award-jushosha",
+      "name": "声優アワード 歴代主要部門受賞者一覧",
+      "category": "entertainment",
+      "record_count": 262,
+      "columns": [
+        "kai",
+        "nendo",
+        "bumon",
+        "jushosha"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/声優アワード",
+      "updated": "2026-12",
+      "size": 34388,
+      "files": {
+        "csv": {
+          "name": "ja-seiyu-award-jushosha_JA.csv",
+          "size": 13298
+        },
+        "xlsx": {
+          "name": "ja-seiyu-award-jushosha_JA.xlsx",
+          "size": 14360
         }
       }
     },
