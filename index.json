@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-02T02:23:46.848Z",
-  "total_datasets": 646,
-  "total_records": 472202,
+  "generated": "2026-12-02T02:23:58.331Z",
+  "total_datasets": 647,
+  "total_records": 472456,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2292,6 +2292,34 @@
         "xlsx": {
           "name": "ja-saitama-resona-bank-branches_JA.xlsx",
           "size": 13582
+        }
+      }
+    },
+    {
+      "id": "ja-shinyo-kinko-ichiran",
+      "name": "日本の信用金庫一覧（預金・貸出金・自己資本比率）",
+      "category": "finance",
+      "record_count": 254,
+      "columns": [
+        "name",
+        "head_office",
+        "branches",
+        "deposits_million_yen",
+        "loans_million_yen",
+        "capital_adequacy_ratio_pct",
+        "bank_code"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の信用金庫一覧",
+      "updated": "2026-12",
+      "size": 68145,
+      "files": {
+        "csv": {
+          "name": "ja-shinyo-kinko-ichiran_JA.csv",
+          "size": 21203
+        },
+        "xlsx": {
+          "name": "ja-shinyo-kinko-ichiran_JA.xlsx",
+          "size": 21514
         }
       }
     },

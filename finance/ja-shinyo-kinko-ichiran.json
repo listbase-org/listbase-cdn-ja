@@ -1,0 +1,2347 @@
+{
+  "id": "ja-shinyo-kinko-ichiran",
+  "name": "日本の信用金庫一覧（預金・貸出金・自己資本比率）",
+  "title": "日本の信用金庫一覧（預金・貸出金・自己資本比率）",
+  "description": "全国の信用金庫の本店所在地、店舗数、預金残高・貸出金残高（百万円）、自己資本比率（%）、金融機関コードの一覧（2025年3月末時点の数値、ウィキペディア日本語版より）。",
+  "category": "finance",
+  "source": "https://ja.wikipedia.org/wiki/日本の信用金庫一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の信用金庫一覧",
+  "updated": "2026-12",
+  "record_count": 254,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "head_office",
+      "label": "Head Office",
+      "type": "string"
+    },
+    {
+      "key": "branches",
+      "label": "Branches",
+      "type": "number"
+    },
+    {
+      "key": "deposits_million_yen",
+      "label": "Deposits Million Yen",
+      "type": "number"
+    },
+    {
+      "key": "loans_million_yen",
+      "label": "Loans Million Yen",
+      "type": "number"
+    },
+    {
+      "key": "capital_adequacy_ratio_pct",
+      "label": "Capital Adequacy Ratio Pct",
+      "type": "number"
+    },
+    {
+      "key": "bank_code",
+      "label": "Bank Code",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "北海道信用金庫",
+      "head_office": "北海道札幌市中央区",
+      "branches": 80,
+      "deposits_million_yen": 1170516,
+      "loans_million_yen": 648163,
+      "capital_adequacy_ratio_pct": 18.3,
+      "bank_code": "1001"
+    },
+    {
+      "name": "室蘭信用金庫",
+      "head_office": "北海道室蘭市",
+      "branches": 27,
+      "deposits_million_yen": 353252,
+      "loans_million_yen": 109003,
+      "capital_adequacy_ratio_pct": 27.68,
+      "bank_code": "1003"
+    },
+    {
+      "name": "空知信用金庫",
+      "head_office": "北海道岩見沢市",
+      "branches": 21,
+      "deposits_million_yen": 327858,
+      "loans_million_yen": 146836,
+      "capital_adequacy_ratio_pct": 16.71,
+      "bank_code": "1004"
+    },
+    {
+      "name": "苫小牧信用金庫",
+      "head_office": "北海道苫小牧市",
+      "branches": 29,
+      "deposits_million_yen": 517941,
+      "loans_million_yen": 259561,
+      "capital_adequacy_ratio_pct": 20.49,
+      "bank_code": "1006"
+    },
+    {
+      "name": "北門信用金庫",
+      "head_office": "北海道滝川市",
+      "branches": 23,
+      "deposits_million_yen": 291904,
+      "loans_million_yen": 120492,
+      "capital_adequacy_ratio_pct": 16.59,
+      "bank_code": "1008"
+    },
+    {
+      "name": "伊達信用金庫",
+      "head_office": "北海道伊達市",
+      "branches": 9,
+      "deposits_million_yen": 167983,
+      "loans_million_yen": 54630,
+      "capital_adequacy_ratio_pct": 12.8,
+      "bank_code": "1009"
+    },
+    {
+      "name": "北空知信用金庫",
+      "head_office": "北海道深川市",
+      "branches": 14,
+      "deposits_million_yen": 146710,
+      "loans_million_yen": 84927,
+      "capital_adequacy_ratio_pct": 12.64,
+      "bank_code": "1010"
+    },
+    {
+      "name": "日高信用金庫",
+      "head_office": "北海道浦河郡浦河町",
+      "branches": 8,
+      "deposits_million_yen": 155501,
+      "loans_million_yen": 90424,
+      "capital_adequacy_ratio_pct": 17.41,
+      "bank_code": "1011"
+    },
+    {
+      "name": "渡島信用金庫",
+      "head_office": "北海道茅部郡森町",
+      "branches": 11,
+      "deposits_million_yen": 214403,
+      "loans_million_yen": 152530,
+      "capital_adequacy_ratio_pct": 11.41,
+      "bank_code": "1013"
+    },
+    {
+      "name": "道南うみ街信用金庫",
+      "head_office": "北海道檜山郡江差町",
+      "branches": 20,
+      "deposits_million_yen": 304912,
+      "loans_million_yen": 117858,
+      "capital_adequacy_ratio_pct": 7.77,
+      "bank_code": "1014"
+    },
+    {
+      "name": "旭川信用金庫",
+      "head_office": "北海道旭川市",
+      "branches": 40,
+      "deposits_million_yen": 1012366,
+      "loans_million_yen": 352310,
+      "capital_adequacy_ratio_pct": 17.82,
+      "bank_code": "1020"
+    },
+    {
+      "name": "稚内信用金庫",
+      "head_office": "北海道稚内市",
+      "branches": 24,
+      "deposits_million_yen": 464435,
+      "loans_million_yen": 80227,
+      "capital_adequacy_ratio_pct": 61.86,
+      "bank_code": "1021"
+    },
+    {
+      "name": "留萌信用金庫",
+      "head_office": "北海道留萌市",
+      "branches": 16,
+      "deposits_million_yen": 259571,
+      "loans_million_yen": 133954,
+      "capital_adequacy_ratio_pct": 16.65,
+      "bank_code": "1022"
+    },
+    {
+      "name": "北星信用金庫",
+      "head_office": "北海道名寄市",
+      "branches": 22,
+      "deposits_million_yen": 307456,
+      "loans_million_yen": 126017,
+      "capital_adequacy_ratio_pct": 16.5,
+      "bank_code": "1024"
+    },
+    {
+      "name": "帯広信用金庫",
+      "head_office": "北海道帯広市",
+      "branches": 32,
+      "deposits_million_yen": 863453,
+      "loans_million_yen": 360556,
+      "capital_adequacy_ratio_pct": 15.4,
+      "bank_code": "1026"
+    },
+    {
+      "name": "釧路信用金庫",
+      "head_office": "北海道釧路市",
+      "branches": 18,
+      "deposits_million_yen": 262259,
+      "loans_million_yen": 125666,
+      "capital_adequacy_ratio_pct": 11.28,
+      "bank_code": "1027"
+    },
+    {
+      "name": "大地みらい信用金庫",
+      "head_office": "北海道根室市",
+      "branches": 24,
+      "deposits_million_yen": 423882,
+      "loans_million_yen": 128178,
+      "capital_adequacy_ratio_pct": 22.41,
+      "bank_code": "1028"
+    },
+    {
+      "name": "北見信用金庫",
+      "head_office": "北海道北見市",
+      "branches": 29,
+      "deposits_million_yen": 573748,
+      "loans_million_yen": 208174,
+      "capital_adequacy_ratio_pct": 15.42,
+      "bank_code": "1030"
+    },
+    {
+      "name": "網走信用金庫",
+      "head_office": "北海道網走市",
+      "branches": 19,
+      "deposits_million_yen": 305710,
+      "loans_million_yen": 106019,
+      "capital_adequacy_ratio_pct": 34.06,
+      "bank_code": "1031"
+    },
+    {
+      "name": "遠軽信用金庫",
+      "head_office": "北海道紋別郡遠軽町",
+      "branches": 24,
+      "deposits_million_yen": 386036,
+      "loans_million_yen": 186848,
+      "capital_adequacy_ratio_pct": 21.93,
+      "bank_code": "1033"
+    },
+    {
+      "name": "東奥信用金庫",
+      "head_office": "青森県弘前市",
+      "branches": 15,
+      "deposits_million_yen": 181649,
+      "loans_million_yen": 84778,
+      "capital_adequacy_ratio_pct": 14.45,
+      "bank_code": "1104"
+    },
+    {
+      "name": "青い森信用金庫",
+      "head_office": "青森県八戸市",
+      "branches": 37,
+      "deposits_million_yen": 630735,
+      "loans_million_yen": 233173,
+      "capital_adequacy_ratio_pct": 11.22,
+      "bank_code": "1105"
+    },
+    {
+      "name": "秋田信用金庫",
+      "head_office": "秋田県秋田市",
+      "branches": 16,
+      "deposits_million_yen": 142691,
+      "loans_million_yen": 82882,
+      "capital_adequacy_ratio_pct": 12.31,
+      "bank_code": "1120"
+    },
+    {
+      "name": "羽後信用金庫",
+      "head_office": "秋田県由利本荘市",
+      "branches": 35,
+      "deposits_million_yen": 148982,
+      "loans_million_yen": 71582,
+      "capital_adequacy_ratio_pct": 9.98,
+      "bank_code": "1123"
+    },
+    {
+      "name": "山形信用金庫",
+      "head_office": "山形県山形市",
+      "branches": 13,
+      "deposits_million_yen": 137503,
+      "loans_million_yen": 85671,
+      "capital_adequacy_ratio_pct": 11.93,
+      "bank_code": "1140"
+    },
+    {
+      "name": "米沢信用金庫",
+      "head_office": "山形県米沢市",
+      "branches": 13,
+      "deposits_million_yen": 163045,
+      "loans_million_yen": 67147,
+      "capital_adequacy_ratio_pct": 18.17,
+      "bank_code": "1141"
+    },
+    {
+      "name": "鶴岡信用金庫",
+      "head_office": "山形県鶴岡市",
+      "branches": 13,
+      "deposits_million_yen": 205667,
+      "loans_million_yen": 80494,
+      "capital_adequacy_ratio_pct": 22.12,
+      "bank_code": "1142"
+    },
+    {
+      "name": "新庄信用金庫",
+      "head_office": "山形県新庄市",
+      "branches": 8,
+      "deposits_million_yen": 76926,
+      "loans_million_yen": 43226,
+      "capital_adequacy_ratio_pct": 14.7,
+      "bank_code": "1143"
+    },
+    {
+      "name": "盛岡信用金庫",
+      "head_office": "岩手県盛岡市",
+      "branches": 23,
+      "deposits_million_yen": 263430,
+      "loans_million_yen": 127912,
+      "capital_adequacy_ratio_pct": 9.2,
+      "bank_code": "1150"
+    },
+    {
+      "name": "宮古信用金庫",
+      "head_office": "岩手県宮古市",
+      "branches": 6,
+      "deposits_million_yen": 63842,
+      "loans_million_yen": 25204,
+      "capital_adequacy_ratio_pct": 51.99,
+      "bank_code": "1152"
+    },
+    {
+      "name": "一関信用金庫",
+      "head_office": "岩手県一関市",
+      "branches": 16,
+      "deposits_million_yen": 239242,
+      "loans_million_yen": 94221,
+      "capital_adequacy_ratio_pct": 11.34,
+      "bank_code": "1153"
+    },
+    {
+      "name": "北上信用金庫",
+      "head_office": "岩手県北上市",
+      "branches": 9,
+      "deposits_million_yen": 102390,
+      "loans_million_yen": 50451,
+      "capital_adequacy_ratio_pct": 13.82,
+      "bank_code": "1154"
+    },
+    {
+      "name": "花巻信用金庫",
+      "head_office": "岩手県花巻市",
+      "branches": 9,
+      "deposits_million_yen": 94283,
+      "loans_million_yen": 38336,
+      "capital_adequacy_ratio_pct": 20.64,
+      "bank_code": "1155"
+    },
+    {
+      "name": "水沢信用金庫",
+      "head_office": "岩手県奥州市",
+      "branches": 11,
+      "deposits_million_yen": 140908,
+      "loans_million_yen": 48404,
+      "capital_adequacy_ratio_pct": 13.61,
+      "bank_code": "1156"
+    },
+    {
+      "name": "杜の都信用金庫",
+      "head_office": "宮城県仙台市青葉区",
+      "branches": 26,
+      "deposits_million_yen": 609830,
+      "loans_million_yen": 392855,
+      "capital_adequacy_ratio_pct": 11.55,
+      "bank_code": "1170"
+    },
+    {
+      "name": "宮城第一信用金庫",
+      "head_office": "宮城県仙台市青葉区",
+      "branches": 13,
+      "deposits_million_yen": 125042,
+      "loans_million_yen": 81811,
+      "capital_adequacy_ratio_pct": 8.49,
+      "bank_code": "1171"
+    },
+    {
+      "name": "石巻信用金庫",
+      "head_office": "宮城県石巻市",
+      "branches": 13,
+      "deposits_million_yen": 183142,
+      "loans_million_yen": 83488,
+      "capital_adequacy_ratio_pct": 31.74,
+      "bank_code": "1172"
+    },
+    {
+      "name": "仙南信用金庫",
+      "head_office": "宮城県白石市",
+      "branches": 16,
+      "deposits_million_yen": 221542,
+      "loans_million_yen": 124459,
+      "capital_adequacy_ratio_pct": 11.48,
+      "bank_code": "1174"
+    },
+    {
+      "name": "気仙沼信用金庫",
+      "head_office": "宮城県気仙沼市",
+      "branches": 11,
+      "deposits_million_yen": 131970,
+      "loans_million_yen": 50383,
+      "capital_adequacy_ratio_pct": 32.07,
+      "bank_code": "1175"
+    },
+    {
+      "name": "会津信用金庫",
+      "head_office": "福島県会津若松市",
+      "branches": 18,
+      "deposits_million_yen": 216538,
+      "loans_million_yen": 104620,
+      "capital_adequacy_ratio_pct": 20.62,
+      "bank_code": "1181"
+    },
+    {
+      "name": "郡山信用金庫",
+      "head_office": "福島県郡山市",
+      "branches": 19,
+      "deposits_million_yen": 233326,
+      "loans_million_yen": 114024,
+      "capital_adequacy_ratio_pct": 16.55,
+      "bank_code": "1182"
+    },
+    {
+      "name": "白河信用金庫",
+      "head_office": "福島県白河市",
+      "branches": 16,
+      "deposits_million_yen": 245755,
+      "loans_million_yen": 103460,
+      "capital_adequacy_ratio_pct": 20.04,
+      "bank_code": "1184"
+    },
+    {
+      "name": "須賀川信用金庫",
+      "head_office": "福島県須賀川市",
+      "branches": 14,
+      "deposits_million_yen": 239464,
+      "loans_million_yen": 110361,
+      "capital_adequacy_ratio_pct": 12.6,
+      "bank_code": "1185"
+    },
+    {
+      "name": "ひまわり信用金庫",
+      "head_office": "福島県いわき市",
+      "branches": 17,
+      "deposits_million_yen": 254454,
+      "loans_million_yen": 94836,
+      "capital_adequacy_ratio_pct": 10.48,
+      "bank_code": "1186"
+    },
+    {
+      "name": "あぶくま信用金庫",
+      "head_office": "福島県南相馬市",
+      "branches": 16,
+      "deposits_million_yen": 312593,
+      "loans_million_yen": 101620,
+      "capital_adequacy_ratio_pct": 35.63,
+      "bank_code": "1188"
+    },
+    {
+      "name": "二本松信用金庫",
+      "head_office": "福島県二本松市",
+      "branches": 7,
+      "deposits_million_yen": 140843,
+      "loans_million_yen": 65044,
+      "capital_adequacy_ratio_pct": 14.19,
+      "bank_code": "1189"
+    },
+    {
+      "name": "福島信用金庫",
+      "head_office": "福島県福島市",
+      "branches": 24,
+      "deposits_million_yen": 449512,
+      "loans_million_yen": 192693,
+      "capital_adequacy_ratio_pct": 15.45,
+      "bank_code": "1190"
+    },
+    {
+      "name": "高崎信用金庫",
+      "head_office": "群馬県高崎市",
+      "branches": 29,
+      "deposits_million_yen": 526134,
+      "loans_million_yen": 213803,
+      "capital_adequacy_ratio_pct": 11.42,
+      "bank_code": "1203"
+    },
+    {
+      "name": "桐生信用金庫",
+      "head_office": "群馬県桐生市",
+      "branches": 33,
+      "deposits_million_yen": 566571,
+      "loans_million_yen": 314811,
+      "capital_adequacy_ratio_pct": 10.03,
+      "bank_code": "1204"
+    },
+    {
+      "name": "アイオー信用金庫",
+      "head_office": "群馬県伊勢崎市",
+      "branches": 20,
+      "deposits_million_yen": 322386,
+      "loans_million_yen": 169870,
+      "capital_adequacy_ratio_pct": 11.56,
+      "bank_code": "1206"
+    },
+    {
+      "name": "利根郡信用金庫",
+      "head_office": "群馬県沼田市",
+      "branches": 16,
+      "deposits_million_yen": 184619,
+      "loans_million_yen": 83140,
+      "capital_adequacy_ratio_pct": 9.54,
+      "bank_code": "1208"
+    },
+    {
+      "name": "館林信用金庫",
+      "head_office": "群馬県館林市",
+      "branches": 10,
+      "deposits_million_yen": 137207,
+      "loans_million_yen": 64915,
+      "capital_adequacy_ratio_pct": 13.66,
+      "bank_code": "1209"
+    },
+    {
+      "name": "北群馬信用金庫",
+      "head_office": "群馬県渋川市",
+      "branches": 12,
+      "deposits_million_yen": 175486,
+      "loans_million_yen": 110526,
+      "capital_adequacy_ratio_pct": 12.06,
+      "bank_code": "1210"
+    },
+    {
+      "name": "しののめ信用金庫",
+      "head_office": "群馬県富岡市",
+      "branches": 52,
+      "deposits_million_yen": 1046415,
+      "loans_million_yen": 428288,
+      "capital_adequacy_ratio_pct": 8.5,
+      "bank_code": "1211"
+    },
+    {
+      "name": "足利小山信用金庫",
+      "head_office": "栃木県足利市",
+      "branches": 32,
+      "deposits_million_yen": 326191,
+      "loans_million_yen": 147077,
+      "capital_adequacy_ratio_pct": 10.82,
+      "bank_code": "1221"
+    },
+    {
+      "name": "栃木信用金庫",
+      "head_office": "栃木県栃木市",
+      "branches": 15,
+      "deposits_million_yen": 277604,
+      "loans_million_yen": 136581,
+      "capital_adequacy_ratio_pct": 5.87,
+      "bank_code": "1222"
+    },
+    {
+      "name": "鹿沼相互信用金庫",
+      "head_office": "栃木県鹿沼市",
+      "branches": 12,
+      "deposits_million_yen": 225996,
+      "loans_million_yen": 106689,
+      "capital_adequacy_ratio_pct": 9.44,
+      "bank_code": "1223"
+    },
+    {
+      "name": "佐野信用金庫",
+      "head_office": "栃木県佐野市",
+      "branches": 8,
+      "deposits_million_yen": 122846,
+      "loans_million_yen": 55645,
+      "capital_adequacy_ratio_pct": 10.73,
+      "bank_code": "1224"
+    },
+    {
+      "name": "大田原信用金庫",
+      "head_office": "栃木県大田原市",
+      "branches": 8,
+      "deposits_million_yen": 133662,
+      "loans_million_yen": 83580,
+      "capital_adequacy_ratio_pct": 13.42,
+      "bank_code": "1225"
+    },
+    {
+      "name": "烏山信用金庫",
+      "head_office": "栃木県那須烏山市",
+      "branches": 11,
+      "deposits_million_yen": 193383,
+      "loans_million_yen": 78030,
+      "capital_adequacy_ratio_pct": 11.86,
+      "bank_code": "1227"
+    },
+    {
+      "name": "水戸信用金庫",
+      "head_office": "茨城県水戸市",
+      "branches": 66,
+      "deposits_million_yen": 1146073,
+      "loans_million_yen": 486314,
+      "capital_adequacy_ratio_pct": 9.45,
+      "bank_code": "1240"
+    },
+    {
+      "name": "結城信用金庫",
+      "head_office": "茨城県結城市",
+      "branches": 24,
+      "deposits_million_yen": 408988,
+      "loans_million_yen": 136823,
+      "capital_adequacy_ratio_pct": 14.14,
+      "bank_code": "1242"
+    },
+    {
+      "name": "埼玉縣信用金庫",
+      "head_office": "埼玉県熊谷市",
+      "branches": 97,
+      "deposits_million_yen": 3226191,
+      "loans_million_yen": 1917842,
+      "capital_adequacy_ratio_pct": 9.07,
+      "bank_code": "1250"
+    },
+    {
+      "name": "川口信用金庫",
+      "head_office": "埼玉県川口市",
+      "branches": 45,
+      "deposits_million_yen": 998507,
+      "loans_million_yen": 563612,
+      "capital_adequacy_ratio_pct": 11.83,
+      "bank_code": "1251"
+    },
+    {
+      "name": "青木信用金庫",
+      "head_office": "埼玉県川口市",
+      "branches": 37,
+      "deposits_million_yen": 794903,
+      "loans_million_yen": 417718,
+      "capital_adequacy_ratio_pct": 9.89,
+      "bank_code": "1252"
+    },
+    {
+      "name": "飯能信用金庫",
+      "head_office": "埼玉県飯能市",
+      "branches": 48,
+      "deposits_million_yen": 1417109,
+      "loans_million_yen": 688984,
+      "capital_adequacy_ratio_pct": 15.02,
+      "bank_code": "1253"
+    },
+    {
+      "name": "千葉信用金庫",
+      "head_office": "千葉県千葉市中央区",
+      "branches": 49,
+      "deposits_million_yen": 1132277,
+      "loans_million_yen": 611616,
+      "capital_adequacy_ratio_pct": 7.93,
+      "bank_code": "1260"
+    },
+    {
+      "name": "銚子信用金庫",
+      "head_office": "千葉県銚子市",
+      "branches": 28,
+      "deposits_million_yen": 517536,
+      "loans_million_yen": 167281,
+      "capital_adequacy_ratio_pct": 12.57,
+      "bank_code": "1261"
+    },
+    {
+      "name": "東京ベイ信用金庫",
+      "head_office": "千葉県市川市",
+      "branches": 27,
+      "deposits_million_yen": 584459,
+      "loans_million_yen": 366041,
+      "capital_adequacy_ratio_pct": 11.65,
+      "bank_code": "1262"
+    },
+    {
+      "name": "館山信用金庫",
+      "head_office": "千葉県館山市",
+      "branches": 13,
+      "deposits_million_yen": 154937,
+      "loans_million_yen": 91272,
+      "capital_adequacy_ratio_pct": 16.59,
+      "bank_code": "1264"
+    },
+    {
+      "name": "佐原信用金庫",
+      "head_office": "千葉県香取市",
+      "branches": 16,
+      "deposits_million_yen": 236000,
+      "loans_million_yen": 101557,
+      "capital_adequacy_ratio_pct": 12.08,
+      "bank_code": "1267"
+    },
+    {
+      "name": "朝日信用金庫",
+      "head_office": "東京都台東区",
+      "branches": 64,
+      "deposits_million_yen": 2181660,
+      "loans_million_yen": 1470919,
+      "capital_adequacy_ratio_pct": 9.82,
+      "bank_code": "1303"
+    },
+    {
+      "name": "興産信用金庫",
+      "head_office": "東京都千代田区",
+      "branches": 18,
+      "deposits_million_yen": 398054,
+      "loans_million_yen": 250587,
+      "capital_adequacy_ratio_pct": 11.65,
+      "bank_code": "1305"
+    },
+    {
+      "name": "さわやか信用金庫",
+      "head_office": "東京都港区",
+      "branches": 63,
+      "deposits_million_yen": 1544024,
+      "loans_million_yen": 919227,
+      "capital_adequacy_ratio_pct": 9.74,
+      "bank_code": "1310"
+    },
+    {
+      "name": "東京シティ信用金庫",
+      "head_office": "東京都中央区",
+      "branches": 30,
+      "deposits_million_yen": 856914,
+      "loans_million_yen": 618053,
+      "capital_adequacy_ratio_pct": 9.59,
+      "bank_code": "1311"
+    },
+    {
+      "name": "芝信用金庫",
+      "head_office": "東京都港区",
+      "branches": 49,
+      "deposits_million_yen": 1113034,
+      "loans_million_yen": 584691,
+      "capital_adequacy_ratio_pct": 13.87,
+      "bank_code": "1319"
+    },
+    {
+      "name": "東京東信用金庫",
+      "head_office": "東京都墨田区",
+      "branches": 74,
+      "deposits_million_yen": 2082514,
+      "loans_million_yen": 1151020,
+      "capital_adequacy_ratio_pct": 11.58,
+      "bank_code": "1320"
+    },
+    {
+      "name": "東榮信用金庫",
+      "head_office": "東京都葛飾区",
+      "branches": 10,
+      "deposits_million_yen": 138011,
+      "loans_million_yen": 67096,
+      "capital_adequacy_ratio_pct": 14.69,
+      "bank_code": "1321"
+    },
+    {
+      "name": "亀有信用金庫",
+      "head_office": "東京都葛飾区",
+      "branches": 23,
+      "deposits_million_yen": 640032,
+      "loans_million_yen": 283241,
+      "capital_adequacy_ratio_pct": 15.99,
+      "bank_code": "1323"
+    },
+    {
+      "name": "小松川信用金庫",
+      "head_office": "東京都江戸川区",
+      "branches": 10,
+      "deposits_million_yen": 159379,
+      "loans_million_yen": 97347,
+      "capital_adequacy_ratio_pct": 11.09,
+      "bank_code": "1326"
+    },
+    {
+      "name": "足立成和信用金庫",
+      "head_office": "東京都足立区",
+      "branches": 23,
+      "deposits_million_yen": 588524,
+      "loans_million_yen": 300980,
+      "capital_adequacy_ratio_pct": 11.68,
+      "bank_code": "1327"
+    },
+    {
+      "name": "東京三協信用金庫",
+      "head_office": "東京都新宿区",
+      "branches": 12,
+      "deposits_million_yen": 189994,
+      "loans_million_yen": 109183,
+      "capital_adequacy_ratio_pct": 9.95,
+      "bank_code": "1333"
+    },
+    {
+      "name": "西京信用金庫",
+      "head_office": "東京都新宿区",
+      "branches": 27,
+      "deposits_million_yen": 670428,
+      "loans_million_yen": 381025,
+      "capital_adequacy_ratio_pct": 15.14,
+      "bank_code": "1336"
+    },
+    {
+      "name": "西武信用金庫",
+      "head_office": "東京都中野区",
+      "branches": 76,
+      "deposits_million_yen": 2195323,
+      "loans_million_yen": 1495427,
+      "capital_adequacy_ratio_pct": 13.87,
+      "bank_code": "1341"
+    },
+    {
+      "name": "城南信用金庫",
+      "head_office": "東京都品川区",
+      "branches": 86,
+      "deposits_million_yen": 4023797,
+      "loans_million_yen": 2354542,
+      "capital_adequacy_ratio_pct": 11.09,
+      "bank_code": "1344"
+    },
+    {
+      "name": "昭和信用金庫",
+      "head_office": "東京都世田谷区",
+      "branches": 19,
+      "deposits_million_yen": 469991,
+      "loans_million_yen": 220418,
+      "capital_adequacy_ratio_pct": 11.85,
+      "bank_code": "1345"
+    },
+    {
+      "name": "目黒信用金庫",
+      "head_office": "東京都目黒区",
+      "branches": 11,
+      "deposits_million_yen": 193185,
+      "loans_million_yen": 105212,
+      "capital_adequacy_ratio_pct": 15.23,
+      "bank_code": "1346"
+    },
+    {
+      "name": "世田谷信用金庫",
+      "head_office": "東京都世田谷区",
+      "branches": 14,
+      "deposits_million_yen": 266148,
+      "loans_million_yen": 152276,
+      "capital_adequacy_ratio_pct": 8.5,
+      "bank_code": "1348"
+    },
+    {
+      "name": "東京信用金庫",
+      "head_office": "東京都豊島区",
+      "branches": 30,
+      "deposits_million_yen": 1229001,
+      "loans_million_yen": 771928,
+      "capital_adequacy_ratio_pct": 11.18,
+      "bank_code": "1349"
+    },
+    {
+      "name": "城北信用金庫",
+      "head_office": "東京都荒川区",
+      "branches": 89,
+      "deposits_million_yen": 2657088,
+      "loans_million_yen": 1309487,
+      "capital_adequacy_ratio_pct": 8.13,
+      "bank_code": "1351"
+    },
+    {
+      "name": "瀧野川信用金庫",
+      "head_office": "東京都北区",
+      "branches": 24,
+      "deposits_million_yen": 688194,
+      "loans_million_yen": 367245,
+      "capital_adequacy_ratio_pct": 8.67,
+      "bank_code": "1352"
+    },
+    {
+      "name": "巣鴨信用金庫",
+      "head_office": "東京都豊島区",
+      "branches": 41,
+      "deposits_million_yen": 2008768,
+      "loans_million_yen": 948712,
+      "capital_adequacy_ratio_pct": 10.95,
+      "bank_code": "1356"
+    },
+    {
+      "name": "青梅信用金庫",
+      "head_office": "東京都青梅市",
+      "branches": 36,
+      "deposits_million_yen": 918238,
+      "loans_million_yen": 532244,
+      "capital_adequacy_ratio_pct": 13.2,
+      "bank_code": "1358"
+    },
+    {
+      "name": "多摩信用金庫",
+      "head_office": "東京都立川市",
+      "branches": 81,
+      "deposits_million_yen": 3274207,
+      "loans_million_yen": 1196725,
+      "capital_adequacy_ratio_pct": 8.65,
+      "bank_code": "1360"
+    },
+    {
+      "name": "横浜信用金庫",
+      "head_office": "神奈川県横浜市中区",
+      "branches": 61,
+      "deposits_million_yen": 2070383,
+      "loans_million_yen": 1193007,
+      "capital_adequacy_ratio_pct": 11.09,
+      "bank_code": "1280"
+    },
+    {
+      "name": "かながわ信用金庫",
+      "head_office": "神奈川県横須賀市",
+      "branches": 50,
+      "deposits_million_yen": 1400812,
+      "loans_million_yen": 709233,
+      "capital_adequacy_ratio_pct": 7.08,
+      "bank_code": "1281"
+    },
+    {
+      "name": "湘南信用金庫",
+      "head_office": "神奈川県横須賀市",
+      "branches": 47,
+      "deposits_million_yen": 1326848,
+      "loans_million_yen": 773957,
+      "capital_adequacy_ratio_pct": 6.54,
+      "bank_code": "1282"
+    },
+    {
+      "name": "川崎信用金庫",
+      "head_office": "神奈川県川崎市川崎区",
+      "branches": 56,
+      "deposits_million_yen": 2379564,
+      "loans_million_yen": 1456111,
+      "capital_adequacy_ratio_pct": 13.49,
+      "bank_code": "1283"
+    },
+    {
+      "name": "平塚信用金庫",
+      "head_office": "神奈川県平塚市",
+      "branches": 24,
+      "deposits_million_yen": 606027,
+      "loans_million_yen": 261446,
+      "capital_adequacy_ratio_pct": 10.58,
+      "bank_code": "1286"
+    },
+    {
+      "name": "さがみ信用金庫",
+      "head_office": "神奈川県小田原市",
+      "branches": 33,
+      "deposits_million_yen": 879881,
+      "loans_million_yen": 366458,
+      "capital_adequacy_ratio_pct": 9.65,
+      "bank_code": "1288"
+    },
+    {
+      "name": "中栄信用金庫",
+      "head_office": "神奈川県秦野市",
+      "branches": 16,
+      "deposits_million_yen": 459362,
+      "loans_million_yen": 176893,
+      "capital_adequacy_ratio_pct": 17.76,
+      "bank_code": "1289"
+    },
+    {
+      "name": "中南信用金庫",
+      "head_office": "神奈川県中郡大磯町",
+      "branches": 17,
+      "deposits_million_yen": 347586,
+      "loans_million_yen": 104698,
+      "capital_adequacy_ratio_pct": 12.8,
+      "bank_code": "1290"
+    },
+    {
+      "name": "新潟信用金庫",
+      "head_office": "新潟県新潟市中央区",
+      "branches": 21,
+      "deposits_million_yen": 297906,
+      "loans_million_yen": 153026,
+      "capital_adequacy_ratio_pct": 15.46,
+      "bank_code": "1370"
+    },
+    {
+      "name": "長岡信用金庫",
+      "head_office": "新潟県長岡市",
+      "branches": 16,
+      "deposits_million_yen": 220241,
+      "loans_million_yen": 88956,
+      "capital_adequacy_ratio_pct": 15.86,
+      "bank_code": "1371"
+    },
+    {
+      "name": "三条信用金庫",
+      "head_office": "新潟県三条市",
+      "branches": 26,
+      "deposits_million_yen": 488092,
+      "loans_million_yen": 226929,
+      "capital_adequacy_ratio_pct": 15.58,
+      "bank_code": "1373"
+    },
+    {
+      "name": "新発田信用金庫",
+      "head_office": "新潟県新発田市",
+      "branches": 8,
+      "deposits_million_yen": 89371,
+      "loans_million_yen": 39491,
+      "capital_adequacy_ratio_pct": 18.84,
+      "bank_code": "1374"
+    },
+    {
+      "name": "柏崎信用金庫",
+      "head_office": "新潟県柏崎市",
+      "branches": 7,
+      "deposits_million_yen": 101220,
+      "loans_million_yen": 48429,
+      "capital_adequacy_ratio_pct": 13.13,
+      "bank_code": "1375"
+    },
+    {
+      "name": "上越信用金庫",
+      "head_office": "新潟県上越市",
+      "branches": 14,
+      "deposits_million_yen": 219537,
+      "loans_million_yen": 73913,
+      "capital_adequacy_ratio_pct": 13.04,
+      "bank_code": "1376"
+    },
+    {
+      "name": "新井信用金庫",
+      "head_office": "新潟県妙高市",
+      "branches": 12,
+      "deposits_million_yen": 115984,
+      "loans_million_yen": 42192,
+      "capital_adequacy_ratio_pct": 13.92,
+      "bank_code": "1377"
+    },
+    {
+      "name": "村上信用金庫",
+      "head_office": "新潟県村上市",
+      "branches": 7,
+      "deposits_million_yen": 85458,
+      "loans_million_yen": 36977,
+      "capital_adequacy_ratio_pct": 21.15,
+      "bank_code": "1379"
+    },
+    {
+      "name": "加茂信用金庫",
+      "head_office": "新潟県加茂市",
+      "branches": 7,
+      "deposits_million_yen": 84013,
+      "loans_million_yen": 33076,
+      "capital_adequacy_ratio_pct": 14.26,
+      "bank_code": "1380"
+    },
+    {
+      "name": "甲府信用金庫",
+      "head_office": "山梨県甲府市",
+      "branches": 21,
+      "deposits_million_yen": 538891,
+      "loans_million_yen": 229626,
+      "capital_adequacy_ratio_pct": 19.05,
+      "bank_code": "1385"
+    },
+    {
+      "name": "山梨信用金庫",
+      "head_office": "山梨県甲府市",
+      "branches": 33,
+      "deposits_million_yen": 480637,
+      "loans_million_yen": 187704,
+      "capital_adequacy_ratio_pct": 13.91,
+      "bank_code": "1386"
+    },
+    {
+      "name": "長野信用金庫",
+      "head_office": "長野県長野市",
+      "branches": 38,
+      "deposits_million_yen": 885895,
+      "loans_million_yen": 361937,
+      "capital_adequacy_ratio_pct": 22.27,
+      "bank_code": "1390"
+    },
+    {
+      "name": "松本信用金庫",
+      "head_office": "長野県松本市",
+      "branches": 27,
+      "deposits_million_yen": 446646,
+      "loans_million_yen": 213905,
+      "capital_adequacy_ratio_pct": 13.94,
+      "bank_code": "1391"
+    },
+    {
+      "name": "上田信用金庫",
+      "head_office": "長野県上田市",
+      "branches": 23,
+      "deposits_million_yen": 291423,
+      "loans_million_yen": 152430,
+      "capital_adequacy_ratio_pct": 17.15,
+      "bank_code": "1392"
+    },
+    {
+      "name": "諏訪信用金庫",
+      "head_office": "長野県岡谷市",
+      "branches": 21,
+      "deposits_million_yen": 421201,
+      "loans_million_yen": 193409,
+      "capital_adequacy_ratio_pct": 23.91,
+      "bank_code": "1393"
+    },
+    {
+      "name": "飯田信用金庫",
+      "head_office": "長野県飯田市",
+      "branches": 23,
+      "deposits_million_yen": 612859,
+      "loans_million_yen": 267587,
+      "capital_adequacy_ratio_pct": 20.96,
+      "bank_code": "1394"
+    },
+    {
+      "name": "アルプス中央信用金庫",
+      "head_office": "長野県伊那市",
+      "branches": 18,
+      "deposits_million_yen": 341304,
+      "loans_million_yen": 147382,
+      "capital_adequacy_ratio_pct": 9.56,
+      "bank_code": "1396"
+    },
+    {
+      "name": "富山信用金庫",
+      "head_office": "富山県富山市",
+      "branches": 29,
+      "deposits_million_yen": 437951,
+      "loans_million_yen": 206643,
+      "capital_adequacy_ratio_pct": 15.94,
+      "bank_code": "1401"
+    },
+    {
+      "name": "高岡信用金庫",
+      "head_office": "富山県高岡市",
+      "branches": 17,
+      "deposits_million_yen": 383917,
+      "loans_million_yen": 185315,
+      "capital_adequacy_ratio_pct": 13.14,
+      "bank_code": "1402"
+    },
+    {
+      "name": "新湊信用金庫",
+      "head_office": "富山県射水市",
+      "branches": 7,
+      "deposits_million_yen": 87114,
+      "loans_million_yen": 28412,
+      "capital_adequacy_ratio_pct": 10.95,
+      "bank_code": "1404"
+    },
+    {
+      "name": "にいかわ信用金庫",
+      "head_office": "富山県魚津市",
+      "branches": 10,
+      "deposits_million_yen": 172978,
+      "loans_million_yen": 65547,
+      "capital_adequacy_ratio_pct": 10.72,
+      "bank_code": "1405"
+    },
+    {
+      "name": "氷見伏木信用金庫",
+      "head_office": "富山県氷見市",
+      "branches": 5,
+      "deposits_million_yen": 102664,
+      "loans_million_yen": 26444,
+      "capital_adequacy_ratio_pct": 18.65,
+      "bank_code": "1406"
+    },
+    {
+      "name": "砺波信用金庫",
+      "head_office": "富山県南砺市",
+      "branches": 9,
+      "deposits_million_yen": 83040,
+      "loans_million_yen": 37124,
+      "capital_adequacy_ratio_pct": 12.16,
+      "bank_code": "1412"
+    },
+    {
+      "name": "石動信用金庫",
+      "head_office": "富山県小矢部市",
+      "branches": 4,
+      "deposits_million_yen": 57391,
+      "loans_million_yen": 27749,
+      "capital_adequacy_ratio_pct": 15.75,
+      "bank_code": "1413"
+    },
+    {
+      "name": "金沢信用金庫",
+      "head_office": "石川県金沢市",
+      "branches": 31,
+      "deposits_million_yen": 485355,
+      "loans_million_yen": 187909,
+      "capital_adequacy_ratio_pct": 14.32,
+      "bank_code": "1440"
+    },
+    {
+      "name": "のと共栄信用金庫",
+      "head_office": "石川県七尾市",
+      "branches": 24,
+      "deposits_million_yen": 338033,
+      "loans_million_yen": 182516,
+      "capital_adequacy_ratio_pct": 12.26,
+      "bank_code": "1442"
+    },
+    {
+      "name": "はくさん信用金庫",
+      "head_office": "石川県金沢市",
+      "branches": 21,
+      "deposits_million_yen": 322459,
+      "loans_million_yen": 183032,
+      "capital_adequacy_ratio_pct": 8.79,
+      "bank_code": "1444"
+    },
+    {
+      "name": "興能信用金庫",
+      "head_office": "石川県鳳珠郡能登町",
+      "branches": 21,
+      "deposits_million_yen": 278257,
+      "loans_million_yen": 140633,
+      "capital_adequacy_ratio_pct": 12.25,
+      "bank_code": "1448"
+    },
+    {
+      "name": "福井信用金庫",
+      "head_office": "福井県福井市",
+      "branches": 35,
+      "deposits_million_yen": 835768,
+      "loans_million_yen": 388549,
+      "capital_adequacy_ratio_pct": 16.34,
+      "bank_code": "1470"
+    },
+    {
+      "name": "敦賀信用金庫",
+      "head_office": "福井県敦賀市",
+      "branches": 8,
+      "deposits_million_yen": 154704,
+      "loans_million_yen": 47554,
+      "capital_adequacy_ratio_pct": 13.03,
+      "bank_code": "1471"
+    },
+    {
+      "name": "小浜信用金庫",
+      "head_office": "福井県小浜市",
+      "branches": 7,
+      "deposits_million_yen": 107208,
+      "loans_million_yen": 37611,
+      "capital_adequacy_ratio_pct": 23.98,
+      "bank_code": "1473"
+    },
+    {
+      "name": "越前信用金庫",
+      "head_office": "福井県大野市",
+      "branches": 11,
+      "deposits_million_yen": 182819,
+      "loans_million_yen": 41389,
+      "capital_adequacy_ratio_pct": 17.03,
+      "bank_code": "1475"
+    },
+    {
+      "name": "しずおか焼津信用金庫",
+      "head_office": "静岡県静岡市葵区",
+      "branches": 62,
+      "deposits_million_yen": 1849012,
+      "loans_million_yen": 926601,
+      "capital_adequacy_ratio_pct": 13.94,
+      "bank_code": "1501"
+    },
+    {
+      "name": "静清信用金庫",
+      "head_office": "静岡県静岡市葵区",
+      "branches": 42,
+      "deposits_million_yen": 987434,
+      "loans_million_yen": 423554,
+      "capital_adequacy_ratio_pct": 17.25,
+      "bank_code": "1502"
+    },
+    {
+      "name": "浜松磐田信用金庫",
+      "head_office": "静岡県浜松市中央区",
+      "branches": 86,
+      "deposits_million_yen": 2843035,
+      "loans_million_yen": 1393762,
+      "capital_adequacy_ratio_pct": 13.35,
+      "bank_code": "1503"
+    },
+    {
+      "name": "沼津信用金庫",
+      "head_office": "静岡県沼津市",
+      "branches": 30,
+      "deposits_million_yen": 570142,
+      "loans_million_yen": 239921,
+      "capital_adequacy_ratio_pct": 16.11,
+      "bank_code": "1505"
+    },
+    {
+      "name": "三島信用金庫",
+      "head_office": "静岡県三島市",
+      "branches": 49,
+      "deposits_million_yen": 1022927,
+      "loans_million_yen": 481955,
+      "capital_adequacy_ratio_pct": 20.65,
+      "bank_code": "1506"
+    },
+    {
+      "name": "富士宮信用金庫",
+      "head_office": "静岡県富士宮市",
+      "branches": 19,
+      "deposits_million_yen": 412214,
+      "loans_million_yen": 170357,
+      "capital_adequacy_ratio_pct": 21.79,
+      "bank_code": "1507"
+    },
+    {
+      "name": "島田掛川信用金庫",
+      "head_office": "静岡県掛川市",
+      "branches": 48,
+      "deposits_million_yen": 1014549,
+      "loans_million_yen": 358766,
+      "capital_adequacy_ratio_pct": 9.18,
+      "bank_code": "1513"
+    },
+    {
+      "name": "富士信用金庫",
+      "head_office": "静岡県富士市",
+      "branches": 20,
+      "deposits_million_yen": 445763,
+      "loans_million_yen": 195907,
+      "capital_adequacy_ratio_pct": 12.8,
+      "bank_code": "1515"
+    },
+    {
+      "name": "遠州信用金庫",
+      "head_office": "静岡県浜松市中央区",
+      "branches": 25,
+      "deposits_million_yen": 483314,
+      "loans_million_yen": 226038,
+      "capital_adequacy_ratio_pct": 13.36,
+      "bank_code": "1517"
+    },
+    {
+      "name": "岐阜信用金庫",
+      "head_office": "岐阜県岐阜市",
+      "branches": 89,
+      "deposits_million_yen": 2659803,
+      "loans_million_yen": 1500847,
+      "capital_adequacy_ratio_pct": 9.98,
+      "bank_code": "1530"
+    },
+    {
+      "name": "大垣西濃信用金庫",
+      "head_office": "岐阜県大垣市",
+      "branches": 35,
+      "deposits_million_yen": 807114,
+      "loans_million_yen": 366587,
+      "capital_adequacy_ratio_pct": 14.64,
+      "bank_code": "1531"
+    },
+    {
+      "name": "高山信用金庫",
+      "head_office": "岐阜県高山市",
+      "branches": 19,
+      "deposits_million_yen": 230632,
+      "loans_million_yen": 125566,
+      "capital_adequacy_ratio_pct": 9.67,
+      "bank_code": "1532"
+    },
+    {
+      "name": "東濃信用金庫",
+      "head_office": "岐阜県多治見市",
+      "branches": 54,
+      "deposits_million_yen": 1237460,
+      "loans_million_yen": 563946,
+      "capital_adequacy_ratio_pct": 17.49,
+      "bank_code": "1533"
+    },
+    {
+      "name": "関信用金庫",
+      "head_office": "岐阜県関市",
+      "branches": 13,
+      "deposits_million_yen": 310468,
+      "loans_million_yen": 131176,
+      "capital_adequacy_ratio_pct": 13.89,
+      "bank_code": "1534"
+    },
+    {
+      "name": "八幡信用金庫",
+      "head_office": "岐阜県郡上市",
+      "branches": 9,
+      "deposits_million_yen": 128035,
+      "loans_million_yen": 32047,
+      "capital_adequacy_ratio_pct": 25.24,
+      "bank_code": "1538"
+    },
+    {
+      "name": "愛知信用金庫",
+      "head_office": "愛知県名古屋市中区",
+      "branches": 20,
+      "deposits_million_yen": 283788,
+      "loans_million_yen": 138926,
+      "capital_adequacy_ratio_pct": 14.68,
+      "bank_code": "1550"
+    },
+    {
+      "name": "豊橋信用金庫",
+      "head_office": "愛知県豊橋市",
+      "branches": 34,
+      "deposits_million_yen": 1014760,
+      "loans_million_yen": 442569,
+      "capital_adequacy_ratio_pct": 16.04,
+      "bank_code": "1551"
+    },
+    {
+      "name": "岡崎信用金庫",
+      "head_office": "愛知県岡崎市",
+      "branches": 101,
+      "deposits_million_yen": 3625934,
+      "loans_million_yen": 1782332,
+      "capital_adequacy_ratio_pct": 11.16,
+      "bank_code": "1552"
+    },
+    {
+      "name": "いちい信用金庫",
+      "head_office": "愛知県一宮市",
+      "branches": 46,
+      "deposits_million_yen": 1131276,
+      "loans_million_yen": 453329,
+      "capital_adequacy_ratio_pct": 12.87,
+      "bank_code": "1553"
+    },
+    {
+      "name": "瀬戸信用金庫",
+      "head_office": "愛知県瀬戸市",
+      "branches": 72,
+      "deposits_million_yen": 2225721,
+      "loans_million_yen": 1138837,
+      "capital_adequacy_ratio_pct": 13.22,
+      "bank_code": "1554"
+    },
+    {
+      "name": "半田信用金庫",
+      "head_office": "愛知県半田市",
+      "branches": 20,
+      "deposits_million_yen": 326982,
+      "loans_million_yen": 143353,
+      "capital_adequacy_ratio_pct": 11.4,
+      "bank_code": "1555"
+    },
+    {
+      "name": "知多信用金庫",
+      "head_office": "愛知県半田市",
+      "branches": 36,
+      "deposits_million_yen": 898596,
+      "loans_million_yen": 444226,
+      "capital_adequacy_ratio_pct": 11.38,
+      "bank_code": "1556"
+    },
+    {
+      "name": "豊川信用金庫",
+      "head_office": "愛知県豊川市",
+      "branches": 36,
+      "deposits_million_yen": 858168,
+      "loans_million_yen": 417024,
+      "capital_adequacy_ratio_pct": 10.73,
+      "bank_code": "1557"
+    },
+    {
+      "name": "豊田信用金庫",
+      "head_office": "愛知県豊田市",
+      "branches": 42,
+      "deposits_million_yen": 1887321,
+      "loans_million_yen": 954686,
+      "capital_adequacy_ratio_pct": 10.15,
+      "bank_code": "1559"
+    },
+    {
+      "name": "碧海信用金庫",
+      "head_office": "愛知県安城市",
+      "branches": 78,
+      "deposits_million_yen": 2319026,
+      "loans_million_yen": 1218100,
+      "capital_adequacy_ratio_pct": 15.5,
+      "bank_code": "1560"
+    },
+    {
+      "name": "西尾信用金庫",
+      "head_office": "愛知県西尾市",
+      "branches": 51,
+      "deposits_million_yen": 1512950,
+      "loans_million_yen": 774919,
+      "capital_adequacy_ratio_pct": 17.03,
+      "bank_code": "1561"
+    },
+    {
+      "name": "蒲郡信用金庫",
+      "head_office": "愛知県蒲郡市",
+      "branches": 44,
+      "deposits_million_yen": 1450753,
+      "loans_million_yen": 627250,
+      "capital_adequacy_ratio_pct": 14,
+      "bank_code": "1562"
+    },
+    {
+      "name": "尾西信用金庫",
+      "head_office": "愛知県一宮市",
+      "branches": 24,
+      "deposits_million_yen": 519367,
+      "loans_million_yen": 261776,
+      "capital_adequacy_ratio_pct": 9.84,
+      "bank_code": "1563"
+    },
+    {
+      "name": "中日信用金庫",
+      "head_office": "愛知県名古屋市北区",
+      "branches": 21,
+      "deposits_million_yen": 341925,
+      "loans_million_yen": 180207,
+      "capital_adequacy_ratio_pct": 11.21,
+      "bank_code": "1565"
+    },
+    {
+      "name": "東春信用金庫",
+      "head_office": "愛知県小牧市",
+      "branches": 19,
+      "deposits_million_yen": 307087,
+      "loans_million_yen": 149007,
+      "capital_adequacy_ratio_pct": 11.69,
+      "bank_code": "1566"
+    },
+    {
+      "name": "津信用金庫",
+      "head_office": "三重県津市",
+      "branches": 6,
+      "deposits_million_yen": 85664,
+      "loans_million_yen": 16446,
+      "capital_adequacy_ratio_pct": 22.84,
+      "bank_code": "1580"
+    },
+    {
+      "name": "北伊勢上野信用金庫",
+      "head_office": "三重県四日市市",
+      "branches": 30,
+      "deposits_million_yen": 410176,
+      "loans_million_yen": 222597,
+      "capital_adequacy_ratio_pct": 10.61,
+      "bank_code": "1581"
+    },
+    {
+      "name": "桑名三重信用金庫",
+      "head_office": "三重県桑名市",
+      "branches": 43,
+      "deposits_million_yen": 782188,
+      "loans_million_yen": 325649,
+      "capital_adequacy_ratio_pct": 16.09,
+      "bank_code": "1583"
+    },
+    {
+      "name": "紀北信用金庫",
+      "head_office": "三重県尾鷲市",
+      "branches": 7,
+      "deposits_million_yen": 89949,
+      "loans_million_yen": 21172,
+      "capital_adequacy_ratio_pct": 33.2,
+      "bank_code": "1585"
+    },
+    {
+      "name": "滋賀中央信用金庫",
+      "head_office": "滋賀県近江八幡市",
+      "branches": 31,
+      "deposits_million_yen": 475674,
+      "loans_million_yen": 273772,
+      "capital_adequacy_ratio_pct": 10.2,
+      "bank_code": "1602"
+    },
+    {
+      "name": "長浜信用金庫",
+      "head_office": "滋賀県長浜市",
+      "branches": 16,
+      "deposits_million_yen": 392084,
+      "loans_million_yen": 148444,
+      "capital_adequacy_ratio_pct": 19.9,
+      "bank_code": "1603"
+    },
+    {
+      "name": "湖東信用金庫",
+      "head_office": "滋賀県東近江市",
+      "branches": 12,
+      "deposits_million_yen": 214580,
+      "loans_million_yen": 94665,
+      "capital_adequacy_ratio_pct": 13.57,
+      "bank_code": "1604"
+    },
+    {
+      "name": "京都信用金庫",
+      "head_office": "京都府京都市下京区",
+      "branches": 95,
+      "deposits_million_yen": 2861872,
+      "loans_million_yen": 1865408,
+      "capital_adequacy_ratio_pct": 8.4,
+      "bank_code": "1610"
+    },
+    {
+      "name": "京都中央信用金庫",
+      "head_office": "京都府京都市下京区",
+      "branches": 135,
+      "deposits_million_yen": 5405630,
+      "loans_million_yen": 3415554,
+      "capital_adequacy_ratio_pct": 11.24,
+      "bank_code": "1611"
+    },
+    {
+      "name": "京都北都信用金庫",
+      "head_office": "京都府宮津市",
+      "branches": 38,
+      "deposits_million_yen": 814154,
+      "loans_million_yen": 368870,
+      "capital_adequacy_ratio_pct": 9.07,
+      "bank_code": "1620"
+    },
+    {
+      "name": "大阪信用金庫",
+      "head_office": "大阪府大阪市天王寺区",
+      "branches": 70,
+      "deposits_million_yen": 2535338,
+      "loans_million_yen": 1586324,
+      "capital_adequacy_ratio_pct": 14.39,
+      "bank_code": "1630"
+    },
+    {
+      "name": "大阪厚生信用金庫",
+      "head_office": "大阪府大阪市中央区",
+      "branches": 30,
+      "deposits_million_yen": 1582485,
+      "loans_million_yen": 703985,
+      "capital_adequacy_ratio_pct": 17.11,
+      "bank_code": "1633"
+    },
+    {
+      "name": "大阪シティ信用金庫",
+      "head_office": "大阪府大阪市中央区",
+      "branches": 85,
+      "deposits_million_yen": 2572021,
+      "loans_million_yen": 1412490,
+      "capital_adequacy_ratio_pct": 11.14,
+      "bank_code": "1635"
+    },
+    {
+      "name": "大阪商工信用金庫",
+      "head_office": "大阪府大阪市中央区",
+      "branches": 21,
+      "deposits_million_yen": 738654,
+      "loans_million_yen": 520903,
+      "capital_adequacy_ratio_pct": 11.28,
+      "bank_code": "1636"
+    },
+    {
+      "name": "永和信用金庫",
+      "head_office": "大阪府大阪市浪速区",
+      "branches": 19,
+      "deposits_million_yen": 643992,
+      "loans_million_yen": 315133,
+      "capital_adequacy_ratio_pct": 11.82,
+      "bank_code": "1643"
+    },
+    {
+      "name": "北おおさか信用金庫",
+      "head_office": "大阪府茨木市",
+      "branches": 65,
+      "deposits_million_yen": 1532037,
+      "loans_million_yen": 800652,
+      "capital_adequacy_ratio_pct": 13.04,
+      "bank_code": "1645"
+    },
+    {
+      "name": "枚方信用金庫",
+      "head_office": "大阪府枚方市",
+      "branches": 20,
+      "deposits_million_yen": 508484,
+      "loans_million_yen": 245541,
+      "capital_adequacy_ratio_pct": 12,
+      "bank_code": "1656"
+    },
+    {
+      "name": "奈良信用金庫",
+      "head_office": "奈良県大和郡山市",
+      "branches": 15,
+      "deposits_million_yen": 347834,
+      "loans_million_yen": 181090,
+      "capital_adequacy_ratio_pct": 8.43,
+      "bank_code": "1666"
+    },
+    {
+      "name": "大和信用金庫",
+      "head_office": "奈良県桜井市",
+      "branches": 20,
+      "deposits_million_yen": 721705,
+      "loans_million_yen": 368435,
+      "capital_adequacy_ratio_pct": 13.04,
+      "bank_code": "1667"
+    },
+    {
+      "name": "奈良中央信用金庫",
+      "head_office": "奈良県磯城郡田原本町",
+      "branches": 15,
+      "deposits_million_yen": 556784,
+      "loans_million_yen": 228057,
+      "capital_adequacy_ratio_pct": 17.12,
+      "bank_code": "1668"
+    },
+    {
+      "name": "新宮信用金庫",
+      "head_office": "和歌山県新宮市",
+      "branches": 8,
+      "deposits_million_yen": 115294,
+      "loans_million_yen": 50287,
+      "capital_adequacy_ratio_pct": 23.85,
+      "bank_code": "1671"
+    },
+    {
+      "name": "きのくに信用金庫",
+      "head_office": "和歌山県和歌山市",
+      "branches": 43,
+      "deposits_million_yen": 1119129,
+      "loans_million_yen": 404801,
+      "capital_adequacy_ratio_pct": 15.99,
+      "bank_code": "1674"
+    },
+    {
+      "name": "神戸信用金庫",
+      "head_office": "兵庫県神戸市中央区",
+      "branches": 29,
+      "deposits_million_yen": 541718,
+      "loans_million_yen": 257946,
+      "capital_adequacy_ratio_pct": 13.29,
+      "bank_code": "1680"
+    },
+    {
+      "name": "姫路信用金庫",
+      "head_office": "兵庫県姫路市",
+      "branches": 46,
+      "deposits_million_yen": 948931,
+      "loans_million_yen": 534111,
+      "capital_adequacy_ratio_pct": 11.17,
+      "bank_code": "1685"
+    },
+    {
+      "name": "播州信用金庫",
+      "head_office": "兵庫県姫路市",
+      "branches": 68,
+      "deposits_million_yen": 1239611,
+      "loans_million_yen": 751533,
+      "capital_adequacy_ratio_pct": 10,
+      "bank_code": "1686"
+    },
+    {
+      "name": "兵庫信用金庫",
+      "head_office": "兵庫県姫路市",
+      "branches": 40,
+      "deposits_million_yen": 715942,
+      "loans_million_yen": 314186,
+      "capital_adequacy_ratio_pct": 11.9,
+      "bank_code": "1687"
+    },
+    {
+      "name": "尼崎信用金庫",
+      "head_office": "兵庫県尼崎市",
+      "branches": 88,
+      "deposits_million_yen": 2763488,
+      "loans_million_yen": 1316976,
+      "capital_adequacy_ratio_pct": 15.18,
+      "bank_code": "1688"
+    },
+    {
+      "name": "日新信用金庫",
+      "head_office": "兵庫県明石市",
+      "branches": 36,
+      "deposits_million_yen": 820970,
+      "loans_million_yen": 405174,
+      "capital_adequacy_ratio_pct": 11.4,
+      "bank_code": "1689"
+    },
+    {
+      "name": "淡路信用金庫",
+      "head_office": "兵庫県洲本市",
+      "branches": 27,
+      "deposits_million_yen": 609178,
+      "loans_million_yen": 202624,
+      "capital_adequacy_ratio_pct": 21.55,
+      "bank_code": "1691"
+    },
+    {
+      "name": "但馬信用金庫",
+      "head_office": "兵庫県豊岡市",
+      "branches": 26,
+      "deposits_million_yen": 471250,
+      "loans_million_yen": 181630,
+      "capital_adequacy_ratio_pct": 22.7,
+      "bank_code": "1692"
+    },
+    {
+      "name": "西兵庫信用金庫",
+      "head_office": "兵庫県宍粟市",
+      "branches": 27,
+      "deposits_million_yen": 545570,
+      "loans_million_yen": 222499,
+      "capital_adequacy_ratio_pct": 21.06,
+      "bank_code": "1694"
+    },
+    {
+      "name": "中兵庫信用金庫",
+      "head_office": "兵庫県丹波市",
+      "branches": 29,
+      "deposits_million_yen": 551372,
+      "loans_million_yen": 145940,
+      "capital_adequacy_ratio_pct": 29.81,
+      "bank_code": "1695"
+    },
+    {
+      "name": "但陽信用金庫",
+      "head_office": "兵庫県加古川市",
+      "branches": 34,
+      "deposits_million_yen": 1010843,
+      "loans_million_yen": 366477,
+      "capital_adequacy_ratio_pct": 15.12,
+      "bank_code": "1696"
+    },
+    {
+      "name": "鳥取信用金庫",
+      "head_office": "鳥取県鳥取市",
+      "branches": 18,
+      "deposits_million_yen": 194470,
+      "loans_million_yen": 102792,
+      "capital_adequacy_ratio_pct": 8.23,
+      "bank_code": "1701"
+    },
+    {
+      "name": "米子信用金庫",
+      "head_office": "鳥取県米子市",
+      "branches": 15,
+      "deposits_million_yen": 185947,
+      "loans_million_yen": 125670,
+      "capital_adequacy_ratio_pct": 8.39,
+      "bank_code": "1702"
+    },
+    {
+      "name": "倉吉信用金庫",
+      "head_office": "鳥取県倉吉市",
+      "branches": 11,
+      "deposits_million_yen": 85464,
+      "loans_million_yen": 42132,
+      "capital_adequacy_ratio_pct": 18.53,
+      "bank_code": "1703"
+    },
+    {
+      "name": "しまね信用金庫",
+      "head_office": "島根県松江市",
+      "branches": 13,
+      "deposits_million_yen": 125111,
+      "loans_million_yen": 67840,
+      "capital_adequacy_ratio_pct": 9.8,
+      "bank_code": "1710"
+    },
+    {
+      "name": "日本海信用金庫",
+      "head_office": "島根県浜田市",
+      "branches": 10,
+      "deposits_million_yen": 105416,
+      "loans_million_yen": 51491,
+      "capital_adequacy_ratio_pct": 11.49,
+      "bank_code": "1711"
+    },
+    {
+      "name": "島根中央信用金庫",
+      "head_office": "島根県出雲市",
+      "branches": 21,
+      "deposits_million_yen": 293892,
+      "loans_million_yen": 173657,
+      "capital_adequacy_ratio_pct": 8.75,
+      "bank_code": "1712"
+    },
+    {
+      "name": "おかやま信用金庫",
+      "head_office": "岡山県岡山市北区",
+      "branches": 31,
+      "deposits_million_yen": 591486,
+      "loans_million_yen": 243540,
+      "capital_adequacy_ratio_pct": 11.81,
+      "bank_code": "1732"
+    },
+    {
+      "name": "水島信用金庫",
+      "head_office": "岡山県倉敷市",
+      "branches": 16,
+      "deposits_million_yen": 252099,
+      "loans_million_yen": 93208,
+      "capital_adequacy_ratio_pct": 12.15,
+      "bank_code": "1734"
+    },
+    {
+      "name": "津山信用金庫",
+      "head_office": "岡山県津山市",
+      "branches": 14,
+      "deposits_million_yen": 149652,
+      "loans_million_yen": 66224,
+      "capital_adequacy_ratio_pct": 10.68,
+      "bank_code": "1735"
+    },
+    {
+      "name": "玉島信用金庫",
+      "head_office": "岡山県倉敷市",
+      "branches": 20,
+      "deposits_million_yen": 360368,
+      "loans_million_yen": 150409,
+      "capital_adequacy_ratio_pct": 15.21,
+      "bank_code": "1738"
+    },
+    {
+      "name": "備北信用金庫",
+      "head_office": "岡山県高梁市",
+      "branches": 10,
+      "deposits_million_yen": 125148,
+      "loans_million_yen": 47491,
+      "capital_adequacy_ratio_pct": 19.4,
+      "bank_code": "1740"
+    },
+    {
+      "name": "吉備信用金庫",
+      "head_office": "岡山県総社市",
+      "branches": 12,
+      "deposits_million_yen": 182682,
+      "loans_million_yen": 64622,
+      "capital_adequacy_ratio_pct": 14.38,
+      "bank_code": "1741"
+    },
+    {
+      "name": "備前日生信用金庫",
+      "head_office": "岡山県備前市",
+      "branches": 17,
+      "deposits_million_yen": 218999,
+      "loans_million_yen": 71436,
+      "capital_adequacy_ratio_pct": 12.46,
+      "bank_code": "1743"
+    },
+    {
+      "name": "広島信用金庫",
+      "head_office": "広島県広島市中区",
+      "branches": 72,
+      "deposits_million_yen": 1689051,
+      "loans_million_yen": 1085687,
+      "capital_adequacy_ratio_pct": 13.42,
+      "bank_code": "1750"
+    },
+    {
+      "name": "呉信用金庫",
+      "head_office": "広島県呉市",
+      "branches": 44,
+      "deposits_million_yen": 801124,
+      "loans_million_yen": 503170,
+      "capital_adequacy_ratio_pct": 11.24,
+      "bank_code": "1752"
+    },
+    {
+      "name": "しまなみ信用金庫",
+      "head_office": "広島県三原市",
+      "branches": 22,
+      "deposits_million_yen": 376611,
+      "loans_million_yen": 157692,
+      "capital_adequacy_ratio_pct": 9.97,
+      "bank_code": "1756"
+    },
+    {
+      "name": "広島みどり信用金庫",
+      "head_office": "広島県庄原市",
+      "branches": 9,
+      "deposits_million_yen": 94987,
+      "loans_million_yen": 39475,
+      "capital_adequacy_ratio_pct": 17.26,
+      "bank_code": "1758"
+    },
+    {
+      "name": "萩山口信用金庫",
+      "head_office": "山口県山口市",
+      "branches": 21,
+      "deposits_million_yen": 202946,
+      "loans_million_yen": 99949,
+      "capital_adequacy_ratio_pct": 14.34,
+      "bank_code": "1780"
+    },
+    {
+      "name": "西中国信用金庫",
+      "head_office": "山口県下関市",
+      "branches": 43,
+      "deposits_million_yen": 510962,
+      "loans_million_yen": 277628,
+      "capital_adequacy_ratio_pct": 9.56,
+      "bank_code": "1781"
+    },
+    {
+      "name": "東山口信用金庫",
+      "head_office": "山口県防府市",
+      "branches": 27,
+      "deposits_million_yen": 205310,
+      "loans_million_yen": 104536,
+      "capital_adequacy_ratio_pct": 11.64,
+      "bank_code": "1789"
+    },
+    {
+      "name": "徳島信用金庫",
+      "head_office": "徳島県徳島市",
+      "branches": 17,
+      "deposits_million_yen": 207018,
+      "loans_million_yen": 95757,
+      "capital_adequacy_ratio_pct": 11.52,
+      "bank_code": "1801"
+    },
+    {
+      "name": "阿南信用金庫",
+      "head_office": "徳島県阿南市",
+      "branches": 8,
+      "deposits_million_yen": 107981,
+      "loans_million_yen": 64095,
+      "capital_adequacy_ratio_pct": 8.51,
+      "bank_code": "1803"
+    },
+    {
+      "name": "高松信用金庫",
+      "head_office": "香川県高松市",
+      "branches": 31,
+      "deposits_million_yen": 509162,
+      "loans_million_yen": 236668,
+      "capital_adequacy_ratio_pct": 12.04,
+      "bank_code": "1830"
+    },
+    {
+      "name": "観音寺信用金庫",
+      "head_office": "香川県観音寺市",
+      "branches": 17,
+      "deposits_million_yen": 381698,
+      "loans_million_yen": 185818,
+      "capital_adequacy_ratio_pct": 22.45,
+      "bank_code": "1833"
+    },
+    {
+      "name": "愛媛信用金庫",
+      "head_office": "愛媛県松山市",
+      "branches": 46,
+      "deposits_million_yen": 676018,
+      "loans_million_yen": 350890,
+      "capital_adequacy_ratio_pct": 20.86,
+      "bank_code": "1860"
+    },
+    {
+      "name": "宇和島信用金庫",
+      "head_office": "愛媛県宇和島市",
+      "branches": 10,
+      "deposits_million_yen": 110412,
+      "loans_million_yen": 66620,
+      "capital_adequacy_ratio_pct": 9.87,
+      "bank_code": "1862"
+    },
+    {
+      "name": "東予信用金庫",
+      "head_office": "愛媛県新居浜市",
+      "branches": 10,
+      "deposits_million_yen": 107644,
+      "loans_million_yen": 52424,
+      "capital_adequacy_ratio_pct": 15.48,
+      "bank_code": "1864"
+    },
+    {
+      "name": "川之江信用金庫",
+      "head_office": "愛媛県四国中央市",
+      "branches": 6,
+      "deposits_million_yen": 89723,
+      "loans_million_yen": 44932,
+      "capital_adequacy_ratio_pct": 23.91,
+      "bank_code": "1866"
+    },
+    {
+      "name": "幡多信用金庫",
+      "head_office": "高知県四万十市",
+      "branches": 13,
+      "deposits_million_yen": 161150,
+      "loans_million_yen": 99039,
+      "capital_adequacy_ratio_pct": 21.02,
+      "bank_code": "1880"
+    },
+    {
+      "name": "高知信用金庫",
+      "head_office": "高知県高知市",
+      "branches": 27,
+      "deposits_million_yen": 872968,
+      "loans_million_yen": 81348,
+      "capital_adequacy_ratio_pct": 56.02,
+      "bank_code": "1881"
+    },
+    {
+      "name": "福岡信用金庫",
+      "head_office": "福岡県福岡市中央区",
+      "branches": 15,
+      "deposits_million_yen": 134169,
+      "loans_million_yen": 92027,
+      "capital_adequacy_ratio_pct": 9.36,
+      "bank_code": "1901"
+    },
+    {
+      "name": "福岡ひびき信用金庫",
+      "head_office": "福岡県北九州市八幡東区",
+      "branches": 41,
+      "deposits_million_yen": 799541,
+      "loans_million_yen": 419894,
+      "capital_adequacy_ratio_pct": 10.7,
+      "bank_code": "1903"
+    },
+    {
+      "name": "大牟田柳川信用金庫",
+      "head_office": "福岡県大牟田市",
+      "branches": 14,
+      "deposits_million_yen": 195451,
+      "loans_million_yen": 90986,
+      "capital_adequacy_ratio_pct": 15.8,
+      "bank_code": "1908"
+    },
+    {
+      "name": "筑後信用金庫",
+      "head_office": "福岡県久留米市",
+      "branches": 13,
+      "deposits_million_yen": 168263,
+      "loans_million_yen": 105265,
+      "capital_adequacy_ratio_pct": 16.36,
+      "bank_code": "1909"
+    },
+    {
+      "name": "飯塚信用金庫",
+      "head_office": "福岡県飯塚市",
+      "branches": 20,
+      "deposits_million_yen": 278700,
+      "loans_million_yen": 163646,
+      "capital_adequacy_ratio_pct": 17.72,
+      "bank_code": "1910"
+    },
+    {
+      "name": "田川信用金庫",
+      "head_office": "福岡県田川市",
+      "branches": 9,
+      "deposits_million_yen": 69561,
+      "loans_million_yen": 26963,
+      "capital_adequacy_ratio_pct": 10.33,
+      "bank_code": "1913"
+    },
+    {
+      "name": "大川信用金庫",
+      "head_office": "福岡県大川市",
+      "branches": 11,
+      "deposits_million_yen": 156094,
+      "loans_million_yen": 62531,
+      "capital_adequacy_ratio_pct": 17.28,
+      "bank_code": "1917"
+    },
+    {
+      "name": "遠賀信用金庫",
+      "head_office": "福岡県遠賀郡水巻町",
+      "branches": 16,
+      "deposits_million_yen": 266542,
+      "loans_million_yen": 183393,
+      "capital_adequacy_ratio_pct": 14.41,
+      "bank_code": "1920"
+    },
+    {
+      "name": "唐津信用金庫",
+      "head_office": "佐賀県唐津市",
+      "branches": 8,
+      "deposits_million_yen": 95549,
+      "loans_million_yen": 54315,
+      "capital_adequacy_ratio_pct": 8.5,
+      "bank_code": "1930"
+    },
+    {
+      "name": "佐賀信用金庫",
+      "head_office": "佐賀県佐賀市",
+      "branches": 11,
+      "deposits_million_yen": 133672,
+      "loans_million_yen": 72493,
+      "capital_adequacy_ratio_pct": 11.34,
+      "bank_code": "1931"
+    },
+    {
+      "name": "伊万里信用金庫",
+      "head_office": "佐賀県伊万里市",
+      "branches": 9,
+      "deposits_million_yen": 99559,
+      "loans_million_yen": 64728,
+      "capital_adequacy_ratio_pct": 11.38,
+      "bank_code": "1932"
+    },
+    {
+      "name": "九州ひぜん信用金庫",
+      "head_office": "佐賀県武雄市",
+      "branches": 17,
+      "deposits_million_yen": 162636,
+      "loans_million_yen": 90378,
+      "capital_adequacy_ratio_pct": 9.72,
+      "bank_code": "1933"
+    },
+    {
+      "name": "たちばな信用金庫",
+      "head_office": "長崎県諫早市",
+      "branches": 13,
+      "deposits_million_yen": 148357,
+      "loans_million_yen": 94177,
+      "capital_adequacy_ratio_pct": 9.03,
+      "bank_code": "1942"
+    },
+    {
+      "name": "熊本信用金庫",
+      "head_office": "熊本県熊本市中央区",
+      "branches": 16,
+      "deposits_million_yen": 175521,
+      "loans_million_yen": 108620,
+      "capital_adequacy_ratio_pct": 11.38,
+      "bank_code": "1951"
+    },
+    {
+      "name": "熊本第一信用金庫",
+      "head_office": "熊本県熊本市中央区",
+      "branches": 21,
+      "deposits_million_yen": 304342,
+      "loans_million_yen": 168520,
+      "capital_adequacy_ratio_pct": 9.56,
+      "bank_code": "1952"
+    },
+    {
+      "name": "熊本中央信用金庫",
+      "head_office": "熊本県熊本市中央区",
+      "branches": 19,
+      "deposits_million_yen": 206062,
+      "loans_million_yen": 107565,
+      "capital_adequacy_ratio_pct": 10.2,
+      "bank_code": "1954"
+    },
+    {
+      "name": "天草信用金庫",
+      "head_office": "熊本県天草市",
+      "branches": 11,
+      "deposits_million_yen": 145479,
+      "loans_million_yen": 72299,
+      "capital_adequacy_ratio_pct": 20.57,
+      "bank_code": "1955"
+    },
+    {
+      "name": "大分信用金庫",
+      "head_office": "大分県大分市",
+      "branches": 24,
+      "deposits_million_yen": 245764,
+      "loans_million_yen": 109450,
+      "capital_adequacy_ratio_pct": 20.29,
+      "bank_code": "1960"
+    },
+    {
+      "name": "大分みらい信用金庫",
+      "head_office": "大分県別府市",
+      "branches": 29,
+      "deposits_million_yen": 438566,
+      "loans_million_yen": 215644,
+      "capital_adequacy_ratio_pct": 13.34,
+      "bank_code": "1962"
+    },
+    {
+      "name": "日田信用金庫",
+      "head_office": "大分県日田市",
+      "branches": 5,
+      "deposits_million_yen": 43983,
+      "loans_million_yen": 23235,
+      "capital_adequacy_ratio_pct": 9.76,
+      "bank_code": "1968"
+    },
+    {
+      "name": "宮崎第一信用金庫",
+      "head_office": "宮崎県宮崎市",
+      "branches": 28,
+      "deposits_million_yen": 237813,
+      "loans_million_yen": 131322,
+      "capital_adequacy_ratio_pct": 11.7,
+      "bank_code": "1980"
+    },
+    {
+      "name": "延岡信用金庫",
+      "head_office": "宮崎県延岡市",
+      "branches": 8,
+      "deposits_million_yen": 74199,
+      "loans_million_yen": 39758,
+      "capital_adequacy_ratio_pct": 11.46,
+      "bank_code": "1982"
+    },
+    {
+      "name": "高鍋信用金庫",
+      "head_office": "宮崎県児湯郡高鍋町",
+      "branches": 23,
+      "deposits_million_yen": 283431,
+      "loans_million_yen": 111950,
+      "capital_adequacy_ratio_pct": 13.34,
+      "bank_code": "1985"
+    },
+    {
+      "name": "鹿児島信用金庫",
+      "head_office": "鹿児島県鹿児島市",
+      "branches": 38,
+      "deposits_million_yen": 322029,
+      "loans_million_yen": 219685,
+      "capital_adequacy_ratio_pct": 8.54,
+      "bank_code": "1990"
+    },
+    {
+      "name": "鹿児島相互信用金庫",
+      "head_office": "鹿児島県鹿児島市",
+      "branches": 57,
+      "deposits_million_yen": 578935,
+      "loans_million_yen": 371858,
+      "capital_adequacy_ratio_pct": 8.22,
+      "bank_code": "1991"
+    },
+    {
+      "name": "奄美大島信用金庫",
+      "head_office": "鹿児島県奄美市",
+      "branches": 15,
+      "deposits_million_yen": 88738,
+      "loans_million_yen": 46309,
+      "capital_adequacy_ratio_pct": 15.23,
+      "bank_code": "1993"
+    },
+    {
+      "name": "コザ信用金庫",
+      "head_office": "沖縄県沖縄市",
+      "branches": 20,
+      "deposits_million_yen": 252714,
+      "loans_million_yen": 173231,
+      "capital_adequacy_ratio_pct": 11.65,
+      "bank_code": "1996"
+    }
+  ],
+  "meta": {
+    "title": "日本の信用金庫一覧（預金・貸出金・自己資本比率） - Free Download",
+    "description": "全国の信用金庫の本店所在地、店舗数、預金残高・貸出金残高（百万円）、自己資本比率（%）、金融機関コードの一覧（2025年3月末時点の数値、ウィキペディア日本語版より）。 Contains 254 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の信用金庫一覧（預金・貸出金・自己資本比率） | ListBase",
+    "seo_description": "Download 日本の信用金庫一覧（預金・貸出金・自己資本比率） — 254 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 254 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の信用金庫一覧"
+    ]
+  }
+}
