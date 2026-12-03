@@ -1,0 +1,3887 @@
+{
+  "id": "ja-han-ichiran",
+  "name": "藩の一覧（旧国別）",
+  "title": "藩の一覧（旧国別）",
+  "description": "江戸時代を中心とする日本の藩を地方・旧国（令制国）別にまとめた一覧。支藩の場合は本藩、存続期間などの備考付き。",
+  "category": "history",
+  "source": "https://ja.wikipedia.org/wiki/藩の一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/藩の一覧",
+  "updated": "2026-12",
+  "record_count": 548,
+  "columns": [
+    {
+      "key": "han",
+      "label": "Han",
+      "type": "string"
+    },
+    {
+      "key": "chiho",
+      "label": "Chiho",
+      "type": "string"
+    },
+    {
+      "key": "kuni",
+      "label": "Kuni",
+      "type": "string"
+    },
+    {
+      "key": "shihan_no_honpan",
+      "label": "Shihan No Honpan",
+      "type": "string"
+    },
+    {
+      "key": "biko",
+      "label": "Biko",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "han": "松前藩",
+      "chiho": "北海道地方",
+      "kuni": "渡島国",
+      "shihan_no_honpan": "",
+      "biko": "（館藩）"
+    },
+    {
+      "han": "斗南藩",
+      "chiho": "東北地方",
+      "kuni": "陸奥国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "七戸藩",
+      "chiho": "東北地方",
+      "kuni": "陸奥国",
+      "shihan_no_honpan": "盛岡藩",
+      "biko": "（盛岡藩支藩）（1819年 - ）"
+    },
+    {
+      "han": "弘前藩",
+      "chiho": "東北地方",
+      "kuni": "陸奥国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "黒石藩",
+      "chiho": "東北地方",
+      "kuni": "陸奥国",
+      "shihan_no_honpan": "弘前藩",
+      "biko": "（弘前藩支藩）（1656年 - ）"
+    },
+    {
+      "han": "八戸藩",
+      "chiho": "東北地方",
+      "kuni": "陸奥国",
+      "shihan_no_honpan": "",
+      "biko": "（1664年 - ）"
+    },
+    {
+      "han": "盛岡藩",
+      "chiho": "東北地方",
+      "kuni": "陸中国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "一関藩",
+      "chiho": "東北地方",
+      "kuni": "陸中国",
+      "shihan_no_honpan": "仙台藩",
+      "biko": "（仙台藩支藩）（1660年 - ）"
+    },
+    {
+      "han": "仙台藩",
+      "chiho": "東北地方",
+      "kuni": "陸前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "岩沼藩",
+      "chiho": "東北地方",
+      "kuni": "陸前国",
+      "shihan_no_honpan": "仙台藩",
+      "biko": "（仙台藩支藩）（1662年 - ）"
+    },
+    {
+      "han": "中津山藩",
+      "chiho": "東北地方",
+      "kuni": "陸前国",
+      "shihan_no_honpan": "仙台藩",
+      "biko": "（仙台藩支藩）（1695年 - ）"
+    },
+    {
+      "han": "久保田藩",
+      "chiho": "東北地方",
+      "kuni": "羽後国",
+      "shihan_no_honpan": "",
+      "biko": "（秋田藩）（1602年 - ）"
+    },
+    {
+      "han": "岩崎藩",
+      "chiho": "東北地方",
+      "kuni": "羽後国",
+      "shihan_no_honpan": "久保田藩",
+      "biko": "（久保田藩支藩）（1701年 - ）"
+    },
+    {
+      "han": "亀田藩",
+      "chiho": "東北地方",
+      "kuni": "羽後国",
+      "shihan_no_honpan": "",
+      "biko": "（1623年 - ）"
+    },
+    {
+      "han": "本荘藩",
+      "chiho": "東北地方",
+      "kuni": "羽後国",
+      "shihan_no_honpan": "",
+      "biko": "（1623年 - ）"
+    },
+    {
+      "han": "矢島藩",
+      "chiho": "東北地方",
+      "kuni": "羽後国",
+      "shihan_no_honpan": "",
+      "biko": "（1640年 - ）"
+    },
+    {
+      "han": "久保田新田藩",
+      "chiho": "東北地方",
+      "kuni": "羽後国",
+      "shihan_no_honpan": "久保田藩",
+      "biko": "（久保田藩支藩）（1701年 - ）"
+    },
+    {
+      "han": "庄内藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（鶴岡藩、大泉藩）（1622年 - ）"
+    },
+    {
+      "han": "出羽松山藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "庄内藩",
+      "biko": "（庄内藩支藩）（1647年 - ）"
+    },
+    {
+      "han": "新庄藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1622年 - ）"
+    },
+    {
+      "han": "山形藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "上山藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1622年 - ）"
+    },
+    {
+      "han": "天童藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1830年 - ）"
+    },
+    {
+      "han": "長瀞藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1798年 - ）"
+    },
+    {
+      "han": "米沢藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "米沢新田藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "米沢藩",
+      "biko": "（米沢藩支藩）（1719年 - ）"
+    },
+    {
+      "han": "大山藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "庄内藩",
+      "biko": "（庄内藩支藩）（1647年 - ）"
+    },
+    {
+      "han": "左沢藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1622年 - ）"
+    },
+    {
+      "han": "仁賀保藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1623年 - ）"
+    },
+    {
+      "han": "出羽丸岡藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1632年 - ）"
+    },
+    {
+      "han": "村山藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1682年 - ）"
+    },
+    {
+      "han": "高畠藩",
+      "chiho": "東北地方",
+      "kuni": "羽前国",
+      "shihan_no_honpan": "",
+      "biko": "（1767年 - ）"
+    },
+    {
+      "han": "相馬中村藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "三春藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1627年 - ）"
+    },
+    {
+      "han": "守山藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "水戸藩",
+      "biko": "（水戸藩支藩）（1700年 - ）"
+    },
+    {
+      "han": "磐城平藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "棚倉藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "湯長谷藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1670年 - ）"
+    },
+    {
+      "han": "泉藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1634年 - ）"
+    },
+    {
+      "han": "白河藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1627年 - ）"
+    },
+    {
+      "han": "白河新田藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "白河藩",
+      "biko": "（白河藩支藩）"
+    },
+    {
+      "han": "浅川藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1662年 - ）"
+    },
+    {
+      "han": "窪田藩",
+      "chiho": "東北地方",
+      "kuni": "磐城国",
+      "shihan_no_honpan": "",
+      "biko": "（1622年 - ）"
+    },
+    {
+      "han": "福島藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1679年 - ）"
+    },
+    {
+      "han": "二本松藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1627年 - ）"
+    },
+    {
+      "han": "梁川藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1683年 - ）"
+    },
+    {
+      "han": "桑折藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1688年 - ）"
+    },
+    {
+      "han": "下手渡藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1806年 - ）"
+    },
+    {
+      "han": "陸奥下村藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1787年 - ）"
+    },
+    {
+      "han": "会津藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "大久保藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1682年 - ）"
+    },
+    {
+      "han": "石川藩",
+      "chiho": "東北地方",
+      "kuni": "岩代国",
+      "shihan_no_honpan": "",
+      "biko": "（1662年 - ）"
+    },
+    {
+      "han": "沼田藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1658年 - ）"
+    },
+    {
+      "han": "前橋藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "安中藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "高崎藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "伊勢崎藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "七日市藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "吉井藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "小幡藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "館林藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "総社藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "那波藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "板鼻藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "矢田藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1709年 - ）"
+    },
+    {
+      "han": "上野豊岡藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "大胡藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "白井藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "青柳藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1614年 - ）"
+    },
+    {
+      "han": "上里見藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1748年 - ）"
+    },
+    {
+      "han": "篠塚藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": "（1747年 - ）"
+    },
+    {
+      "han": "阿保藩",
+      "chiho": "関東地方",
+      "kuni": "上野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "大田原藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "黒羽藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "喜連川藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "烏山藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "宇都宮藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "壬生藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "佐野藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "那須藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "高徳藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1866年 - ）"
+    },
+    {
+      "han": "板橋藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "鹿沼藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1647年 - ）"
+    },
+    {
+      "han": "茂木藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1610年 - ）"
+    },
+    {
+      "han": "真岡藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "下野上田藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1692年 - ）"
+    },
+    {
+      "han": "下野山川藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1635年 - ）"
+    },
+    {
+      "han": "足利藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1688年 - ）"
+    },
+    {
+      "han": "榎本藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1605年 - ）"
+    },
+    {
+      "han": "下野富田藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1613年 - ）"
+    },
+    {
+      "han": "皆川藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "小山藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1608年 - ）"
+    },
+    {
+      "han": "吹上藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1842年 - ）"
+    },
+    {
+      "han": "西方藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "大宮藩",
+      "chiho": "関東地方",
+      "kuni": "下野国",
+      "shihan_no_honpan": "",
+      "biko": "（1684年 - ）"
+    },
+    {
+      "han": "笠間藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（越後国長岡藩支藩。但し議論・諸説あり）（1601年 - ）"
+    },
+    {
+      "han": "水戸藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "常陸宍戸藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "水戸藩",
+      "biko": "（水戸藩支藩）（1602年 - ）"
+    },
+    {
+      "han": "常陸松岡藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "水戸藩",
+      "biko": "（水戸藩支藩）（1602年 - ）"
+    },
+    {
+      "han": "下館藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "常陸府中藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "水戸藩",
+      "biko": "（水戸藩支藩）（1602年 - ）"
+    },
+    {
+      "han": "下妻藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1606年 - ）"
+    },
+    {
+      "han": "土浦藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "谷田部藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "牛久藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1606年 - ）"
+    },
+    {
+      "han": "麻生藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1604年 - ）"
+    },
+    {
+      "han": "額田藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1661年 - ）"
+    },
+    {
+      "han": "松川藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1870年 - ）"
+    },
+    {
+      "han": "保内藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1661年 - ）"
+    },
+    {
+      "han": "真壁藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1606年 - ）"
+    },
+    {
+      "han": "片野藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "柿岡藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1624年 - ）"
+    },
+    {
+      "han": "常陸北条藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1607年 - ）"
+    },
+    {
+      "han": "志筑藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "玉取藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1622年 - ）"
+    },
+    {
+      "han": "小張藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "常陸古渡藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "江戸崎藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "龍ヶ崎藩",
+      "chiho": "関東地方",
+      "kuni": "常陸国",
+      "shihan_no_honpan": "",
+      "biko": "（1871年 - ）"
+    },
+    {
+      "han": "請西藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（貝淵藩）（1825年 - ）"
+    },
+    {
+      "han": "飯野藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1648年 - ）"
+    },
+    {
+      "han": "佐貫藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "一宮藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1826年 - ）"
+    },
+    {
+      "han": "久留里藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "大多喜藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "五井藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1781年 - ）"
+    },
+    {
+      "han": "松尾藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（柴山藩）（1868年 - ）"
+    },
+    {
+      "han": "大網藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1869年 - ）"
+    },
+    {
+      "han": "百首藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1633年 - ）"
+    },
+    {
+      "han": "小久保藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "上総苅谷藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1642年 - ）"
+    },
+    {
+      "han": "姉崎藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1607年 - ）"
+    },
+    {
+      "han": "鶴牧藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1827年 - ）"
+    },
+    {
+      "han": "桜井藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "大多喜新田藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "岩槻藩",
+      "biko": "（岩槻藩支藩）（1651年 - ）"
+    },
+    {
+      "han": "勝浦藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1682年 - ）"
+    },
+    {
+      "han": "菊間藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "潤井戸藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "鶴舞藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "高滝藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "信濃国坂木藩",
+      "biko": "（信濃国坂木藩支藩）（1683年 - ）"
+    },
+    {
+      "han": "上総八幡藩",
+      "chiho": "関東地方",
+      "kuni": "上総国",
+      "shihan_no_honpan": "",
+      "biko": "（1668年 - ）"
+    },
+    {
+      "han": "結城藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "古河藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "関宿藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "高岡藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": "（1640年 - ）"
+    },
+    {
+      "han": "小見川藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "佐倉藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "多古藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "生実藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": "（1623年 - ）"
+    },
+    {
+      "han": "下総山川藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": "（1609年 - ）"
+    },
+    {
+      "han": "大輪藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": "（1658年 - ）"
+    },
+    {
+      "han": "下総山崎藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "守谷藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "矢作藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "下総飯田藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "臼井藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "岩富藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "曾我野藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": "（1870年 - ）"
+    },
+    {
+      "han": "栗原藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "舟戸藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "下総三浦藩",
+      "chiho": "関東地方",
+      "kuni": "下総国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "川越藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "忍藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "岩槻藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "本庄藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "八幡山藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "岡部藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（1649年 - ）"
+    },
+    {
+      "han": "深谷藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "東方藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "騎西藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（私市藩）"
+    },
+    {
+      "han": "武蔵松山藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "野本藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（1661年 - ）"
+    },
+    {
+      "han": "高坂藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（1641年 - ）"
+    },
+    {
+      "han": "久喜藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（1684年 - ）"
+    },
+    {
+      "han": "石戸藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（1633年 - ）"
+    },
+    {
+      "han": "小室藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "原市藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "鳩ヶ谷藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "喜多見藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "六浦藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（武州金沢藩）（1722年 - ）"
+    },
+    {
+      "han": "赤沼藩",
+      "chiho": "関東地方",
+      "kuni": "武蔵国",
+      "shihan_no_honpan": "",
+      "biko": "（赤松藩）（1693年 - ）"
+    },
+    {
+      "han": "安房勝山藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": "（1622年 - ）"
+    },
+    {
+      "han": "館山藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "長尾藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "北条藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": "（1638年 - ）"
+    },
+    {
+      "han": "東条藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": "（1620年 - ）"
+    },
+    {
+      "han": "花房藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "安房三枝藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": "（1638年 - ）"
+    },
+    {
+      "han": "船形藩",
+      "chiho": "関東地方",
+      "kuni": "安房国",
+      "shihan_no_honpan": "",
+      "biko": "（1864年 - ）"
+    },
+    {
+      "han": "玉縄藩",
+      "chiho": "関東地方",
+      "kuni": "相模国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "小田原藩",
+      "chiho": "関東地方",
+      "kuni": "相模国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "荻野山中藩",
+      "chiho": "関東地方",
+      "kuni": "相模国",
+      "shihan_no_honpan": "小田原藩",
+      "biko": "（小田原藩支藩）（1783年 - ）"
+    },
+    {
+      "han": "深見藩",
+      "chiho": "関東地方",
+      "kuni": "相模国",
+      "shihan_no_honpan": "",
+      "biko": "（1682年 - ）"
+    },
+    {
+      "han": "甲府藩",
+      "chiho": "関東地方",
+      "kuni": "甲斐国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "谷村藩",
+      "chiho": "関東地方",
+      "kuni": "甲斐国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "徳美藩",
+      "chiho": "関東地方",
+      "kuni": "甲斐国",
+      "shihan_no_honpan": "",
+      "biko": "（1633年 - ）"
+    },
+    {
+      "han": "甲府新田藩",
+      "chiho": "関東地方",
+      "kuni": "甲斐国",
+      "shihan_no_honpan": "",
+      "biko": "（1709年 - ）"
+    },
+    {
+      "han": "村上藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "黒川藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "郡山藩",
+      "biko": "（郡山藩支藩）（1724年 - ）"
+    },
+    {
+      "han": "三日市藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "郡山藩",
+      "biko": "（郡山藩支藩）（1724年 - ）"
+    },
+    {
+      "han": "新発田藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "村松藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（1639年 - ）"
+    },
+    {
+      "han": "与板藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（1634年 - ）"
+    },
+    {
+      "han": "長岡藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "三根山藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "長岡藩",
+      "biko": "（長岡藩支藩）（1634年 - ）"
+    },
+    {
+      "han": "蔵王堂藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "椎谷藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "高田藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "高柳藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（首城藩）（1702年 - ）"
+    },
+    {
+      "han": "糸魚川藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（1691年 - ）"
+    },
+    {
+      "han": "坂戸藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "三条藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "沢海藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "新発田藩",
+      "biko": "（新発田藩支藩）（1610年 - ）"
+    },
+    {
+      "han": "藤井藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "長峰藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越後国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "富山藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越中国",
+      "shihan_no_honpan": "加賀藩",
+      "biko": "（加賀藩支藩）（1639年 - ）"
+    },
+    {
+      "han": "布市藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越中国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "能登下村藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "能登国",
+      "shihan_no_honpan": "",
+      "biko": "（1689年 - ）"
+    },
+    {
+      "han": "西谷藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "能登国",
+      "shihan_no_honpan": "",
+      "biko": "（1698年 - ）"
+    },
+    {
+      "han": "七尾藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "能登国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "加賀藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "加賀国",
+      "shihan_no_honpan": "",
+      "biko": "（金沢藩）"
+    },
+    {
+      "han": "大聖寺藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "加賀国",
+      "shihan_no_honpan": "加賀藩",
+      "biko": "（加賀藩支藩）（1639年 - ）"
+    },
+    {
+      "han": "大聖寺新田藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "加賀国",
+      "shihan_no_honpan": "大聖寺藩",
+      "biko": "（大聖寺藩支藩）（1692年 - ）"
+    },
+    {
+      "han": "丸岡藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1624年 - ）"
+    },
+    {
+      "han": "福井藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（越前藩）（1601年 - ）"
+    },
+    {
+      "han": "越前勝山藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1623年 - ）"
+    },
+    {
+      "han": "大野藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1624年 - ）"
+    },
+    {
+      "han": "鯖江藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1720年 - ）"
+    },
+    {
+      "han": "敦賀藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "小浜藩",
+      "biko": "（小浜藩支藩）（1682年 - ）"
+    },
+    {
+      "han": "高森藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1697年 - ）"
+    },
+    {
+      "han": "東郷藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "安居藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "吉江藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1648年 - ）"
+    },
+    {
+      "han": "越前松岡藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1648年 - ）"
+    },
+    {
+      "han": "木本藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1624年 - ）"
+    },
+    {
+      "han": "葛野藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "越前国",
+      "shihan_no_honpan": "",
+      "biko": "（1697年 - ）"
+    },
+    {
+      "han": "小浜藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "若狭国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "高浜藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "若狭国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "飯山藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "須坂藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "松代藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（川中島藩）"
+    },
+    {
+      "han": "上田藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "小諸藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "越後国長岡藩",
+      "biko": "（越後国長岡藩支藩）"
+    },
+    {
+      "han": "岩村田藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1703年 - ）"
+    },
+    {
+      "han": "松本藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "田野口藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（竜岡藩）（1863年 - ）"
+    },
+    {
+      "han": "諏訪藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（高島藩）（1601年 - ）"
+    },
+    {
+      "han": "高遠藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "飯田藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "埴科藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "松代藩",
+      "biko": "（松代藩支藩）（1622年 - ）"
+    },
+    {
+      "han": "坂木藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1682年 - ）"
+    },
+    {
+      "han": "長沼藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "高井藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "尾張藩",
+      "biko": "（尾張藩支藩）（1681年 - ）"
+    },
+    {
+      "han": "奥仁科藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "松本藩",
+      "biko": "（松本藩支藩）"
+    },
+    {
+      "han": "高井野藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "近藤藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1610年 - ）"
+    },
+    {
+      "han": "信濃中村藩",
+      "chiho": "北陸・信越地方",
+      "kuni": "信濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "駿府藩",
+      "chiho": "東海地方",
+      "kuni": "駿河国",
+      "shihan_no_honpan": "",
+      "biko": "（静岡藩）（1601年 - ）"
+    },
+    {
+      "han": "沼津藩",
+      "chiho": "東海地方",
+      "kuni": "駿河国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "松長藩",
+      "chiho": "東海地方",
+      "kuni": "駿河国",
+      "shihan_no_honpan": "",
+      "biko": "（1706年 - ）"
+    },
+    {
+      "han": "小島藩",
+      "chiho": "東海地方",
+      "kuni": "駿河国",
+      "shihan_no_honpan": "",
+      "biko": "（1689年 - ）"
+    },
+    {
+      "han": "田中藩",
+      "chiho": "東海地方",
+      "kuni": "駿河国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "川成島藩",
+      "chiho": "東海地方",
+      "kuni": "駿河国",
+      "shihan_no_honpan": "",
+      "biko": "（1857年 - ）"
+    },
+    {
+      "han": "興国寺藩",
+      "chiho": "東海地方",
+      "kuni": "駿河国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "掛川藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "浜松藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "横須賀藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "相良藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": "（1710年 - ）"
+    },
+    {
+      "han": "堀江藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "井伊谷藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "掛塚藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": "（1641年 - ）"
+    },
+    {
+      "han": "遠江久野藩",
+      "chiho": "東海地方",
+      "kuni": "遠江国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "挙母藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1604年 - ）"
+    },
+    {
+      "han": "刈谷藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "重原藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1792年 - ）"
+    },
+    {
+      "han": "大給藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1684年 - ）"
+    },
+    {
+      "han": "岡崎藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "西大平藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1748年 - ）"
+    },
+    {
+      "han": "西端藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1864年 - ）"
+    },
+    {
+      "han": "西尾藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "吉田藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（豊橋藩）（1601年 - ）"
+    },
+    {
+      "han": "田原藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "半原藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "作手藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "新城藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1606年 - ）"
+    },
+    {
+      "han": "畑村藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1688年 - ）"
+    },
+    {
+      "han": "足助藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1683年 - ）"
+    },
+    {
+      "han": "伊保藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "奥殿藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1711年 - ）"
+    },
+    {
+      "han": "三河中島藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1639年 - ）"
+    },
+    {
+      "han": "深溝藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "形原藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1618年 - ）"
+    },
+    {
+      "han": "大浜藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1768年 - ）"
+    },
+    {
+      "han": "三河水野藩",
+      "chiho": "東海地方",
+      "kuni": "三河国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "犬山藩",
+      "chiho": "東海地方",
+      "kuni": "尾張国",
+      "shihan_no_honpan": "",
+      "biko": "（尾張藩附家老）（1868年 - ）"
+    },
+    {
+      "han": "尾張藩",
+      "chiho": "東海地方",
+      "kuni": "尾張国",
+      "shihan_no_honpan": "",
+      "biko": "（名古屋藩）（1607年 - ）"
+    },
+    {
+      "han": "緒川藩",
+      "chiho": "東海地方",
+      "kuni": "尾張国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "尾張黒田藩",
+      "chiho": "東海地方",
+      "kuni": "尾張国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "清洲藩",
+      "chiho": "東海地方",
+      "kuni": "尾張国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "飛騨高山藩",
+      "chiho": "東海地方",
+      "kuni": "飛騨国",
+      "shihan_no_honpan": "",
+      "biko": "（高山藩）"
+    },
+    {
+      "han": "今尾藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（尾張藩附家老）"
+    },
+    {
+      "han": "八幡藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "＜郡上藩＞（1600年 - ）"
+    },
+    {
+      "han": "岐阜藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "苗木藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "大垣藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "加納藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "加賀野井藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "岩村藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "高須藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "尾張藩",
+      "biko": "（尾張藩支藩）（1600年 - ）"
+    },
+    {
+      "han": "揖斐藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "黒野藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "大垣新田藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "大垣藩",
+      "biko": "（大垣藩支藩）（1688年 - ）"
+    },
+    {
+      "han": "福束藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "美濃平塚藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "青野藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1682年 - ）"
+    },
+    {
+      "han": "多良藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "十七条藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1607年 - ）"
+    },
+    {
+      "han": "太田山藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "高富藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1705年 - ）"
+    },
+    {
+      "han": "関藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "上有知藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "岩滝藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1705年 - ）"
+    },
+    {
+      "han": "金山藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "徳野藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1604年 - ）"
+    },
+    {
+      "han": "美濃高松藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "＜松ノ木藩＞"
+    },
+    {
+      "han": "清水藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "曽根藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "野村藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "美濃長谷川藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "美濃脇坂藩",
+      "chiho": "東海地方",
+      "kuni": "美濃国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "長島藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "桑名藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "菰野藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "伊勢亀山藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "神戸藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "津藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（安濃津藩）（1608年 - ）"
+    },
+    {
+      "han": "久居藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "津藩",
+      "biko": "（津藩支藩）（1669年 - ）"
+    },
+    {
+      "han": "八田藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1726年 - ）"
+    },
+    {
+      "han": "伊勢西条藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1727年 - ）"
+    },
+    {
+      "han": "南林崎藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1745年 - ）"
+    },
+    {
+      "han": "伊勢上野藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "伊勢林藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "雲出藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "松坂藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "竹原藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "＜八知藩＞"
+    },
+    {
+      "han": "伊勢岩手藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "田丸藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "井生藩",
+      "chiho": "近畿地方",
+      "kuni": "伊勢国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "伊賀上野藩",
+      "chiho": "近畿地方",
+      "kuni": "伊賀国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "鳥羽藩",
+      "chiho": "近畿地方",
+      "kuni": "志摩国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "朝日山藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1870年 - ）"
+    },
+    {
+      "han": "近江宮川藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1698年 - ）"
+    },
+    {
+      "han": "長浜藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1606年 - ）"
+    },
+    {
+      "han": "彦根藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1606年 - ）"
+    },
+    {
+      "han": "彦根新田藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "彦根藩",
+      "biko": "（彦根藩支藩）（1714年 - ）"
+    },
+    {
+      "han": "大溝藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "朽木藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "堅田藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1698年 - ）"
+    },
+    {
+      "han": "大森藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1622年 - ）"
+    },
+    {
+      "han": "山上藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1698年 - ）"
+    },
+    {
+      "han": "三上藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1698年 - ）"
+    },
+    {
+      "han": "仁正寺藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1620年 - ）"
+    },
+    {
+      "han": "膳所藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "水口藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1682年 - ）"
+    },
+    {
+      "han": "佐和山藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "近江高島藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "大津藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "近江小室藩",
+      "chiho": "近畿地方",
+      "kuni": "近江国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "淀藩",
+      "chiho": "近畿地方",
+      "kuni": "山城国",
+      "shihan_no_honpan": "",
+      "biko": "（1623年 - ）"
+    },
+    {
+      "han": "山城長岡藩",
+      "chiho": "近畿地方",
+      "kuni": "山城国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "伏見藩",
+      "chiho": "近畿地方",
+      "kuni": "山城国",
+      "shihan_no_honpan": "",
+      "biko": "（1607年 - ）"
+    },
+    {
+      "han": "御牧藩",
+      "chiho": "近畿地方",
+      "kuni": "山城国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "柳生藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1636年 - ）"
+    },
+    {
+      "han": "郡山藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "小泉藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "柳本藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "戒重藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "芝村藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1745年 - ）"
+    },
+    {
+      "han": "櫛羅藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1863年 - ）"
+    },
+    {
+      "han": "宇陀松山藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "高取藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "興留藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1679年 - ）"
+    },
+    {
+      "han": "竜田藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "田原本藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1868年 - ）"
+    },
+    {
+      "han": "岸田藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "大和新庄藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "御所藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "大和五条藩",
+      "chiho": "近畿地方",
+      "kuni": "大和国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "紀州藩",
+      "chiho": "近畿地方",
+      "kuni": "紀伊国",
+      "shihan_no_honpan": "",
+      "biko": "（和歌山藩）（1600年 - ）"
+    },
+    {
+      "han": "田辺藩",
+      "chiho": "近畿地方",
+      "kuni": "紀伊国",
+      "shihan_no_honpan": "",
+      "biko": "（紀州藩附家老）（1868年 - ）"
+    },
+    {
+      "han": "新宮藩",
+      "chiho": "近畿地方",
+      "kuni": "紀伊国",
+      "shihan_no_honpan": "",
+      "biko": "（紀州藩附家老）（1868年 - ）"
+    },
+    {
+      "han": "陶器藩",
+      "chiho": "近畿地方",
+      "kuni": "和泉国",
+      "shihan_no_honpan": "",
+      "biko": "（1604年 - ）"
+    },
+    {
+      "han": "伯太藩",
+      "chiho": "近畿地方",
+      "kuni": "和泉国",
+      "shihan_no_honpan": "",
+      "biko": "（大庭寺藩）（1698年 - ）"
+    },
+    {
+      "han": "岸和田藩",
+      "chiho": "近畿地方",
+      "kuni": "和泉国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "谷川藩",
+      "chiho": "近畿地方",
+      "kuni": "和泉国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "吉見藩",
+      "chiho": "近畿地方",
+      "kuni": "和泉国",
+      "shihan_no_honpan": "",
+      "biko": "（1870年 - ）"
+    },
+    {
+      "han": "丹南藩",
+      "chiho": "近畿地方",
+      "kuni": "河内国",
+      "shihan_no_honpan": "",
+      "biko": "（1623年 - ）"
+    },
+    {
+      "han": "狭山藩",
+      "chiho": "近畿地方",
+      "kuni": "河内国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "西代藩",
+      "chiho": "近畿地方",
+      "kuni": "河内国",
+      "shihan_no_honpan": "",
+      "biko": "（1679年 - ）"
+    },
+    {
+      "han": "三田藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "高槻藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "麻田藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "尼崎藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "大坂藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "茨木藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "摂津中島藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": "（1616？年 - ）"
+    },
+    {
+      "han": "味舌藩",
+      "chiho": "近畿地方",
+      "kuni": "摂津国",
+      "shihan_no_honpan": "",
+      "biko": "（ましたはん）"
+    },
+    {
+      "han": "福知山藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "綾部藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": "（1633年 - ）"
+    },
+    {
+      "han": "山家藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "丹波柏原藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "篠山藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": "（1609年 - ）"
+    },
+    {
+      "han": "園部藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "丹波亀山藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "八上藩",
+      "chiho": "近畿地方",
+      "kuni": "丹波国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "峰山藩",
+      "chiho": "近畿地方",
+      "kuni": "丹後国",
+      "shihan_no_honpan": "",
+      "biko": "（1616年 - ）"
+    },
+    {
+      "han": "宮津藩",
+      "chiho": "近畿地方",
+      "kuni": "丹後国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "丹後田辺藩",
+      "chiho": "近畿地方",
+      "kuni": "丹後国",
+      "shihan_no_honpan": "",
+      "biko": "（舞鶴藩）（1622年 - ）"
+    },
+    {
+      "han": "山崎藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "安志藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1716年 - ）"
+    },
+    {
+      "han": "三日月藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1697年 - ）"
+    },
+    {
+      "han": "林田藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1617年 - ）"
+    },
+    {
+      "han": "三草藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1746年 - ）"
+    },
+    {
+      "han": "龍野藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1617年 - ）"
+    },
+    {
+      "han": "小野藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1637年 - ）"
+    },
+    {
+      "han": "姫路藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "赤穂藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "明石藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1617年 - ）"
+    },
+    {
+      "han": "福本藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1662年 - ）"
+    },
+    {
+      "han": "播磨新宮藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1617年 - ）"
+    },
+    {
+      "han": "姫路新田藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1617年 - ）"
+    },
+    {
+      "han": "平福藩",
+      "chiho": "近畿地方",
+      "kuni": "播磨国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "清富藩",
+      "chiho": "近畿地方",
+      "kuni": "但馬国",
+      "shihan_no_honpan": "",
+      "biko": "（1627年 - ）"
+    },
+    {
+      "han": "出石藩",
+      "chiho": "近畿地方",
+      "kuni": "但馬国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "豊岡藩",
+      "chiho": "近畿地方",
+      "kuni": "但馬国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "村岡藩",
+      "chiho": "近畿地方",
+      "kuni": "但馬国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "八木藩",
+      "chiho": "近畿地方",
+      "kuni": "但馬国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "竹田藩",
+      "chiho": "近畿地方",
+      "kuni": "但馬国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "淡路洲本藩",
+      "chiho": "近畿地方",
+      "kuni": "淡路国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "今治藩",
+      "chiho": "近畿地方",
+      "kuni": "淡路国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "姫路藩",
+      "chiho": "近畿地方",
+      "kuni": "淡路国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "徳島藩",
+      "chiho": "近畿地方",
+      "kuni": "淡路国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "鳥取藩",
+      "chiho": "中国地方",
+      "kuni": "因幡国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "鹿野藩",
+      "chiho": "中国地方",
+      "kuni": "因幡国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "鹿奴藩",
+      "chiho": "中国地方",
+      "kuni": "因幡国",
+      "shihan_no_honpan": "",
+      "biko": "（鳥取藩支藩、鳥取東館新田藩）（1685年 - ）"
+    },
+    {
+      "han": "若桜藩",
+      "chiho": "中国地方",
+      "kuni": "因幡国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "若桜藩",
+      "chiho": "中国地方",
+      "kuni": "因幡国",
+      "shihan_no_honpan": "",
+      "biko": "（鳥取藩支藩、鳥取西館新田藩）（1700年 - ）"
+    },
+    {
+      "han": "米子藩",
+      "chiho": "中国地方",
+      "kuni": "伯耆国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "倉吉藩",
+      "chiho": "中国地方",
+      "kuni": "伯耆国",
+      "shihan_no_honpan": "",
+      "biko": "（1614年 - ）"
+    },
+    {
+      "han": "黒坂藩",
+      "chiho": "中国地方",
+      "kuni": "伯耆国",
+      "shihan_no_honpan": "",
+      "biko": "（1610年 - ）"
+    },
+    {
+      "han": "矢橋藩",
+      "chiho": "中国地方",
+      "kuni": "伯耆国",
+      "shihan_no_honpan": "",
+      "biko": "（1610年 - ）"
+    },
+    {
+      "han": "松江藩",
+      "chiho": "中国地方",
+      "kuni": "出雲国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "松江新田藩",
+      "chiho": "中国地方",
+      "kuni": "出雲国",
+      "shihan_no_honpan": "松江藩",
+      "biko": "（松江藩支藩）（1701年 - ）"
+    },
+    {
+      "han": "広瀬藩",
+      "chiho": "中国地方",
+      "kuni": "出雲国",
+      "shihan_no_honpan": "松江藩",
+      "biko": "（松江藩支藩）（1666年 - ）"
+    },
+    {
+      "han": "母里藩",
+      "chiho": "中国地方",
+      "kuni": "出雲国",
+      "shihan_no_honpan": "松江藩",
+      "biko": "（松江藩支藩）（1666年 - ）"
+    },
+    {
+      "han": "津山藩",
+      "chiho": "中国地方",
+      "kuni": "美作国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "美作勝山藩",
+      "chiho": "中国地方",
+      "kuni": "美作国",
+      "shihan_no_honpan": "",
+      "biko": "（1764年 - ）"
+    },
+    {
+      "han": "津山新田藩",
+      "chiho": "中国地方",
+      "kuni": "美作国",
+      "shihan_no_honpan": "津山藩",
+      "biko": "（1）（津山藩支藩）（1676年 - ）"
+    },
+    {
+      "han": "津山新田藩",
+      "chiho": "中国地方",
+      "kuni": "美作国",
+      "shihan_no_honpan": "津山藩",
+      "biko": "（2）（津山藩支藩）（1686年 - ）"
+    },
+    {
+      "han": "美作宮川藩",
+      "chiho": "中国地方",
+      "kuni": "美作国",
+      "shihan_no_honpan": "津山藩",
+      "biko": "（津山藩支藩）（1634年 - 諸説あり）"
+    },
+    {
+      "han": "鶴田藩",
+      "chiho": "中国地方",
+      "kuni": "美作国",
+      "shihan_no_honpan": "",
+      "biko": "（1867年 - ）"
+    },
+    {
+      "han": "吉永藩",
+      "chiho": "中国地方",
+      "kuni": "石見国",
+      "shihan_no_honpan": "",
+      "biko": "（1643年 - ）"
+    },
+    {
+      "han": "浜田藩",
+      "chiho": "中国地方",
+      "kuni": "石見国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "津和野藩",
+      "chiho": "中国地方",
+      "kuni": "石見国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "岡山藩",
+      "chiho": "中国地方",
+      "kuni": "備前国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "児島藩",
+      "chiho": "中国地方",
+      "kuni": "備前国",
+      "shihan_no_honpan": "",
+      "biko": "（1648年 - ）"
+    },
+    {
+      "han": "新見藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1697年 - ）"
+    },
+    {
+      "han": "備中松山藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1617年 - ）"
+    },
+    {
+      "han": "成羽藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1617年 - ）"
+    },
+    {
+      "han": "浅尾藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "足守藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "岡田藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1615年 - ）"
+    },
+    {
+      "han": "庭瀬藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "生坂藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "岡山藩",
+      "biko": "（岡山藩支藩）（1672年 - ）"
+    },
+    {
+      "han": "鴨方藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "岡山藩",
+      "biko": "（岡山藩支藩）（1672年 - ）"
+    },
+    {
+      "han": "西江原藩",
+      "chiho": "中国地方",
+      "kuni": "備中国",
+      "shihan_no_honpan": "",
+      "biko": "（1697年 - ）"
+    },
+    {
+      "han": "三次藩",
+      "chiho": "中国地方",
+      "kuni": "備後国",
+      "shihan_no_honpan": "広島藩",
+      "biko": "（広島藩支藩）（1632年 - ）"
+    },
+    {
+      "han": "備後福山藩",
+      "chiho": "中国地方",
+      "kuni": "備後国",
+      "shihan_no_honpan": "",
+      "biko": "（1619年 - ）"
+    },
+    {
+      "han": "広島藩",
+      "chiho": "中国地方",
+      "kuni": "安芸国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "広島新田藩",
+      "chiho": "中国地方",
+      "kuni": "安芸国",
+      "shihan_no_honpan": "広島藩",
+      "biko": "（広島藩支藩）（1730年 - ）"
+    },
+    {
+      "han": "岩国藩",
+      "chiho": "中国地方",
+      "kuni": "周防国",
+      "shihan_no_honpan": "長州藩",
+      "biko": "（長州藩支藩）（1868年 - ）"
+    },
+    {
+      "han": "徳山藩",
+      "chiho": "中国地方",
+      "kuni": "周防国",
+      "shihan_no_honpan": "下松藩、長州藩",
+      "biko": "（下松藩、長州藩支藩）（1617年 - ）"
+    },
+    {
+      "han": "長州藩",
+      "chiho": "中国地方",
+      "kuni": "長門国",
+      "shihan_no_honpan": "",
+      "biko": "（萩藩、毛利藩）"
+    },
+    {
+      "han": "長府藩",
+      "chiho": "中国地方",
+      "kuni": "長門国",
+      "shihan_no_honpan": "長州藩",
+      "biko": "（長州藩支藩）"
+    },
+    {
+      "han": "清末藩",
+      "chiho": "中国地方",
+      "kuni": "長門国",
+      "shihan_no_honpan": "長府藩",
+      "biko": "（長府藩支藩）（1653年 - ）"
+    },
+    {
+      "han": "高松藩",
+      "chiho": "四国地方",
+      "kuni": "讃岐国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "丸亀藩",
+      "chiho": "四国地方",
+      "kuni": "讃岐国",
+      "shihan_no_honpan": "",
+      "biko": "（1641年 - ）"
+    },
+    {
+      "han": "多度津藩",
+      "chiho": "四国地方",
+      "kuni": "讃岐国",
+      "shihan_no_honpan": "丸亀藩",
+      "biko": "（丸亀藩支藩）（1694年 - ）"
+    },
+    {
+      "han": "徳島藩",
+      "chiho": "四国地方",
+      "kuni": "阿波国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "阿波富田藩",
+      "chiho": "四国地方",
+      "kuni": "阿波国",
+      "shihan_no_honpan": "徳島藩",
+      "biko": "（徳島藩支藩）（1678年 - ）"
+    },
+    {
+      "han": "川之江藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "",
+      "biko": "（1636年 - ）"
+    },
+    {
+      "han": "今治藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "西条藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "紀州藩",
+      "biko": "（紀州藩支藩）（1636年 - ）"
+    },
+    {
+      "han": "小松藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "",
+      "biko": "（1636年 - ）"
+    },
+    {
+      "han": "伊予松山藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "松山新田藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "伊予松山藩",
+      "biko": "（伊予松山藩支藩）（1720年 - ）"
+    },
+    {
+      "han": "大洲藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "",
+      "biko": "（1608年 - ）"
+    },
+    {
+      "han": "新谷藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "大洲藩",
+      "biko": "（大洲藩支藩）（1623年 - ）"
+    },
+    {
+      "han": "伊予吉田藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "宇和島藩",
+      "biko": "（宇和島藩支藩）（1657年 - ）"
+    },
+    {
+      "han": "宇和島藩",
+      "chiho": "四国地方",
+      "kuni": "伊予国",
+      "shihan_no_honpan": "",
+      "biko": "（1608年 - ）"
+    },
+    {
+      "han": "土佐藩",
+      "chiho": "四国地方",
+      "kuni": "土佐国",
+      "shihan_no_honpan": "",
+      "biko": "（高知藩）（1601年 - ）"
+    },
+    {
+      "han": "土佐新田藩",
+      "chiho": "四国地方",
+      "kuni": "土佐国",
+      "shihan_no_honpan": "土佐藩",
+      "biko": "（土佐藩支藩）（1780年 - ）"
+    },
+    {
+      "han": "中村藩",
+      "chiho": "四国地方",
+      "kuni": "土佐国",
+      "shihan_no_honpan": "土佐藩",
+      "biko": "（土佐藩支藩）（1656年 - ）"
+    },
+    {
+      "han": "浦戸藩",
+      "chiho": "四国地方",
+      "kuni": "土佐国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "小倉藩",
+      "chiho": "九州地方",
+      "kuni": "豊前国",
+      "shihan_no_honpan": "",
+      "biko": "（1602年 - ）"
+    },
+    {
+      "han": "千束藩",
+      "chiho": "九州地方",
+      "kuni": "豊前国",
+      "shihan_no_honpan": "小倉藩",
+      "biko": "（小倉藩支藩）（1667年 - ）"
+    },
+    {
+      "han": "中津藩",
+      "chiho": "九州地方",
+      "kuni": "豊前国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "竜王藩",
+      "chiho": "九州地方",
+      "kuni": "豊前国",
+      "shihan_no_honpan": "",
+      "biko": "（1632年 - ）"
+    },
+    {
+      "han": "杵築藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": "（1632年 - ）"
+    },
+    {
+      "han": "高田藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": "（1632年 - ）"
+    },
+    {
+      "han": "日出藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "日田藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "森藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "府内藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "臼杵藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "佐伯藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": "（1601年 - ）"
+    },
+    {
+      "han": "岡藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "豊後高松藩",
+      "chiho": "九州地方",
+      "kuni": "豊後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "東蓮寺藩",
+      "chiho": "九州地方",
+      "kuni": "筑前国",
+      "shihan_no_honpan": "福岡藩",
+      "biko": "（福岡藩支藩）（1623年 - ）"
+    },
+    {
+      "han": "福岡藩",
+      "chiho": "九州地方",
+      "kuni": "筑前国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "秋月藩",
+      "chiho": "九州地方",
+      "kuni": "筑前国",
+      "shihan_no_honpan": "福岡藩",
+      "biko": "（福岡藩支藩）（1623年 - ）"
+    },
+    {
+      "han": "松崎藩",
+      "chiho": "九州地方",
+      "kuni": "筑後国",
+      "shihan_no_honpan": "久留米藩",
+      "biko": "（久留米藩支藩）（1668年 - ）"
+    },
+    {
+      "han": "久留米藩",
+      "chiho": "九州地方",
+      "kuni": "筑後国",
+      "shihan_no_honpan": "",
+      "biko": "（1620年 - ）"
+    },
+    {
+      "han": "柳河藩",
+      "chiho": "九州地方",
+      "kuni": "筑後国",
+      "shihan_no_honpan": "",
+      "biko": "（1600年 - ）"
+    },
+    {
+      "han": "三池藩",
+      "chiho": "九州地方",
+      "kuni": "筑後国",
+      "shihan_no_honpan": "",
+      "biko": "（1621年 - ）"
+    },
+    {
+      "han": "唐津藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "平戸藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "平戸新田藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "平戸藩",
+      "biko": "（平戸藩支藩）（1689年 - ）"
+    },
+    {
+      "han": "小城藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "佐賀藩",
+      "biko": "（佐賀藩支藩）（1642年 - ）"
+    },
+    {
+      "han": "蓮池藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "佐賀藩",
+      "biko": "（佐賀藩支藩）（1642年 - ）"
+    },
+    {
+      "han": "佐賀藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "鹿島藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "佐賀藩",
+      "biko": "（佐賀藩支藩）（1610年 - ）"
+    },
+    {
+      "han": "大村藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "島原藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "福江藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "",
+      "biko": "（五島藩）"
+    },
+    {
+      "han": "富江藩",
+      "chiho": "九州地方",
+      "kuni": "肥前国",
+      "shihan_no_honpan": "五島藩",
+      "biko": "（五島藩支藩）"
+    },
+    {
+      "han": "対馬府中藩",
+      "chiho": "九州地方",
+      "kuni": "対馬国",
+      "shihan_no_honpan": "",
+      "biko": "（厳原藩）"
+    },
+    {
+      "han": "高瀬藩",
+      "chiho": "九州地方",
+      "kuni": "肥後国",
+      "shihan_no_honpan": "熊本藩",
+      "biko": "（熊本藩支藩）（1666年 - ）"
+    },
+    {
+      "han": "熊本藩",
+      "chiho": "九州地方",
+      "kuni": "肥後国",
+      "shihan_no_honpan": "",
+      "biko": "（肥後藩）"
+    },
+    {
+      "han": "宇土藩",
+      "chiho": "九州地方",
+      "kuni": "肥後国",
+      "shihan_no_honpan": "熊本藩",
+      "biko": "（熊本藩支藩）（1646年 - ）"
+    },
+    {
+      "han": "人吉藩",
+      "chiho": "九州地方",
+      "kuni": "肥後国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "富岡藩",
+      "chiho": "九州地方",
+      "kuni": "肥後国",
+      "shihan_no_honpan": "",
+      "biko": "（天草藩）（1638年 - ）"
+    },
+    {
+      "han": "延岡藩",
+      "chiho": "九州地方",
+      "kuni": "日向国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "高鍋藩",
+      "chiho": "九州地方",
+      "kuni": "日向国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "佐土原藩",
+      "chiho": "九州地方",
+      "kuni": "日向国",
+      "shihan_no_honpan": "",
+      "biko": "（1603年 - ）"
+    },
+    {
+      "han": "飫肥藩",
+      "chiho": "九州地方",
+      "kuni": "日向国",
+      "shihan_no_honpan": "",
+      "biko": ""
+    },
+    {
+      "han": "薩摩藩",
+      "chiho": "九州地方",
+      "kuni": "薩摩国",
+      "shihan_no_honpan": "",
+      "biko": "（鹿児島藩）"
+    },
+    {
+      "han": "琉球藩",
+      "chiho": "琉球諸島（明治初期）",
+      "kuni": "",
+      "shihan_no_honpan": "",
+      "biko": "（1872年 - ）"
+    }
+  ],
+  "meta": {
+    "title": "藩の一覧（旧国別） - Free Download",
+    "description": "江戸時代を中心とする日本の藩を地方・旧国（令制国）別にまとめた一覧。支藩の場合は本藩、存続期間などの備考付き。 Contains 548 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "藩の一覧（旧国別） | ListBase",
+    "seo_description": "Download 藩の一覧（旧国別） — 548 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 548 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/藩の一覧"
+    ]
+  }
+}

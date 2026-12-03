@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-02T02:23:58.331Z",
-  "total_datasets": 647,
-  "total_records": 472456,
+  "generated": "2026-12-03T02:21:17.326Z",
+  "total_datasets": 648,
+  "total_records": 473004,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -7542,6 +7542,32 @@
         "xlsx": {
           "name": "ja-gengo-ichiran_JA.xlsx",
           "size": 24806
+        }
+      }
+    },
+    {
+      "id": "ja-han-ichiran",
+      "name": "藩の一覧（旧国別）",
+      "category": "history",
+      "record_count": 548,
+      "columns": [
+        "han",
+        "chiho",
+        "kuni",
+        "shihan_no_honpan",
+        "biko"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/藩の一覧",
+      "updated": "2026-12",
+      "size": 91101,
+      "files": {
+        "csv": {
+          "name": "ja-han-ichiran_JA.csv",
+          "size": 35241
+        },
+        "xlsx": {
+          "name": "ja-han-ichiran_JA.xlsx",
+          "size": 23460
         }
       }
     },
