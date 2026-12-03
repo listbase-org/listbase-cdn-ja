@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-03T02:21:17.326Z",
-  "total_datasets": 648,
-  "total_records": 473004,
+  "generated": "2026-12-03T02:21:28.280Z",
+  "total_datasets": 649,
+  "total_records": 473024,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2679,6 +2679,30 @@
         "xlsx": {
           "name": "ja-nihonshu-meka_JA.xlsx",
           "size": 50246
+        }
+      }
+    },
+    {
+      "id": "ja-sakamai-seisanryo-juni-2022",
+      "name": "酒米の品種別生産量順位（2022年）",
+      "category": "food",
+      "record_count": 20,
+      "columns": [
+        "juni",
+        "hinshu_mei",
+        "hasshochi"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/酒米",
+      "updated": "2026-12",
+      "size": 3491,
+      "files": {
+        "csv": {
+          "name": "ja-sakamai-seisanryo-juni-2022_JA.csv",
+          "size": 630
+        },
+        "xlsx": {
+          "name": "ja-sakamai-seisanryo-juni-2022_JA.xlsx",
+          "size": 7368
         }
       }
     },

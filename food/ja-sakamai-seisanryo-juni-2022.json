@@ -1,0 +1,141 @@
+{
+  "id": "ja-sakamai-seisanryo-juni-2022",
+  "name": "酒米の品種別生産量順位（2022年）",
+  "title": "酒米の品種別生産量順位（2022年）",
+  "description": "日本酒造りに使われる酒造好適米（酒米）の2022年生産量上位20品種の順位と発祥地（山田錦・五百万石・美山錦など）。",
+  "category": "food",
+  "source": "https://ja.wikipedia.org/wiki/酒米",
+  "source_url": "https://ja.wikipedia.org/wiki/酒米",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "juni",
+      "label": "Juni",
+      "type": "number"
+    },
+    {
+      "key": "hinshu_mei",
+      "label": "Hinshu Mei",
+      "type": "string"
+    },
+    {
+      "key": "hasshochi",
+      "label": "Hasshochi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "juni": 1,
+      "hinshu_mei": "山田錦",
+      "hasshochi": "兵庫県"
+    },
+    {
+      "juni": 2,
+      "hinshu_mei": "五百万石",
+      "hasshochi": "新潟県"
+    },
+    {
+      "juni": 3,
+      "hinshu_mei": "美山錦",
+      "hasshochi": "長野県"
+    },
+    {
+      "juni": 4,
+      "hinshu_mei": "雄町",
+      "hasshochi": "岡山県"
+    },
+    {
+      "juni": 5,
+      "hinshu_mei": "秋田酒こまち",
+      "hasshochi": "秋田県"
+    },
+    {
+      "juni": 6,
+      "hinshu_mei": "出羽燦々",
+      "hasshochi": "山形県"
+    },
+    {
+      "juni": 7,
+      "hinshu_mei": "夢の香",
+      "hasshochi": "福島県"
+    },
+    {
+      "juni": 8,
+      "hinshu_mei": "越淡麗",
+      "hasshochi": "新潟県"
+    },
+    {
+      "juni": 9,
+      "hinshu_mei": "吟風",
+      "hasshochi": "北海道"
+    },
+    {
+      "juni": 10,
+      "hinshu_mei": "ひとごこち",
+      "hasshochi": "長野県"
+    },
+    {
+      "juni": 11,
+      "hinshu_mei": "八反錦1号",
+      "hasshochi": "広島県"
+    },
+    {
+      "juni": 12,
+      "hinshu_mei": "華吹雪",
+      "hasshochi": "青森県"
+    },
+    {
+      "juni": 13,
+      "hinshu_mei": "愛山",
+      "hasshochi": "兵庫県"
+    },
+    {
+      "juni": 14,
+      "hinshu_mei": "蔵の華",
+      "hasshochi": "宮城県"
+    },
+    {
+      "juni": 15,
+      "hinshu_mei": "飛騨誉",
+      "hasshochi": "岐阜県"
+    },
+    {
+      "juni": 16,
+      "hinshu_mei": "彗星",
+      "hasshochi": "北海道"
+    },
+    {
+      "juni": 17,
+      "hinshu_mei": "出羽の里",
+      "hasshochi": "山形県"
+    },
+    {
+      "juni": 18,
+      "hinshu_mei": "吟ぎんが",
+      "hasshochi": "岩手県"
+    },
+    {
+      "juni": 19,
+      "hinshu_mei": "きたしずく",
+      "hasshochi": "北海道"
+    },
+    {
+      "juni": 20,
+      "hinshu_mei": "白鶴錦",
+      "hasshochi": "兵庫県"
+    }
+  ],
+  "meta": {
+    "title": "酒米の品種別生産量順位（2022年） - Free Download",
+    "description": "日本酒造りに使われる酒造好適米（酒米）の2022年生産量上位20品種の順位と発祥地（山田錦・五百万石・美山錦など）。 Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "酒米の品種別生産量順位（2022年） | ListBase",
+    "seo_description": "Download 酒米の品種別生産量順位（2022年） — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/酒米"
+    ]
+  }
+}
