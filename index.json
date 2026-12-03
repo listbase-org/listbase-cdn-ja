@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-03T02:21:28.280Z",
-  "total_datasets": 649,
-  "total_records": 473024,
+  "generated": "2026-12-03T02:21:40.509Z",
+  "total_datasets": 650,
+  "total_records": 473111,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -7484,6 +7484,31 @@
         "xlsx": {
           "name": "ja-todofuken-jisatsu_JA.xlsx",
           "size": 13306
+        }
+      }
+    },
+    {
+      "id": "ja-tokutei-kino-byoin",
+      "name": "特定機能病院一覧",
+      "category": "health",
+      "record_count": 87,
+      "columns": [
+        "byoin_mei",
+        "chiho",
+        "todofuken",
+        "shozaichi"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/特定機能病院",
+      "updated": "2026-12",
+      "size": 18699,
+      "files": {
+        "csv": {
+          "name": "ja-tokutei-kino-byoin_JA.csv",
+          "size": 9409
+        },
+        "xlsx": {
+          "name": "ja-tokutei-kino-byoin_JA.xlsx",
+          "size": 11212
         }
       }
     },

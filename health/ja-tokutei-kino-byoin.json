@@ -1,0 +1,568 @@
+{
+  "id": "ja-tokutei-kino-byoin",
+  "name": "特定機能病院一覧",
+  "title": "特定機能病院一覧",
+  "description": "医療法に基づき厚生労働大臣の承認を受けた全国の特定機能病院（高度医療を提供する大学病院・がんセンター等）の一覧。地方・都道府県・所在地付き。",
+  "category": "health",
+  "source": "https://ja.wikipedia.org/wiki/特定機能病院",
+  "source_url": "https://ja.wikipedia.org/wiki/特定機能病院",
+  "updated": "2026-12",
+  "record_count": 87,
+  "columns": [
+    {
+      "key": "byoin_mei",
+      "label": "Byoin Mei",
+      "type": "string"
+    },
+    {
+      "key": "chiho",
+      "label": "Chiho",
+      "type": "string"
+    },
+    {
+      "key": "todofuken",
+      "label": "Todofuken",
+      "type": "string"
+    },
+    {
+      "key": "shozaichi",
+      "label": "Shozaichi",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "byoin_mei": "旭川医科大学病院",
+      "chiho": "北海道地方",
+      "todofuken": "北海道",
+      "shozaichi": "北海道旭川市緑が丘東2条1丁目1番1号"
+    },
+    {
+      "byoin_mei": "札幌医科大学附属病院",
+      "chiho": "北海道地方",
+      "todofuken": "北海道",
+      "shozaichi": "北海道札幌市中央区南1条西16丁目291番地"
+    },
+    {
+      "byoin_mei": "北海道大学病院",
+      "chiho": "北海道地方",
+      "todofuken": "北海道",
+      "shozaichi": "北海道札幌市北区北14条西5丁目"
+    },
+    {
+      "byoin_mei": "弘前大学医学部附属病院",
+      "chiho": "東北地方",
+      "todofuken": "青森県",
+      "shozaichi": "青森県弘前市大字本町53番地"
+    },
+    {
+      "byoin_mei": "岩手医科大学附属病院",
+      "chiho": "東北地方",
+      "todofuken": "岩手県",
+      "shozaichi": "岩手県紫波郡矢巾町医大通2丁目1番1号"
+    },
+    {
+      "byoin_mei": "東北大学病院",
+      "chiho": "東北地方",
+      "todofuken": "宮城県",
+      "shozaichi": "宮城県仙台市青葉区星陵町1番1号"
+    },
+    {
+      "byoin_mei": "秋田大学医学部附属病院",
+      "chiho": "東北地方",
+      "todofuken": "秋田県",
+      "shozaichi": "秋田県秋田市広面字蓮沼44番地2"
+    },
+    {
+      "byoin_mei": "山形大学医学部附属病院",
+      "chiho": "東北地方",
+      "todofuken": "山形県",
+      "shozaichi": "山形県山形市飯田西2丁目2番2号"
+    },
+    {
+      "byoin_mei": "福島県立医科大学附属病院",
+      "chiho": "東北地方",
+      "todofuken": "福島県",
+      "shozaichi": "福島県福島市光が丘1番地"
+    },
+    {
+      "byoin_mei": "筑波大学附属病院",
+      "chiho": "関東地方",
+      "todofuken": "茨城県",
+      "shozaichi": "茨城県つくば市天久保二丁目1番地1"
+    },
+    {
+      "byoin_mei": "自治医科大学附属病院",
+      "chiho": "関東地方",
+      "todofuken": "栃木県",
+      "shozaichi": "栃木県下野市薬師寺3311番地1"
+    },
+    {
+      "byoin_mei": "獨協医科大学病院",
+      "chiho": "関東地方",
+      "todofuken": "栃木県",
+      "shozaichi": "栃木県下都賀郡壬生町大字北小林880番地"
+    },
+    {
+      "byoin_mei": "群馬大学医学部附属病院",
+      "chiho": "関東地方",
+      "todofuken": "群馬県",
+      "shozaichi": "群馬県前橋市昭和町三丁目39番15号"
+    },
+    {
+      "byoin_mei": "埼玉医科大学病院",
+      "chiho": "関東地方",
+      "todofuken": "埼玉県",
+      "shozaichi": "埼玉県入間郡毛呂山町毛呂本郷38番地"
+    },
+    {
+      "byoin_mei": "防衛医科大学校病院",
+      "chiho": "関東地方",
+      "todofuken": "埼玉県",
+      "shozaichi": "埼玉県所沢市並木三丁目2番"
+    },
+    {
+      "byoin_mei": "千葉大学医学部附属病院",
+      "chiho": "関東地方",
+      "todofuken": "千葉県",
+      "shozaichi": "千葉県千葉市中央区亥鼻一丁目8番1号"
+    },
+    {
+      "byoin_mei": "国立がん研究センター東病院",
+      "chiho": "関東地方",
+      "todofuken": "千葉県",
+      "shozaichi": "千葉県柏市柏の葉6丁目5番地1号"
+    },
+    {
+      "byoin_mei": "がん研究会有明病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都江東区有明三丁目8番31号"
+    },
+    {
+      "byoin_mei": "杏林大学医学部付属病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都三鷹市新川六丁目20番2号"
+    },
+    {
+      "byoin_mei": "慶應義塾大学病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都新宿区信濃町35番地"
+    },
+    {
+      "byoin_mei": "国立がん研究センター中央病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都中央区築地五丁目1番1号"
+    },
+    {
+      "byoin_mei": "国立国際医療研究センター病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都新宿区戸山一丁目21番1号"
+    },
+    {
+      "byoin_mei": "順天堂大学医学部附属順天堂医院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都文京区本郷三丁目1番3号"
+    },
+    {
+      "byoin_mei": "昭和医科大学病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都品川区旗の台一丁目5番8号"
+    },
+    {
+      "byoin_mei": "聖路加国際病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都中央区明石町9番1号"
+    },
+    {
+      "byoin_mei": "帝京大学医学部附属病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都板橋区加賀二丁目11番1号"
+    },
+    {
+      "byoin_mei": "東京科学大学病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都文京区湯島一丁目5番45号"
+    },
+    {
+      "byoin_mei": "東京医科大学病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都新宿区西新宿6丁目7番1号"
+    },
+    {
+      "byoin_mei": "東京慈恵会医科大学附属病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都港区西新橋三丁目19番18号"
+    },
+    {
+      "byoin_mei": "東京大学医学部附属病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都文京区本郷七丁目3番1号"
+    },
+    {
+      "byoin_mei": "東邦大学医療センター大森病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都大田区大森西六丁目11番1号"
+    },
+    {
+      "byoin_mei": "日本医科大学付属病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都文京区千駄木一丁目1番5号"
+    },
+    {
+      "byoin_mei": "日本大学医学部附属板橋病院",
+      "chiho": "関東地方",
+      "todofuken": "東京都",
+      "shozaichi": "東京都板橋区大谷口上町30番1号"
+    },
+    {
+      "byoin_mei": "北里大学病院",
+      "chiho": "関東地方",
+      "todofuken": "神奈川県",
+      "shozaichi": "神奈川県相模原市南区北里一丁目15番1号"
+    },
+    {
+      "byoin_mei": "聖マリアンナ医科大学病院",
+      "chiho": "関東地方",
+      "todofuken": "神奈川県",
+      "shozaichi": "神奈川県川崎市宮前区菅生二丁目16番1号"
+    },
+    {
+      "byoin_mei": "東海大学医学部付属病院",
+      "chiho": "関東地方",
+      "todofuken": "神奈川県",
+      "shozaichi": "神奈川県伊勢原市下糟屋143番地"
+    },
+    {
+      "byoin_mei": "横浜市立大学附属病院",
+      "chiho": "関東地方",
+      "todofuken": "神奈川県",
+      "shozaichi": "神奈川県横浜市金沢区福浦三丁目9番"
+    },
+    {
+      "byoin_mei": "山梨大学医学部附属病院",
+      "chiho": "中部地方",
+      "todofuken": "山梨県",
+      "shozaichi": "山梨県中央市下河東1110番地"
+    },
+    {
+      "byoin_mei": "新潟大学医歯学総合病院",
+      "chiho": "中部地方",
+      "todofuken": "新潟県",
+      "shozaichi": "新潟県新潟市中央区旭町通1番町754番地"
+    },
+    {
+      "byoin_mei": "信州大学医学部附属病院",
+      "chiho": "中部地方",
+      "todofuken": "長野県",
+      "shozaichi": "長野県松本市旭3丁目1番1号"
+    },
+    {
+      "byoin_mei": "富山大学附属病院",
+      "chiho": "中部地方",
+      "todofuken": "富山県",
+      "shozaichi": "富山県富山市杉谷2630番地"
+    },
+    {
+      "byoin_mei": "金沢医科大学病院",
+      "chiho": "中部地方",
+      "todofuken": "石川県",
+      "shozaichi": "石川県河北郡内灘町大学1丁目1番"
+    },
+    {
+      "byoin_mei": "金沢大学附属病院",
+      "chiho": "中部地方",
+      "todofuken": "石川県",
+      "shozaichi": "石川県金沢市宝町13番地の1"
+    },
+    {
+      "byoin_mei": "福井大学医学部附属病院",
+      "chiho": "中部地方",
+      "todofuken": "福井県",
+      "shozaichi": "福井県吉田郡永平寺町松岡下合月第23号3番地"
+    },
+    {
+      "byoin_mei": "岐阜大学医学部附属病院",
+      "chiho": "中部地方",
+      "todofuken": "岐阜県",
+      "shozaichi": "岐阜県岐阜市柳戸1番1"
+    },
+    {
+      "byoin_mei": "静岡県立静岡がんセンター",
+      "chiho": "中部地方",
+      "todofuken": "静岡県",
+      "shozaichi": "静岡県長泉町下長窪1007番地"
+    },
+    {
+      "byoin_mei": "浜松医科大学医学部附属病院",
+      "chiho": "中部地方",
+      "todofuken": "静岡県",
+      "shozaichi": "静岡県浜松市中央区半田山1丁目20番1号"
+    },
+    {
+      "byoin_mei": "愛知医科大学病院",
+      "chiho": "中部地方",
+      "todofuken": "愛知県",
+      "shozaichi": "愛知県長久手市岩作雁又21番地"
+    },
+    {
+      "byoin_mei": "名古屋市立大学病院",
+      "chiho": "中部地方",
+      "todofuken": "愛知県",
+      "shozaichi": "愛知県名古屋市瑞穂区瑞穂町字川澄1番地"
+    },
+    {
+      "byoin_mei": "名古屋大学医学部附属病院",
+      "chiho": "中部地方",
+      "todofuken": "愛知県",
+      "shozaichi": "愛知県名古屋市昭和区鶴舞町65番地"
+    },
+    {
+      "byoin_mei": "藤田医科大学病院",
+      "chiho": "中部地方",
+      "todofuken": "愛知県",
+      "shozaichi": "愛知県豊明市沓掛町田楽ヶ窪1番地の98"
+    },
+    {
+      "byoin_mei": "滋賀医科大学医学部附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "滋賀県",
+      "shozaichi": "滋賀県大津市瀬田月輪町"
+    },
+    {
+      "byoin_mei": "京都大学医学部附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "京都府",
+      "shozaichi": "京都府京都市左京区聖護院川原町54番地"
+    },
+    {
+      "byoin_mei": "京都府立医科大学附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "京都府",
+      "shozaichi": "京都府京都市上京区河原町通広小路上る梶井町465番地"
+    },
+    {
+      "byoin_mei": "大阪医科薬科大学病院",
+      "chiho": "近畿地方",
+      "todofuken": "大阪府",
+      "shozaichi": "大阪府高槻市大学町2番7号"
+    },
+    {
+      "byoin_mei": "大阪公立大学医学部附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "大阪府",
+      "shozaichi": "大阪府大阪市阿倍野区旭町1丁目5番7号"
+    },
+    {
+      "byoin_mei": "大阪国際がんセンター（旧",
+      "chiho": "近畿地方",
+      "todofuken": "大阪府",
+      "shozaichi": "大阪府立成人病センター）：大阪市中央区大手前3丁目1番69号"
+    },
+    {
+      "byoin_mei": "大阪大学医学部附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "大阪府",
+      "shozaichi": "大阪府吹田市山田丘2番15号"
+    },
+    {
+      "byoin_mei": "関西医科大学附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "大阪府",
+      "shozaichi": "大阪府枚方市新町2丁目3番1号（旧本院は附属滝井病院となった）"
+    },
+    {
+      "byoin_mei": "近畿大学病院",
+      "chiho": "近畿地方",
+      "todofuken": "大阪府",
+      "shozaichi": "大阪府大阪狭山市大野東377番地の2"
+    },
+    {
+      "byoin_mei": "国立循環器病研究センター",
+      "chiho": "近畿地方",
+      "todofuken": "大阪府",
+      "shozaichi": "大阪府吹田市岸部新町6番1号"
+    },
+    {
+      "byoin_mei": "神戸大学医学部附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "兵庫県",
+      "shozaichi": "兵庫県神戸市中央区楠町7丁目5番2号"
+    },
+    {
+      "byoin_mei": "兵庫医科大学病院",
+      "chiho": "近畿地方",
+      "todofuken": "兵庫県",
+      "shozaichi": "兵庫県西宮市武庫川町1番1号"
+    },
+    {
+      "byoin_mei": "奈良県立医科大学附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "奈良県",
+      "shozaichi": "奈良県橿原市四条町840番地"
+    },
+    {
+      "byoin_mei": "和歌山県立医科大学附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "和歌山県",
+      "shozaichi": "和歌山県和歌山市紀三井寺811番地の1"
+    },
+    {
+      "byoin_mei": "三重大学医学部附属病院",
+      "chiho": "近畿地方",
+      "todofuken": "三重県",
+      "shozaichi": "三重県津市江戸橋2丁目174番地"
+    },
+    {
+      "byoin_mei": "鳥取大学医学部附属病院",
+      "chiho": "中国地方",
+      "todofuken": "鳥取県",
+      "shozaichi": "鳥取県米子市西町36番地の1"
+    },
+    {
+      "byoin_mei": "島根大学医学部附属病院",
+      "chiho": "中国地方",
+      "todofuken": "島根県",
+      "shozaichi": "島根県出雲市塩冶町89番地の1"
+    },
+    {
+      "byoin_mei": "岡山大学病院",
+      "chiho": "中国地方",
+      "todofuken": "岡山県",
+      "shozaichi": "岡山県岡山市北区鹿田町2丁目5番1号"
+    },
+    {
+      "byoin_mei": "川崎医科大学附属病院",
+      "chiho": "中国地方",
+      "todofuken": "岡山県",
+      "shozaichi": "岡山県倉敷市松島577番地"
+    },
+    {
+      "byoin_mei": "広島大学病院",
+      "chiho": "中国地方",
+      "todofuken": "広島県",
+      "shozaichi": "広島県広島市南区霞1丁目2番3号"
+    },
+    {
+      "byoin_mei": "山口大学医学部附属病院",
+      "chiho": "中国地方",
+      "todofuken": "山口県",
+      "shozaichi": "山口県宇部市南小串1丁目1番1号"
+    },
+    {
+      "byoin_mei": "徳島大学病院",
+      "chiho": "四国地方",
+      "todofuken": "徳島県",
+      "shozaichi": "徳島県徳島市蔵本2丁目50番1号"
+    },
+    {
+      "byoin_mei": "香川大学医学部附属病院",
+      "chiho": "四国地方",
+      "todofuken": "香川県",
+      "shozaichi": "香川県木田郡三木町大字池戸1750番地の1"
+    },
+    {
+      "byoin_mei": "愛媛大学医学部附属病院",
+      "chiho": "四国地方",
+      "todofuken": "愛媛県",
+      "shozaichi": "愛媛県東温市志津川"
+    },
+    {
+      "byoin_mei": "高知大学医学部附属病院",
+      "chiho": "四国地方",
+      "todofuken": "高知県",
+      "shozaichi": "高知県南国市岡豊町小蓮185番地の1"
+    },
+    {
+      "byoin_mei": "九州大学病院",
+      "chiho": "九州地方",
+      "todofuken": "福岡県",
+      "shozaichi": "福岡県福岡市東区馬出3丁目1番1号"
+    },
+    {
+      "byoin_mei": "久留米大学病院",
+      "chiho": "九州地方",
+      "todofuken": "福岡県",
+      "shozaichi": "福岡県久留米市旭町67番地"
+    },
+    {
+      "byoin_mei": "産業医科大学病院",
+      "chiho": "九州地方",
+      "todofuken": "福岡県",
+      "shozaichi": "福岡県北九州市八幡西区医生ヶ丘1番1号"
+    },
+    {
+      "byoin_mei": "福岡大学病院",
+      "chiho": "九州地方",
+      "todofuken": "福岡県",
+      "shozaichi": "福岡県福岡市城南区七隈7丁目45番1号"
+    },
+    {
+      "byoin_mei": "佐賀大学医学部附属病院",
+      "chiho": "九州地方",
+      "todofuken": "佐賀県",
+      "shozaichi": "佐賀県佐賀市鍋島5丁目1番1号"
+    },
+    {
+      "byoin_mei": "長崎大学病院",
+      "chiho": "九州地方",
+      "todofuken": "長崎県",
+      "shozaichi": "長崎県長崎市坂本1丁目7番1号"
+    },
+    {
+      "byoin_mei": "熊本大学病院",
+      "chiho": "九州地方",
+      "todofuken": "熊本県",
+      "shozaichi": "熊本県熊本市中央区本荘1丁目1番1号"
+    },
+    {
+      "byoin_mei": "大分大学医学部附属病院",
+      "chiho": "九州地方",
+      "todofuken": "大分県",
+      "shozaichi": "大分県由布市挾間町医大ヶ丘1丁目1番地"
+    },
+    {
+      "byoin_mei": "宮崎大学医学部附属病院",
+      "chiho": "九州地方",
+      "todofuken": "宮崎県",
+      "shozaichi": "宮崎県宮崎市清武町木原5200番地"
+    },
+    {
+      "byoin_mei": "鹿児島大学病院",
+      "chiho": "九州地方",
+      "todofuken": "鹿児島県",
+      "shozaichi": "鹿児島県鹿児島市桜ヶ丘8丁目35番1号"
+    },
+    {
+      "byoin_mei": "琉球大学病院",
+      "chiho": "沖縄地方",
+      "todofuken": "沖縄県",
+      "shozaichi": "沖縄県宜野湾市字喜友名1076番地"
+    }
+  ],
+  "meta": {
+    "title": "特定機能病院一覧 - Free Download",
+    "description": "医療法に基づき厚生労働大臣の承認を受けた全国の特定機能病院（高度医療を提供する大学病院・がんセンター等）の一覧。地方・都道府県・所在地付き。 Contains 87 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "特定機能病院一覧 | ListBase",
+    "seo_description": "Download 特定機能病院一覧 — 87 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 87 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/特定機能病院"
+    ]
+  }
+}
