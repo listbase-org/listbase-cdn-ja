@@ -1,0 +1,1178 @@
+{
+  "id": "ja-record-gaisha-ichiran",
+  "name": "日本のレコード会社一覧",
+  "title": "日本のレコード会社一覧",
+  "description": "日本で音楽ソフトを発売する（またはかつて発売した）レコード会社・レーベルの一覧。系列（メジャー系、放送局系、独立系など）、現存・消滅の別、日本レコード協会の会員区分（2024年4月現在）付き。",
+  "category": "music",
+  "source": "https://ja.wikipedia.org/wiki/日本のレコード会社一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/日本のレコード会社一覧",
+  "updated": "2026-12",
+  "record_count": 161,
+  "columns": [
+    {
+      "key": "kaisha_mei",
+      "label": "Kaisha Mei",
+      "type": "string"
+    },
+    {
+      "key": "bikou",
+      "label": "Bikou",
+      "type": "string"
+    },
+    {
+      "key": "bunrui",
+      "label": "Bunrui",
+      "type": "string"
+    },
+    {
+      "key": "jotai",
+      "label": "Jotai",
+      "type": "string"
+    },
+    {
+      "key": "riaj_kaiin",
+      "label": "Riaj Kaiin",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kaisha_mei": "ユニバーサルミュージック",
+      "bikou": "",
+      "bunrui": "欧米メジャー系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "A-Sketch",
+      "bikou": "",
+      "bunrui": "欧米メジャー系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "ワーナーミュージック・ジャパン",
+      "bikou": "",
+      "bunrui": "欧米メジャー系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "ソニー・ミュージックエンタテインメント",
+      "bikou": "",
+      "bunrui": "AV機器・楽器メーカー系",
+      "jotai": "現存",
+      "riaj_kaiin": "賛助会員"
+    },
+    {
+      "kaisha_mei": "ソニー・ミュージックレーベルズ",
+      "bikou": "",
+      "bunrui": "AV機器・楽器メーカー系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "アニプレックス",
+      "bikou": "",
+      "bunrui": "AV機器・楽器メーカー系",
+      "jotai": "現存",
+      "riaj_kaiin": "賛助会員"
+    },
+    {
+      "kaisha_mei": "ミュージックレイン",
+      "bikou": "",
+      "bunrui": "AV機器・楽器メーカー系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "JVCケンウッド グループ",
+      "bikou": "",
+      "bunrui": "AV機器・楽器メーカー系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ヤマハミュージックコミュニケーションズ",
+      "bikou": "",
+      "bunrui": "AV機器・楽器メーカー系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "ポニーキャニオン",
+      "bikou": "",
+      "bunrui": "放送局系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "バップ",
+      "bikou": "",
+      "bunrui": "放送局系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "スペースシャワーネットワーク",
+      "bikou": "",
+      "bunrui": "放送局系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "ストームレーベルズ",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "B ZONE",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "GIZA studio 〇",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "よしもとミュージック",
+      "bikou": "（R & C Japan）",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "LDH JAPAN",
+      "bikou": "（LDH Records）",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "アミューズ",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "マーヴェリック・ディー・シー・グループ",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アップフロントグループ",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "SDR",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "ポリスター",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "NDR",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "夢レコード",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アソビミュージック",
+      "bikou": "",
+      "bunrui": "プロダクション系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "キングレコード",
+      "bikou": "",
+      "bunrui": "出版社系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "KADOKAWA",
+      "bikou": "",
+      "bunrui": "出版社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ドワンゴ",
+      "bikou": "（Netmune）",
+      "bunrui": "出版社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アース・スター エンターテイメント",
+      "bikou": "（アース・スター レコード）",
+      "bunrui": "出版社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ユーキャン・エンタテインメント",
+      "bikou": "",
+      "bunrui": "出版社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "TTJ・たちばな出版",
+      "bikou": "",
+      "bunrui": "出版社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "マーベラス 音楽映像事業部",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "バンダイナムコグループ",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "スクウェア・エニックス",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "タイトー",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "セガ・ミュージック",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "コナミデジタルエンタテインメント",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "フィックスレコード",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ブシロードミュージック 音楽事業部",
+      "bikou": "",
+      "bunrui": "玩具・ゲーム会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "第一興商 グループ",
+      "bikou": "",
+      "bunrui": "カラオケ会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エクシング グループ",
+      "bikou": "",
+      "bunrui": "カラオケ会社系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エイベックス",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "日本コロムビア",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "ドリーミュージック",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "フォーライフミュージックエンタテイメント",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "正会員"
+    },
+    {
+      "kaisha_mei": "トイズファクトリー",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "賛助会員"
+    },
+    {
+      "kaisha_mei": "つばさレコーズ",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "SUPER STATE HOLDINGSグループ",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エムファイブ",
+      "bikou": "（ Stand-Up! Records 、 5pb. Music ）",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アニメイト グループ",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ティートックレコーズ",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "賛助会員"
+    },
+    {
+      "kaisha_mei": "ワードレコーズ",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ミディ",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エル・ディー・アンド・ケイ",
+      "bikou": "（ LD&K Records ）",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "ハッツアンリミテッド",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "ヴィレッジアゲインアソシエイション",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "東宝",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "P-VINE",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": "準会員"
+    },
+    {
+      "kaisha_mei": "FABTONE",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アイビーレコード",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "トゥルーパー・エンタテインメント",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ディスクユニオン",
+      "bikou": "グループ 制作部門であるDIWプロダクツが様々な レーベル の制作・販売している。販売網は日本コロムビアに委託",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ANYCOLOR",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ティームエンタテインメント",
+      "bikou": "",
+      "bunrui": "独立系",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "カメラータ・トウキョウ",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ニューセンチュリーレコード",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "マルフクレコード",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ねこれこ",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "retsrock・AA RECORS",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "FRIED MUSIC",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "beatshop",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ウルトラ・ヴァイヴ",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "Studio Cubic Records",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "FTZ records",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "PIZZA OF DEATH RECORDS",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "SOD records",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ファンタズムレコーズ",
+      "bikou": "",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "MOONRING",
+      "bikou": "MUSIC 稲山一幸が立ち上げ。フルオクターブアンドロイドロックユニット Balen&LouisV をプロデュース。",
+      "bunrui": "その他インディーズレーベル",
+      "jotai": "現存",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "BMG JAPAN",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "RCAビクター/RVC",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ファンハウス",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "Oo Records",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アンティノスレコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ソニー・ミュージックレコーズ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エスエムイーレコーズ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ソニー・ミュージックアソシエイテッドレコーズ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エピックレコードジャパン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アリオラジャパン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "デフスターレコーズ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "キューンミュージック",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ソニー・ミュージックジャパンインターナショナル",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ソニー・ミュージックダイレクト",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ポリドール・レコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ロンドンレコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "トーラスレコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "フィリップスレコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "キティエンタープライズ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "MCAビクター",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "EMIミュージック・ジャパン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "cutting edge",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ハッチ・エンタテインメント",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "イーストウエスト・ジャパン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "マザーアンドチルドレン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アルファ・ムーン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "マイカルハミングバード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ハミングバード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ジャパンレコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ガウスエンタテインメント",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "NAVレコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "メディア・レモラス",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ゼティマ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ワン・アップ・ミュージック",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "Y.J.サウンズ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ハチャマ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ピッコロタウン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アートバンク",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "オンザラン",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "フォルテ・ミュージックエンタテインメント",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ヒートウェーブ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "NECアベニュー",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "カプコンセルピューターレーベル",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "サイトロン・デジタルコンテンツ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ZAIN RECORDS",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "フォーライフ・レコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エレックレコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "音遊",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ジャニーズ・エンタテイメント",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "東宝レコード",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "朝日ソノラマ",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ハドソン・ミュージックエンタテインメント",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "スピニング",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "アミューズソフトエンタテインメント",
+      "bikou": "",
+      "bunrui": "他社に吸収（合併・統合・譲渡）",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "バンダイ・ミュージックエンタテインメント",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ラジオシティレコード",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "エアーズ",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "サウンズ・マーケッティング・システム",
+      "bikou": "（SMSレコード）",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "京都レコード",
+      "bikou": "（新若者思考出版）",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "KNSエンタテインメント",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ゼロ・コーポレーション",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "タイヘイレコード",
+      "bikou": "（ナイガイレコード、日本マーキュリー、ヤンマー音響）",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ディスコメイトレコード",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "トリオレコード",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "NEWSレコード",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ネオプレックス",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "パームビーチ",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "マクセル・イーキューブ",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ミューチャー・コミュニケーションズ",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ユーメックス",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ラッキーレコード",
+      "bikou": "1930年代 に存在。",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "リバスター音産",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ローオンレコード",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ワンダーエンタテインメント",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "プロップフィズレコード",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "センチュリーレコード",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "クリスマス エンタテインメント",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ミュージックスケイプ",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "DAIPRO-X",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "データム・ポリスター",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "FORCE MUSIC",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "ウェブクウ",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    },
+    {
+      "kaisha_mei": "クライムミュージックエンタテインメント",
+      "bikou": "",
+      "bunrui": "解散・倒産などにより消滅",
+      "jotai": "かつて存在",
+      "riaj_kaiin": ""
+    }
+  ],
+  "meta": {
+    "title": "日本のレコード会社一覧 - Free Download",
+    "description": "日本で音楽ソフトを発売する（またはかつて発売した）レコード会社・レーベルの一覧。系列（メジャー系、放送局系、独立系など）、現存・消滅の別、日本レコード協会の会員区分（2024年4月現在）付き。 Contains 161 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本のレコード会社一覧 | ListBase",
+    "seo_description": "Download 日本のレコード会社一覧 — 161 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 161 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本のレコード会社一覧"
+    ]
+  }
+}
