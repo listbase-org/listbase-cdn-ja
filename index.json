@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-03T02:21:40.509Z",
-  "total_datasets": 650,
-  "total_records": 473111,
+  "generated": "2026-12-04T02:15:39.961Z",
+  "total_datasets": 651,
+  "total_records": 473161,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -8192,6 +8192,35 @@
         "xlsx": {
           "name": "ja-bengoshikai_JA.xlsx",
           "size": 8265
+        }
+      }
+    },
+    {
+      "id": "ja-chiho-saibansho-kankatsu",
+      "name": "地方裁判所・家庭裁判所と支部・簡易裁判所の一覧",
+      "category": "law",
+      "record_count": 50,
+      "columns": [
+        "chiho_saibansho",
+        "katei_saibansho",
+        "koto_saibansho",
+        "shibu",
+        "shibu_su",
+        "shutchojo",
+        "kan_i_saibansho",
+        "kan_i_saibansho_su"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の裁判所",
+      "updated": "2026-12",
+      "size": 24926,
+      "files": {
+        "csv": {
+          "name": "ja-chiho-saibansho-kankatsu_JA.csv",
+          "size": 13021
+        },
+        "xlsx": {
+          "name": "ja-chiho-saibansho-kankatsu_JA.xlsx",
+          "size": 12352
         }
       }
     },

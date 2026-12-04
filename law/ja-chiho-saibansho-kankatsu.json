@@ -1,0 +1,566 @@
+{
+  "id": "ja-chiho-saibansho-kankatsu",
+  "name": "地方裁判所・家庭裁判所と支部・簡易裁判所の一覧",
+  "title": "地方裁判所・家庭裁判所と支部・簡易裁判所の一覧",
+  "description": "日本全国50の地方裁判所（および同名の家庭裁判所）について、管轄する高等裁判所、支部・出張所、管内の簡易裁判所をまとめた一覧。",
+  "category": "law",
+  "source": "https://ja.wikipedia.org/wiki/日本の裁判所",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の裁判所",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "chiho_saibansho",
+      "label": "Chiho Saibansho",
+      "type": "string"
+    },
+    {
+      "key": "katei_saibansho",
+      "label": "Katei Saibansho",
+      "type": "string"
+    },
+    {
+      "key": "koto_saibansho",
+      "label": "Koto Saibansho",
+      "type": "string"
+    },
+    {
+      "key": "shibu",
+      "label": "Shibu",
+      "type": "string"
+    },
+    {
+      "key": "shibu_su",
+      "label": "Shibu Su",
+      "type": "number"
+    },
+    {
+      "key": "shutchojo",
+      "label": "Shutchojo",
+      "type": "string"
+    },
+    {
+      "key": "kan_i_saibansho",
+      "label": "Kan I Saibansho",
+      "type": "string"
+    },
+    {
+      "key": "kan_i_saibansho_su",
+      "label": "Kan I Saibansho Su",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "chiho_saibansho": "東京地方裁判所",
+      "katei_saibansho": "東京家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "立川支部",
+      "shibu_su": 1,
+      "shutchojo": "八丈島出張所、伊豆大島出張所",
+      "kan_i_saibansho": "東京、八王子、八丈島、伊豆大島、新島、立川、武蔵野、青梅、町田",
+      "kan_i_saibansho_su": 9
+    },
+    {
+      "chiho_saibansho": "横浜地方裁判所",
+      "katei_saibansho": "横浜家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "川崎支部、相模原支部、横須賀支部、小田原支部",
+      "shibu_su": 4,
+      "shutchojo": "",
+      "kan_i_saibansho": "横浜、川崎、相模原、横須賀、小田原、神奈川、保土ケ谷、鎌倉、藤沢、平塚、厚木",
+      "kan_i_saibansho_su": 11
+    },
+    {
+      "chiho_saibansho": "さいたま地方裁判所",
+      "katei_saibansho": "さいたま家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "川越支部、越谷支部、熊谷支部、秩父支部",
+      "shibu_su": 4,
+      "shutchojo": "久喜出張所、飯能出張所",
+      "kan_i_saibansho": "さいたま、越谷、川越、熊谷、秩父、川口、大宮、久喜、飯能、所沢、本庄",
+      "kan_i_saibansho_su": 11
+    },
+    {
+      "chiho_saibansho": "千葉地方裁判所",
+      "katei_saibansho": "千葉家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "佐倉支部、一宮支部、松戸支部、木更津支部、館山支部、八日市場支部、佐原支部",
+      "shibu_su": 7,
+      "shutchojo": "市川出張所",
+      "kan_i_saibansho": "千葉、佐倉、千葉一宮、松戸、木更津、館山、八日市場、佐原、市川、銚子、東金",
+      "kan_i_saibansho_su": 11
+    },
+    {
+      "chiho_saibansho": "水戸地方裁判所",
+      "katei_saibansho": "水戸家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "日立支部、土浦支部、龍ケ崎支部、麻生支部、下妻支部",
+      "shibu_su": 5,
+      "shutchojo": "",
+      "kan_i_saibansho": "水戸、日立、土浦、龍ケ崎、麻生、下妻、笠間、常陸太田、石岡、取手、下館、古河",
+      "kan_i_saibansho_su": 12
+    },
+    {
+      "chiho_saibansho": "宇都宮地方裁判所",
+      "katei_saibansho": "宇都宮家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "真岡支部、大田原支部、栃木支部、足利支部",
+      "shibu_su": 4,
+      "shutchojo": "",
+      "kan_i_saibansho": "宇都宮、真岡、大田原、栃木、足利、小山",
+      "kan_i_saibansho_su": 6
+    },
+    {
+      "chiho_saibansho": "前橋地方裁判所",
+      "katei_saibansho": "前橋家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "高崎支部、桐生支部、太田支部、沼田支部",
+      "shibu_su": 4,
+      "shutchojo": "中之条出張所",
+      "kan_i_saibansho": "前橋、高崎、桐生、太田、沼田、中之条、伊勢崎、館林、藤岡、群馬富岡",
+      "kan_i_saibansho_su": 10
+    },
+    {
+      "chiho_saibansho": "静岡地方裁判所",
+      "katei_saibansho": "静岡家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "沼津支部、富士支部、下田支部、浜松支部、掛川支部",
+      "shibu_su": 5,
+      "shutchojo": "熱海出張所、島田出張所",
+      "kan_i_saibansho": "静岡、沼津、富士、下田、掛川、清水、熱海、三島、島田、浜松",
+      "kan_i_saibansho_su": 10
+    },
+    {
+      "chiho_saibansho": "甲府地方裁判所",
+      "katei_saibansho": "甲府家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "都留支部",
+      "shibu_su": 1,
+      "shutchojo": "",
+      "kan_i_saibansho": "甲府、都留、鰍沢、富士吉田",
+      "kan_i_saibansho_su": 4
+    },
+    {
+      "chiho_saibansho": "長野地方裁判所",
+      "katei_saibansho": "長野家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "上田支部、佐久支部、松本支部、諏訪支部、飯田支部、伊那支部",
+      "shibu_su": 6,
+      "shutchojo": "飯山出張所、木曾福島出張所、大町出張所",
+      "kan_i_saibansho": "長野、飯山、上田、佐久、松本、木曾福島、大町、諏訪、岡谷、飯田、伊那",
+      "kan_i_saibansho_su": 11
+    },
+    {
+      "chiho_saibansho": "新潟地方裁判所",
+      "katei_saibansho": "新潟家庭裁判所",
+      "koto_saibansho": "東京高等裁判所",
+      "shibu": "三条支部、新発田支部、長岡支部、高田支部、佐渡支部",
+      "shibu_su": 5,
+      "shutchojo": "村上出張所、十日町出張所、柏崎出張所、南魚沼出張所、糸魚川出張所",
+      "kan_i_saibansho": "新潟、新津、三条、新発田、長岡、高田、佐渡、村上、十日町、柏崎、南魚沼、糸魚川",
+      "kan_i_saibansho_su": 12
+    },
+    {
+      "chiho_saibansho": "大阪地方裁判所",
+      "katei_saibansho": "大阪家庭裁判所",
+      "koto_saibansho": "大阪高等裁判所",
+      "shibu": "堺支部、岸和田支部",
+      "shibu_su": 2,
+      "shutchojo": "",
+      "kan_i_saibansho": "大阪、堺、岸和田、大阪池田、豊中、吹田、茨木、東大阪、枚方、富田林、羽曳野、佐野",
+      "kan_i_saibansho_su": 12
+    },
+    {
+      "chiho_saibansho": "京都地方裁判所",
+      "katei_saibansho": "京都家庭裁判所",
+      "koto_saibansho": "大阪高等裁判所",
+      "shibu": "園部支部、宮津支部、舞鶴支部、福知山支部",
+      "shibu_su": 4,
+      "shutchojo": "",
+      "kan_i_saibansho": "京都、園部、宮津、舞鶴、福知山、伏見、右京、向日町、木津、宇治、亀岡、京丹後",
+      "kan_i_saibansho_su": 12
+    },
+    {
+      "chiho_saibansho": "神戸地方裁判所",
+      "katei_saibansho": "神戸家庭裁判所",
+      "koto_saibansho": "大阪高等裁判所",
+      "shibu": "伊丹支部、尼崎支部、明石支部、柏原支部、姫路支部、社支部、龍野支部、豊岡支部、洲本支部",
+      "shibu_su": 9,
+      "shutchojo": "浜坂出張所",
+      "kan_i_saibansho": "神戸、伊丹、尼崎、明石、柏原、姫路、社、龍野、豊岡、洲本、篠山、加古川、浜坂、西宮",
+      "kan_i_saibansho_su": 14
+    },
+    {
+      "chiho_saibansho": "奈良地方裁判所",
+      "katei_saibansho": "奈良家庭裁判所",
+      "koto_saibansho": "大阪高等裁判所",
+      "shibu": "葛城支部、五條支部",
+      "shibu_su": 2,
+      "shutchojo": "吉野出張所",
+      "kan_i_saibansho": "奈良、葛城、五條、宇陀、吉野",
+      "kan_i_saibansho_su": 5
+    },
+    {
+      "chiho_saibansho": "大津地方裁判所",
+      "katei_saibansho": "大津家庭裁判所",
+      "koto_saibansho": "大阪高等裁判所",
+      "shibu": "彦根支部、長浜支部",
+      "shibu_su": 2,
+      "shutchojo": "高島出張所",
+      "kan_i_saibansho": "大津、彦根、長浜、高島、甲賀、東近江",
+      "kan_i_saibansho_su": 6
+    },
+    {
+      "chiho_saibansho": "和歌山地方裁判所",
+      "katei_saibansho": "和歌山家庭裁判所",
+      "koto_saibansho": "大阪高等裁判所",
+      "shibu": "田辺支部、御坊支部、新宮支部",
+      "shibu_su": 3,
+      "shutchojo": "妙寺出張所",
+      "kan_i_saibansho": "和歌山、田辺、御坊、新宮、湯浅、妙寺、橋本、串本",
+      "kan_i_saibansho_su": 8
+    },
+    {
+      "chiho_saibansho": "名古屋地方裁判所",
+      "katei_saibansho": "名古屋家庭裁判所",
+      "koto_saibansho": "名古屋高等裁判所",
+      "shibu": "一宮支部、半田支部、岡崎支部、豊橋支部",
+      "shibu_su": 4,
+      "shutchojo": "",
+      "kan_i_saibansho": "名古屋、春日井、半田、岡崎、豊橋、瀬戸、津島、犬山、安城、豊田、新城、一宮",
+      "kan_i_saibansho_su": 12
+    },
+    {
+      "chiho_saibansho": "津地方裁判所",
+      "katei_saibansho": "津家庭裁判所",
+      "koto_saibansho": "名古屋高等裁判所",
+      "shibu": "松阪支部、伊賀支部、四日市支部、伊勢支部、熊野支部",
+      "shibu_su": 5,
+      "shutchojo": "尾鷲出張所",
+      "kan_i_saibansho": "津、松阪、伊賀、四日市、伊勢、熊野、鈴鹿、桑名、尾鷲",
+      "kan_i_saibansho_su": 9
+    },
+    {
+      "chiho_saibansho": "岐阜地方裁判所",
+      "katei_saibansho": "岐阜家庭裁判所",
+      "koto_saibansho": "名古屋高等裁判所",
+      "shibu": "大垣支部、高山支部、多治見支部、御嵩支部",
+      "shibu_su": 4,
+      "shutchojo": "郡上出張所、中津川出張所",
+      "kan_i_saibansho": "岐阜、大垣、高山、多治見、御嵩、郡上、中津川",
+      "kan_i_saibansho_su": 7
+    },
+    {
+      "chiho_saibansho": "福井地方裁判所",
+      "katei_saibansho": "福井家庭裁判所",
+      "koto_saibansho": "名古屋高等裁判所",
+      "shibu": "武生支部、敦賀支部",
+      "shibu_su": 2,
+      "shutchojo": "小浜出張所",
+      "kan_i_saibansho": "福井、武生、敦賀、大野、小浜",
+      "kan_i_saibansho_su": 5
+    },
+    {
+      "chiho_saibansho": "金沢地方裁判所",
+      "katei_saibansho": "金沢家庭裁判所",
+      "koto_saibansho": "名古屋高等裁判所",
+      "shibu": "小松支部、七尾支部、輪島支部",
+      "shibu_su": 3,
+      "shutchojo": "珠洲出張所",
+      "kan_i_saibansho": "金沢、小松、七尾、輪島、珠洲",
+      "kan_i_saibansho_su": 5
+    },
+    {
+      "chiho_saibansho": "富山地方裁判所",
+      "katei_saibansho": "富山家庭裁判所",
+      "koto_saibansho": "名古屋高等裁判所",
+      "shibu": "高岡支部、魚津支部",
+      "shibu_su": 2,
+      "shutchojo": "砺波出張所",
+      "kan_i_saibansho": "富山、高岡、魚津、砺波",
+      "kan_i_saibansho_su": 4
+    },
+    {
+      "chiho_saibansho": "広島地方裁判所",
+      "katei_saibansho": "広島家庭裁判所",
+      "koto_saibansho": "広島高等裁判所",
+      "shibu": "呉支部、尾道支部、福山支部、三次支部",
+      "shibu_su": 4,
+      "shutchojo": "",
+      "kan_i_saibansho": "広島、呉、尾道、福山、三次、東広島、可部、大竹、竹原、府中、庄原",
+      "kan_i_saibansho_su": 11
+    },
+    {
+      "chiho_saibansho": "山口地方裁判所",
+      "katei_saibansho": "山口家庭裁判所",
+      "koto_saibansho": "広島高等裁判所",
+      "shibu": "周南支部、萩支部、岩国支部、下関支部、宇部支部",
+      "shibu_su": 5,
+      "shutchojo": "柳井出張所、船木出張所",
+      "kan_i_saibansho": "山口、周南、萩、岩国、下関、宇部、防府、長門、柳井、船木",
+      "kan_i_saibansho_su": 10
+    },
+    {
+      "chiho_saibansho": "岡山地方裁判所",
+      "katei_saibansho": "岡山家庭裁判所",
+      "koto_saibansho": "広島高等裁判所",
+      "shibu": "倉敷支部、新見支部、津山支部",
+      "shibu_su": 3,
+      "shutchojo": "玉野出張所、児島出張所、玉島出張所、笠岡出張所",
+      "kan_i_saibansho": "岡山、倉敷、新見、津山、玉野、児島、玉島、笠岡、高粱、勝山",
+      "kan_i_saibansho_su": 10
+    },
+    {
+      "chiho_saibansho": "鳥取地方裁判所",
+      "katei_saibansho": "鳥取家庭裁判所",
+      "koto_saibansho": "広島高等裁判所",
+      "shibu": "倉吉支部、米子支部",
+      "shibu_su": 2,
+      "shutchojo": "",
+      "kan_i_saibansho": "鳥取、倉吉、米子",
+      "kan_i_saibansho_su": 3
+    },
+    {
+      "chiho_saibansho": "松江地方裁判所",
+      "katei_saibansho": "松江家庭裁判所",
+      "koto_saibansho": "広島高等裁判所",
+      "shibu": "出雲支部、浜田支部、益田支部、西郷支部",
+      "shibu_su": 4,
+      "shutchojo": "雲南出張所、川本出張所",
+      "kan_i_saibansho": "松江、出雲、浜田、益田、西郷、雲南、川本",
+      "kan_i_saibansho_su": 7
+    },
+    {
+      "chiho_saibansho": "福岡地方裁判所",
+      "katei_saibansho": "福岡家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "飯塚支部、直方支部、久留米支部、柳川支部、大牟田支部、八女支部、小倉支部、行橋支部、田川支部",
+      "shibu_su": 9,
+      "shutchojo": "甘木出張所",
+      "kan_i_saibansho": "福岡、飯塚、直方、久留米、柳川、大牟田、八女、小倉、行橋、田川、甘木、うきは、折尾、宗像",
+      "kan_i_saibansho_su": 14
+    },
+    {
+      "chiho_saibansho": "佐賀地方裁判所",
+      "katei_saibansho": "佐賀家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "武雄支部、唐津支部",
+      "shibu_su": 2,
+      "shutchojo": "鹿島出張所",
+      "kan_i_saibansho": "佐賀、武雄、唐津、鳥栖、鹿島、伊万里",
+      "kan_i_saibansho_su": 6
+    },
+    {
+      "chiho_saibansho": "長崎地方裁判所",
+      "katei_saibansho": "長崎家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "大村支部、島原支部、佐世保支部、平戸支部、壱岐支部、五島支部、厳原支部",
+      "shibu_su": 7,
+      "shutchojo": "諫早出張所、新上五島出張所、上県出張所",
+      "kan_i_saibansho": "長崎、大村、島原、佐世保、平戸、壱岐、五島、厳原、諫早、新上五島、上県",
+      "kan_i_saibansho_su": 11
+    },
+    {
+      "chiho_saibansho": "大分地方裁判所",
+      "katei_saibansho": "大分家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "杵築支部、佐伯支部、竹田支部、中津支部、日田支部",
+      "shibu_su": 5,
+      "shutchojo": "豊後高田出張所",
+      "kan_i_saibansho": "大分、別府、臼杵、杵築、佐伯、竹田、中津、豊後高田、日田",
+      "kan_i_saibansho_su": 9
+    },
+    {
+      "chiho_saibansho": "熊本地方裁判所",
+      "katei_saibansho": "熊本家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "玉名支部、山鹿支部、阿蘇支部、八代支部、人吉支部、天草支部",
+      "shibu_su": 6,
+      "shutchojo": "高森出張所、御船出張所、水俣出張所、牛深出張所",
+      "kan_i_saibansho": "熊本、玉名、山鹿、阿蘇、八代、人吉、天草、宇城、荒尾、高森、御船、水俣、牛深",
+      "kan_i_saibansho_su": 13
+    },
+    {
+      "chiho_saibansho": "鹿児島地方裁判所",
+      "katei_saibansho": "鹿児島家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "名瀬支部、加治木支部、知覧支部、川内支部、鹿屋支部",
+      "shibu_su": 5,
+      "shutchojo": "種子島出張所、屋久島出張所、徳之島出張所、大口出張所、指宿出張所",
+      "kan_i_saibansho": "鹿児島、名瀬、加治木、知覧、川内、鹿屋、種子島、屋久島、徳之島、大口、大隅、加世田、指宿、出水、甑島、伊集院",
+      "kan_i_saibansho_su": 16
+    },
+    {
+      "chiho_saibansho": "宮崎地方裁判所",
+      "katei_saibansho": "宮崎家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "日南支部、都城支部、延岡支部",
+      "shibu_su": 3,
+      "shutchojo": "日向出張所、高千穂出張所",
+      "kan_i_saibansho": "宮崎、日南、都城、延岡、西都、小林、日向、高千穂",
+      "kan_i_saibansho_su": 8
+    },
+    {
+      "chiho_saibansho": "那覇地方裁判所",
+      "katei_saibansho": "那覇家庭裁判所",
+      "koto_saibansho": "福岡高等裁判所",
+      "shibu": "沖縄支部、名護支部、平良支部、石垣支部",
+      "shibu_su": 4,
+      "shutchojo": "",
+      "kan_i_saibansho": "那覇、沖縄、名護、平良、石垣",
+      "kan_i_saibansho_su": 5
+    },
+    {
+      "chiho_saibansho": "仙台地方裁判所",
+      "katei_saibansho": "仙台家庭裁判所",
+      "koto_saibansho": "仙台高等裁判所",
+      "shibu": "大河原支部、古川支部、石巻支部、登米支部、気仙沼支部",
+      "shibu_su": 5,
+      "shutchojo": "",
+      "kan_i_saibansho": "仙台、大河原、古川、石巻、登米、気仙沼、築館",
+      "kan_i_saibansho_su": 7
+    },
+    {
+      "chiho_saibansho": "福島地方裁判所",
+      "katei_saibansho": "福島家庭裁判所",
+      "koto_saibansho": "仙台高等裁判所",
+      "shibu": "相馬支部、郡山支部、白河支部、会津若松支部、いわき支部",
+      "shibu_su": 5,
+      "shutchojo": "棚倉出張所、田島出張所",
+      "kan_i_saibansho": "福島、相馬、郡山、白河、棚倉、会津若松、田島、いわき、福島富岡",
+      "kan_i_saibansho_su": 9
+    },
+    {
+      "chiho_saibansho": "山形地方裁判所",
+      "katei_saibansho": "山形家庭裁判所",
+      "koto_saibansho": "仙台高等裁判所",
+      "shibu": "新庄支部、米沢支部、鶴岡支部、酒田支部",
+      "shibu_su": 4,
+      "shutchojo": "赤湯出張所、長井出張所",
+      "kan_i_saibansho": "山形、新庄、米沢、鶴岡、酒田、赤湯、長井",
+      "kan_i_saibansho_su": 7
+    },
+    {
+      "chiho_saibansho": "盛岡地方裁判所",
+      "katei_saibansho": "盛岡家庭裁判所",
+      "koto_saibansho": "仙台高等裁判所",
+      "shibu": "花巻支部、二戸支部、遠野支部、宮古支部、一関支部、水沢支部",
+      "shibu_su": 6,
+      "shutchojo": "久慈出張所、大船渡出張所",
+      "kan_i_saibansho": "盛岡、花巻、二戸、遠野、宮古、一関、水沢、久慈、釜石、大船渡",
+      "kan_i_saibansho_su": 10
+    },
+    {
+      "chiho_saibansho": "秋田地方裁判所",
+      "katei_saibansho": "秋田家庭裁判所",
+      "koto_saibansho": "仙台高等裁判所",
+      "shibu": "能代支部、本荘支部、大館支部、横手支部、大曲支部",
+      "shibu_su": 5,
+      "shutchojo": "鹿角出張所、角館出張所",
+      "kan_i_saibansho": "秋田、男鹿、能代、本荘、大館、鹿角、横手、湯沢、大曲、角館",
+      "kan_i_saibansho_su": 10
+    },
+    {
+      "chiho_saibansho": "青森地方裁判所",
+      "katei_saibansho": "青森家庭裁判所",
+      "koto_saibansho": "仙台高等裁判所",
+      "shibu": "弘前支部、八戸支部、五所川原支部、十和田支部",
+      "shibu_su": 4,
+      "shutchojo": "むつ出張所、野辺地出張所",
+      "kan_i_saibansho": "青森、弘前、八戸、五所川原、十和田、野辺地、鯵ヶ沢、むつ",
+      "kan_i_saibansho_su": 8
+    },
+    {
+      "chiho_saibansho": "札幌地方裁判所",
+      "katei_saibansho": "札幌家庭裁判所",
+      "koto_saibansho": "札幌高等裁判所",
+      "shibu": "岩見沢支部、滝川支部、室蘭支部、苫小牧支部、浦河支部、小樽支部、岩内支部",
+      "shibu_su": 7,
+      "shutchojo": "夕張出張所、静内出張所",
+      "kan_i_saibansho": "札幌、岩見沢、滝川、室蘭、苫小牧、浦河、小樽、岩内、夕張、伊達、静内",
+      "kan_i_saibansho_su": 11
+    },
+    {
+      "chiho_saibansho": "函館地方裁判所",
+      "katei_saibansho": "函館家庭裁判所",
+      "koto_saibansho": "札幌高等裁判所",
+      "shibu": "江差支部",
+      "shibu_su": 1,
+      "shutchojo": "松前出張所、八雲出張所、寿都出張所",
+      "kan_i_saibansho": "函館、江差、松前、八雲、寿都",
+      "kan_i_saibansho_su": 5
+    },
+    {
+      "chiho_saibansho": "旭川地方裁判所",
+      "katei_saibansho": "旭川家庭裁判所",
+      "koto_saibansho": "札幌高等裁判所",
+      "shibu": "名寄支部、紋別支部、留萌支部、稚内支部",
+      "shibu_su": 4,
+      "shutchojo": "深川出張所、富良野出張所、中頓別出張所、天塩出張所",
+      "kan_i_saibansho": "旭川、名寄、紋別、留萌、稚内、深川、富良野、中頓別、天塩",
+      "kan_i_saibansho_su": 9
+    },
+    {
+      "chiho_saibansho": "釧路地方裁判所",
+      "katei_saibansho": "釧路家庭裁判所",
+      "koto_saibansho": "札幌高等裁判所",
+      "shibu": "帯広支部、網走支部、北見支部、根室支部",
+      "shibu_su": 4,
+      "shutchojo": "本別出張所、遠軽出張所、標津出張所",
+      "kan_i_saibansho": "釧路、帯広、網走、北見、根室、本別、遠軽、標津",
+      "kan_i_saibansho_su": 8
+    },
+    {
+      "chiho_saibansho": "高松地方裁判所",
+      "katei_saibansho": "高松家庭裁判所",
+      "koto_saibansho": "高松高等裁判所",
+      "shibu": "丸亀支部、観音寺支部",
+      "shibu_su": 2,
+      "shutchojo": "土庄出張所",
+      "kan_i_saibansho": "高松、丸亀、観音寺、土庄、善通寺",
+      "kan_i_saibansho_su": 5
+    },
+    {
+      "chiho_saibansho": "徳島地方裁判所",
+      "katei_saibansho": "徳島家庭裁判所",
+      "koto_saibansho": "高松高等裁判所",
+      "shibu": "阿南支部、美馬支部",
+      "shibu_su": 2,
+      "shutchojo": "牟岐出張所、池田出張所",
+      "kan_i_saibansho": "徳島、阿南、美馬、牟岐、徳島池田、吉野川、鳴門",
+      "kan_i_saibansho_su": 7
+    },
+    {
+      "chiho_saibansho": "高知地方裁判所",
+      "katei_saibansho": "高知家庭裁判所",
+      "koto_saibansho": "高松高等裁判所",
+      "shibu": "須崎支部、安芸支部、中村支部",
+      "shibu_su": 3,
+      "shutchojo": "",
+      "kan_i_saibansho": "高知、須崎、安芸、中村",
+      "kan_i_saibansho_su": 4
+    },
+    {
+      "chiho_saibansho": "松山地方裁判所",
+      "katei_saibansho": "松山家庭裁判所",
+      "koto_saibansho": "高松高等裁判所",
+      "shibu": "大洲支部、西条支部、今治支部、宇和島支部",
+      "shibu_su": 4,
+      "shutchojo": "愛南出張所",
+      "kan_i_saibansho": "松山、大洲、西条、今治、宇和島、八幡浜、新居浜、四国中央、愛南",
+      "kan_i_saibansho_su": 9
+    }
+  ],
+  "meta": {
+    "title": "地方裁判所・家庭裁判所と支部・簡易裁判所の一覧 - Free Download",
+    "description": "日本全国50の地方裁判所（および同名の家庭裁判所）について、管轄する高等裁判所、支部・出張所、管内の簡易裁判所をまとめた一覧。 Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "地方裁判所・家庭裁判所と支部・簡易裁判所の一覧 | ListBase",
+    "seo_description": "Download 地方裁判所・家庭裁判所と支部・簡易裁判所の一覧 — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の裁判所"
+    ]
+  }
+}
