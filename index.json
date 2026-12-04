@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-04T02:15:50.082Z",
-  "total_datasets": 652,
-  "total_records": 473322,
+  "generated": "2026-12-04T02:16:01.286Z",
+  "total_datasets": 653,
+  "total_records": 473346,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -16478,6 +16478,33 @@
         "xlsx": {
           "name": "ja-seikatsu-kyodo-kumiai_JA.xlsx",
           "size": 35723
+        }
+      }
+    },
+    {
+      "id": "ja-shitei-boryokudan",
+      "name": "指定暴力団一覧",
+      "category": "society",
+      "record_count": 24,
+      "columns": [
+        "dantai_mei",
+        "honbu_todofuken",
+        "honbu_shikuchoson",
+        "koseiin_yaku",
+        "shokai_shitei",
+        "shitei"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/暴力団",
+      "updated": "2026-12",
+      "size": 7610,
+      "files": {
+        "csv": {
+          "name": "ja-shitei-boryokudan_JA.csv",
+          "size": 2209
+        },
+        "xlsx": {
+          "name": "ja-shitei-boryokudan_JA.xlsx",
+          "size": 8199
         }
       }
     },

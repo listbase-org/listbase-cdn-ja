@@ -1,0 +1,248 @@
+{
+  "id": "ja-shitei-boryokudan",
+  "name": "指定暴力団一覧",
+  "title": "指定暴力団一覧",
+  "description": "暴力団対策法に基づき都道府県公安委員会が指定した指定暴力団の一覧。本部所在地（都道府県・市区町村）、構成員数（概数）、初回指定年月日と直近の指定年月日を掲載。",
+  "category": "society",
+  "source": "https://ja.wikipedia.org/wiki/暴力団",
+  "source_url": "https://ja.wikipedia.org/wiki/暴力団",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "dantai_mei",
+      "label": "Dantai Mei",
+      "type": "string"
+    },
+    {
+      "key": "honbu_todofuken",
+      "label": "Honbu Todofuken",
+      "type": "string"
+    },
+    {
+      "key": "honbu_shikuchoson",
+      "label": "Honbu Shikuchoson",
+      "type": "string"
+    },
+    {
+      "key": "koseiin_yaku",
+      "label": "Koseiin Yaku",
+      "type": "number"
+    },
+    {
+      "key": "shokai_shitei",
+      "label": "Shokai Shitei",
+      "type": "string"
+    },
+    {
+      "key": "shitei",
+      "label": "Shitei",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dantai_mei": "六代目山口組",
+      "honbu_todofuken": "兵庫県",
+      "honbu_shikuchoson": "神戸市",
+      "koseiin_yaku": 3100,
+      "shokai_shitei": "1992年6月23日",
+      "shitei": "2025年6月23日"
+    },
+    {
+      "dantai_mei": "稲川会",
+      "honbu_todofuken": "東京都",
+      "honbu_shikuchoson": "港区",
+      "koseiin_yaku": 1600,
+      "shokai_shitei": "1992年6月23日",
+      "shitei": "2025年6月23日"
+    },
+    {
+      "dantai_mei": "住吉会",
+      "honbu_todofuken": "東京都",
+      "honbu_shikuchoson": "港区",
+      "koseiin_yaku": 2100,
+      "shokai_shitei": "1992年6月23日",
+      "shitei": "2025年6月23日"
+    },
+    {
+      "dantai_mei": "五代目 工藤會",
+      "honbu_todofuken": "福岡県",
+      "honbu_shikuchoson": "北九州市",
+      "koseiin_yaku": 190,
+      "shokai_shitei": "1992年6月26日",
+      "shitei": "2025年6月26日"
+    },
+    {
+      "dantai_mei": "旭琉會",
+      "honbu_todofuken": "沖縄県",
+      "honbu_shikuchoson": "中頭郡",
+      "koseiin_yaku": 200,
+      "shokai_shitei": "1992年6月26日",
+      "shitei": "2025年6月26日"
+    },
+    {
+      "dantai_mei": "八代目 会津小鉄",
+      "honbu_todofuken": "京都",
+      "honbu_shikuchoson": "府京都市",
+      "koseiin_yaku": 40,
+      "shokai_shitei": "1992年7月27日",
+      "shitei": "2025年7月27日"
+    },
+    {
+      "dantai_mei": "六代目 共政会",
+      "honbu_todofuken": "広島県",
+      "honbu_shikuchoson": "広島市",
+      "koseiin_yaku": 140,
+      "shokai_shitei": "1992年7月27日",
+      "shitei": "2025年7月27日"
+    },
+    {
+      "dantai_mei": "八代目 合田一家",
+      "honbu_todofuken": "山口県",
+      "honbu_shikuchoson": "下関市",
+      "koseiin_yaku": 30,
+      "shokai_shitei": "1992年7月27日",
+      "shitei": "2025年7月27日"
+    },
+    {
+      "dantai_mei": "四代目 小桜一家",
+      "honbu_todofuken": "鹿児島県",
+      "honbu_shikuchoson": "鹿児島市",
+      "koseiin_yaku": 30,
+      "shokai_shitei": "1992年7月27日",
+      "shitei": "2025年7月27日"
+    },
+    {
+      "dantai_mei": "五代目 浅野組",
+      "honbu_todofuken": "岡山県",
+      "honbu_shikuchoson": "笠岡市",
+      "koseiin_yaku": 40,
+      "shokai_shitei": "1992年12月14日",
+      "shitei": "2025年12月14日"
+    },
+    {
+      "dantai_mei": "道仁会",
+      "honbu_todofuken": "福岡県",
+      "honbu_shikuchoson": "久留米市",
+      "koseiin_yaku": 300,
+      "shokai_shitei": "1992年12月14日",
+      "shitei": "2025年12月14日"
+    },
+    {
+      "dantai_mei": "二代目 親和会",
+      "honbu_todofuken": "香川県",
+      "honbu_shikuchoson": "高松市",
+      "koseiin_yaku": 40,
+      "shokai_shitei": "1992年12月16日",
+      "shitei": "2025年12月16日"
+    },
+    {
+      "dantai_mei": "双愛会",
+      "honbu_todofuken": "千葉県",
+      "honbu_shikuchoson": "市原市",
+      "koseiin_yaku": 70,
+      "shokai_shitei": "1992年12月24日",
+      "shitei": "2025年12月24日"
+    },
+    {
+      "dantai_mei": "三代目 俠道会 （三代目侠道会）",
+      "honbu_todofuken": "広島県",
+      "honbu_shikuchoson": "尾道市",
+      "koseiin_yaku": 50,
+      "shokai_shitei": "1993年3月4日",
+      "shitei": "2026年3月4日"
+    },
+    {
+      "dantai_mei": "太州会",
+      "honbu_todofuken": "福岡県",
+      "honbu_shikuchoson": "田川市",
+      "koseiin_yaku": 60,
+      "shokai_shitei": "1993年3月4日",
+      "shitei": "2026年3月4日"
+    },
+    {
+      "dantai_mei": "極東会",
+      "honbu_todofuken": "東京都",
+      "honbu_shikuchoson": "新宿区",
+      "koseiin_yaku": 290,
+      "shokai_shitei": "1993年7月21日",
+      "shitei": "2023年7月21日"
+    },
+    {
+      "dantai_mei": "二代目 東組",
+      "honbu_todofuken": "大阪府",
+      "honbu_shikuchoson": "大阪市",
+      "koseiin_yaku": 50,
+      "shokai_shitei": "1993年8月4日",
+      "shitei": "2023年8月4日"
+    },
+    {
+      "dantai_mei": "松葉会",
+      "honbu_todofuken": "茨城県",
+      "honbu_shikuchoson": "鹿嶋市",
+      "koseiin_yaku": 260,
+      "shokai_shitei": "1994年2月10日",
+      "shitei": "2024年2月10日"
+    },
+    {
+      "dantai_mei": "四代目 福博会",
+      "honbu_todofuken": "福岡県",
+      "honbu_shikuchoson": "福岡市",
+      "koseiin_yaku": 60,
+      "shokai_shitei": "2000年2月10日",
+      "shitei": "2024年2月10日"
+    },
+    {
+      "dantai_mei": "二代目 浪川会",
+      "honbu_todofuken": "福岡県",
+      "honbu_shikuchoson": "大牟田市",
+      "koseiin_yaku": 130,
+      "shokai_shitei": "2008年2月28日",
+      "shitei": "2026年2月28日"
+    },
+    {
+      "dantai_mei": "神戸山口組",
+      "honbu_todofuken": "兵庫県",
+      "honbu_shikuchoson": "加古郡",
+      "koseiin_yaku": 110,
+      "shokai_shitei": "2016年4月15日",
+      "shitei": "2025年4月15日"
+    },
+    {
+      "dantai_mei": "絆會 （旧称・任侠山口組）",
+      "honbu_todofuken": "大阪府",
+      "honbu_shikuchoson": "寝屋川市",
+      "koseiin_yaku": 50,
+      "shokai_shitei": "2018年3月22日",
+      "shitei": "2024年3月22日"
+    },
+    {
+      "dantai_mei": "関東関根組",
+      "honbu_todofuken": "茨城県",
+      "honbu_shikuchoson": "土浦市",
+      "koseiin_yaku": 80,
+      "shokai_shitei": "2018年4月25日",
+      "shitei": "2024年4月25日"
+    },
+    {
+      "dantai_mei": "池田組",
+      "honbu_todofuken": "岡山県",
+      "honbu_shikuchoson": "岡山市",
+      "koseiin_yaku": 30,
+      "shokai_shitei": "2021年11月11日",
+      "shitei": "2024年11月11日"
+    }
+  ],
+  "meta": {
+    "title": "指定暴力団一覧 - Free Download",
+    "description": "暴力団対策法に基づき都道府県公安委員会が指定した指定暴力団の一覧。本部所在地（都道府県・市区町村）、構成員数（概数）、初回指定年月日と直近の指定年月日を掲載。 Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "指定暴力団一覧 | ListBase",
+    "seo_description": "Download 指定暴力団一覧 — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/暴力団"
+    ]
+  }
+}
