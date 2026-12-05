@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-05T02:17:58.326Z",
-  "total_datasets": 654,
-  "total_records": 474215,
+  "generated": "2026-12-05T02:18:10.319Z",
+  "total_datasets": 655,
+  "total_records": 474312,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1267,6 +1267,32 @@
         "xlsx": {
           "name": "ja-koto-senmon-gakko_JA.xlsx",
           "size": 9235
+        }
+      }
+    },
+    {
+      "id": "ja-kyodo-riyo-kyodo-kenkyu-kyoten",
+      "name": "共同利用・共同研究拠点一覧",
+      "category": "education",
+      "record_count": 97,
+      "columns": [
+        "daigaku",
+        "kyoten",
+        "setchi_kubun",
+        "tandoku_gata",
+        "kokusai_kyodo_riyo_kyoten"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/共同利用・共同研究拠点",
+      "updated": "2026-12",
+      "size": 21991,
+      "files": {
+        "csv": {
+          "name": "ja-kyodo-riyo-kyodo-kenkyu-kyoten_JA.csv",
+          "size": 7930
+        },
+        "xlsx": {
+          "name": "ja-kyodo-riyo-kyodo-kenkyu-kyoten_JA.xlsx",
+          "size": 10432
         }
       }
     },

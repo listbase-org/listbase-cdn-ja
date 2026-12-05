@@ -1,0 +1,730 @@
+{
+  "id": "ja-kyodo-riyo-kyodo-kenkyu-kyoten",
+  "name": "共同利用・共同研究拠点一覧",
+  "title": "共同利用・共同研究拠点一覧",
+  "description": "文部科学大臣が認定した大学の共同利用・共同研究拠点（附置研究所・研究センター）の一覧。設置区分（国立・公立・私立）、単独型、国際共同利用・共同研究拠点の別を含む。",
+  "category": "education",
+  "source": "https://ja.wikipedia.org/wiki/共同利用・共同研究拠点",
+  "source_url": "https://ja.wikipedia.org/wiki/共同利用・共同研究拠点",
+  "updated": "2026-12",
+  "record_count": 97,
+  "columns": [
+    {
+      "key": "daigaku",
+      "label": "Daigaku",
+      "type": "string"
+    },
+    {
+      "key": "kyoten",
+      "label": "Kyoten",
+      "type": "string"
+    },
+    {
+      "key": "setchi_kubun",
+      "label": "Setchi Kubun",
+      "type": "string"
+    },
+    {
+      "key": "tandoku_gata",
+      "label": "Tandoku Gata",
+      "type": "boolean"
+    },
+    {
+      "key": "kokusai_kyodo_riyo_kyoten",
+      "label": "Kokusai Kyodo Riyo Kyoten",
+      "type": "boolean"
+    }
+  ],
+  "rows": [
+    {
+      "daigaku": "北海道大学",
+      "kyoten": "遺伝子病制御研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "北海道大学",
+      "kyoten": "人獣共通感染症国際共同研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "北海道大学",
+      "kyoten": "スラブ・ユーラシア研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "北海道大学",
+      "kyoten": "低温科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "帯広畜産大学",
+      "kyoten": "原虫病研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東北大学",
+      "kyoten": "加齢医学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東北大学",
+      "kyoten": "電気通信研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東北大学",
+      "kyoten": "先端量子ビーム科学研究センター 電子光理学研究部門",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東北大学",
+      "kyoten": "流体科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東北大学",
+      "kyoten": "金属材料研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "筑波大学",
+      "kyoten": "計算科学研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "筑波大学",
+      "kyoten": "つくば機能植物イノベーション研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "筑波大学",
+      "kyoten": "ヒューマン・ハイ・パフォーマンス先端研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "群馬大学",
+      "kyoten": "生体調節研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "千葉大学",
+      "kyoten": "環境リモートセンシング研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "千葉大学",
+      "kyoten": "真菌医学研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "空間情報科学研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "地震研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "史料編纂所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "素粒子物理国際研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "大気海洋研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "物性研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "医科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "東京大学",
+      "kyoten": "宇宙線研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "東京外国語大学",
+      "kyoten": "アジア・アフリカ言語文化研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京科学大学",
+      "kyoten": "総合研究院・難治疾患研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京科学大学",
+      "kyoten": "総合研究院・フロンティア材料研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "一橋大学",
+      "kyoten": "経済研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "新潟大学",
+      "kyoten": "脳研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "金沢大学",
+      "kyoten": "がん進展制御研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "金沢大学",
+      "kyoten": "環日本海域環境研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "名古屋大学",
+      "kyoten": "低温プラズマ科学研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "名古屋大学",
+      "kyoten": "未来材料・システム研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "名古屋大学",
+      "kyoten": "宇宙地球環境研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "医生物学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "エネルギー理工学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "基礎物理学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "経済研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "人文科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "生存圏研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "生態学研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "東南アジア地域研究研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "複合原子力科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "防災研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "野生動物研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "化学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "京都大学",
+      "kyoten": "数理解析研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "大阪大学",
+      "kyoten": "社会経済研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪大学",
+      "kyoten": "接合科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪大学",
+      "kyoten": "蛋白質研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪大学",
+      "kyoten": "微生物病研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪大学",
+      "kyoten": "レーザー科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪大学",
+      "kyoten": "核物理研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": true
+    },
+    {
+      "daigaku": "鳥取大学",
+      "kyoten": "乾燥地研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "岡山大学",
+      "kyoten": "資源植物科学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "岡山大学",
+      "kyoten": "惑星物質研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "広島大学",
+      "kyoten": "放射光科学研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "徳島大学",
+      "kyoten": "先端酵素学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "愛媛大学",
+      "kyoten": "沿岸環境科学研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "愛媛大学",
+      "kyoten": "地球深部ダイナミクス研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "愛媛大学",
+      "kyoten": "プロテオサイエンスセンター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "高知大学",
+      "kyoten": "海洋コア総合研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "九州大学",
+      "kyoten": "応用力学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "九州大学",
+      "kyoten": "生体防御医学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "九州大学",
+      "kyoten": "マス・フォア・インダストリ研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "佐賀大学",
+      "kyoten": "海洋エネルギー研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "長崎大学",
+      "kyoten": "高度感染症研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "長崎大学",
+      "kyoten": "熱帯医学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "熊本大学",
+      "kyoten": "発生医学研究所",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "熊本大学・ 富山大学 （共同設置）",
+      "kyoten": "先進軽金属材料国際研究機構",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "琉球大学",
+      "kyoten": "熱帯生物圏研究センター",
+      "setchi_kubun": "国立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "札幌医科大学",
+      "kyoten": "附属研究所",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "会津大学",
+      "kyoten": "宇宙情報科学研究センター",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "横浜市立大学",
+      "kyoten": "先端医科学研究センター",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "名古屋市立大学",
+      "kyoten": "不育症研究センター",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "名古屋市立大学",
+      "kyoten": "創薬基盤科学研究所",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪公立大学",
+      "kyoten": "数学研究所",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪公立大学",
+      "kyoten": "都市科学・防災研究センター",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪公立大学",
+      "kyoten": "附属植物園",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪公立大学",
+      "kyoten": "全個体電池研究所",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "兵庫県立大学",
+      "kyoten": "自然・環境科学研究所天文科学センター",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "北九州市立大学",
+      "kyoten": "環境技術研究所先制医療工学研究センター 計測・分析センター",
+      "setchi_kubun": "公立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "自治医科大学",
+      "kyoten": "先端医療技術開発センター",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "慶應義塾大学",
+      "kyoten": "パネルデータ設計・解析センター",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "昭和医科大学",
+      "kyoten": "発達障害医療研究所",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "玉川大学",
+      "kyoten": "脳科学研究所",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京農業大学",
+      "kyoten": "生物資源ゲノム解析センター",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京理科大学",
+      "kyoten": "総合研究院 火災科学研究所",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "法政大学",
+      "kyoten": "野上記念法政大学能楽研究所",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "明治大学",
+      "kyoten": "先端数理科学インスティテュート",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "早稲田大学",
+      "kyoten": "各務記念材料技術研究所",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "早稲田大学",
+      "kyoten": "坪内博士記念演劇博物館",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "東京工芸大学",
+      "kyoten": "風工学研究センター",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "藤田医科大学",
+      "kyoten": "医科学研究センター",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "大阪商業大学",
+      "kyoten": "JGSS研究センター",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "関西大学",
+      "kyoten": "ソシオネットワーク戦略研究機構",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": true,
+      "kokusai_kyodo_riyo_kyoten": false
+    },
+    {
+      "daigaku": "立命館大学",
+      "kyoten": "アート・リサーチセンター",
+      "setchi_kubun": "私立大学",
+      "tandoku_gata": false,
+      "kokusai_kyodo_riyo_kyoten": false
+    }
+  ],
+  "meta": {
+    "title": "共同利用・共同研究拠点一覧 - Free Download",
+    "description": "文部科学大臣が認定した大学の共同利用・共同研究拠点（附置研究所・研究センター）の一覧。設置区分（国立・公立・私立）、単独型、国際共同利用・共同研究拠点の別を含む。 Contains 97 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "共同利用・共同研究拠点一覧 | ListBase",
+    "seo_description": "Download 共同利用・共同研究拠点一覧 — 97 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 97 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/共同利用・共同研究拠点"
+    ]
+  }
+}
