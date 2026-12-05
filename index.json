@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-04T02:16:01.286Z",
-  "total_datasets": 653,
-  "total_records": 473346,
+  "generated": "2026-12-05T02:17:58.326Z",
+  "total_datasets": 654,
+  "total_records": 474215,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -17757,6 +17757,32 @@
         "xlsx": {
           "name": "ja-sakura-meisho-100sen_JA.xlsx",
           "size": 10066
+        }
+      }
+    },
+    {
+      "id": "ja-ski-jo-ichiran",
+      "name": "日本のスキー場一覧（都道府県別）",
+      "category": "tourism",
+      "record_count": 869,
+      "columns": [
+        "name",
+        "todofuken",
+        "chiiki_area",
+        "chiho",
+        "biko"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本のスキー場一覧",
+      "updated": "2026-12",
+      "size": 166990,
+      "files": {
+        "csv": {
+          "name": "ja-ski-jo-ichiran_JA.csv",
+          "size": 78412
+        },
+        "xlsx": {
+          "name": "ja-ski-jo-ichiran_JA.xlsx",
+          "size": 38622
         }
       }
     },
