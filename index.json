@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-06T02:24:02.407Z",
-  "total_datasets": 656,
-  "total_records": 476093,
+  "generated": "2026-12-06T02:24:14.058Z",
+  "total_datasets": 657,
+  "total_records": 476650,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -902,6 +902,33 @@
         "xlsx": {
           "name": "ja-chiikibetsu-saitei-chingin-suii_JA.xlsx",
           "size": 34510
+        }
+      }
+    },
+    {
+      "id": "ja-kigyo-shokuryohin",
+      "name": "日本の食料品業の企業一覧",
+      "category": "economy",
+      "record_count": 557,
+      "columns": [
+        "企業名",
+        "読み",
+        "上場市場",
+        "証券コード",
+        "備考",
+        "主な子会社等"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の企業一覧_(食料品)",
+      "updated": "2026-12",
+      "size": 110684,
+      "files": {
+        "csv": {
+          "name": "ja-kigyo-shokuryohin_JA.csv",
+          "size": 28549
+        },
+        "xlsx": {
+          "name": "ja-kigyo-shokuryohin_JA.xlsx",
+          "size": 25813
         }
       }
     },
