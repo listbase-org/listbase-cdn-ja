@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-05T02:18:10.319Z",
-  "total_datasets": 655,
-  "total_records": 474312,
+  "generated": "2026-12-06T02:24:02.407Z",
+  "total_datasets": 656,
+  "total_records": 476093,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -17196,6 +17196,34 @@
         "xlsx": {
           "name": "ja-keitai-shuhasu-tai_JA.xlsx",
           "size": 7352
+        }
+      }
+    },
+    {
+      "id": "ja-kigyo-joho-tsushin",
+      "name": "日本の情報・通信業の企業一覧",
+      "category": "tech",
+      "record_count": 1781,
+      "columns": [
+        "企業名",
+        "読み",
+        "上場市場",
+        "証券コード",
+        "社名変更後",
+        "備考",
+        "主な子会社等"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の企業一覧_(情報・通信)",
+      "updated": "2026-12",
+      "size": 411340,
+      "files": {
+        "csv": {
+          "name": "ja-kigyo-joho-tsushin_JA.csv",
+          "size": 106503
+        },
+        "xlsx": {
+          "name": "ja-kigyo-joho-tsushin_JA.xlsx",
+          "size": 72587
         }
       }
     },
