@@ -1,12 +1,12 @@
 {
   "lang": "ja",
-  "generated": "2026-12-06T02:24:14.058Z",
-  "total_datasets": 657,
-  "total_records": 476650,
+  "generated": "2026-12-06T02:24:46.596Z",
+  "total_datasets": 658,
+  "total_records": 476658,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -289,6 +289,33 @@
         "xlsx": {
           "name": "ja-nihon-nogyo-isan_JA.xlsx",
           "size": 9929
+        }
+      }
+    },
+    {
+      "id": "ja-nihon-zairaiba",
+      "name": "日本在来馬の品種一覧",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "馬種",
+        "地域",
+        "体高",
+        "頭数_2011年",
+        "頭数_1990年",
+        "備考"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本在来馬",
+      "updated": "2026-12",
+      "size": 3744,
+      "files": {
+        "csv": {
+          "name": "ja-nihon-zairaiba_JA.csv",
+          "size": 890
+        },
+        "xlsx": {
+          "name": "ja-nihon-zairaiba_JA.xlsx",
+          "size": 7347
         }
       }
     },
