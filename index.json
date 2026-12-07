@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-06T02:24:46.596Z",
-  "total_datasets": 658,
-  "total_records": 476658,
+  "generated": "2026-12-07T02:21:01.223Z",
+  "total_datasets": 659,
+  "total_records": 476710,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -7922,6 +7922,30 @@
         "xlsx": {
           "name": "ja-tokubetsu-shiseki_JA.xlsx",
           "size": 8875
+        }
+      }
+    },
+    {
+      "id": "ja-ame-no-hyogen",
+      "name": "雨の表現・異名一覧",
+      "category": "language",
+      "record_count": 52,
+      "columns": [
+        "namae",
+        "yomi",
+        "imi"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/雨",
+      "updated": "2026-12",
+      "size": 10766,
+      "files": {
+        "csv": {
+          "name": "ja-ame-no-hyogen_JA.csv",
+          "size": 6410
+        },
+        "xlsx": {
+          "name": "ja-ame-no-hyogen_JA.xlsx",
+          "size": 10013
         }
       }
     },
