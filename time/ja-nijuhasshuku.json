@@ -1,0 +1,313 @@
+{
+  "id": "ja-nijuhasshuku",
+  "name": "二十八宿一覧",
+  "title": "二十八宿一覧",
+  "description": "暦注にも用いられる二十八宿の一覧。四象（青龍・玄武・白虎・朱雀）、宿名、音読・訓読、構成星数、現代の星座での位置、距星を掲載。",
+  "category": "time",
+  "source": "https://ja.wikipedia.org/wiki/二十八宿",
+  "source_url": "https://ja.wikipedia.org/wiki/二十八宿",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "shisho",
+      "label": "Shisho",
+      "type": "string"
+    },
+    {
+      "key": "shuku_mei",
+      "label": "Shuku Mei",
+      "type": "string"
+    },
+    {
+      "key": "ondoku",
+      "label": "Ondoku",
+      "type": "string"
+    },
+    {
+      "key": "kundoku",
+      "label": "Kundoku",
+      "type": "string"
+    },
+    {
+      "key": "koseiseisu",
+      "label": "Koseiseisu",
+      "type": "number"
+    },
+    {
+      "key": "gendai_seiza_no_ichi",
+      "label": "Gendai Seiza No Ichi",
+      "type": "string"
+    },
+    {
+      "key": "kyosei",
+      "label": "Kyosei",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "shisho": "東方 青龍",
+      "shuku_mei": "角宿",
+      "ondoku": "かくしゅく",
+      "kundoku": "すぼし",
+      "koseiseisu": 2,
+      "gendai_seiza_no_ichi": "おとめ座 中央部",
+      "kyosei": "おとめ座α星"
+    },
+    {
+      "shisho": "東方 青龍",
+      "shuku_mei": "亢宿",
+      "ondoku": "こうしゅく",
+      "kundoku": "あみぼし",
+      "koseiseisu": 4,
+      "gendai_seiza_no_ichi": "おとめ座 東部",
+      "kyosei": "おとめ座κ星"
+    },
+    {
+      "shisho": "東方 青龍",
+      "shuku_mei": "氐宿",
+      "ondoku": "ていしゅく",
+      "kundoku": "ともぼし",
+      "koseiseisu": 4,
+      "gendai_seiza_no_ichi": "てんびん座",
+      "kyosei": "てんびん座α 1 星"
+    },
+    {
+      "shisho": "東方 青龍",
+      "shuku_mei": "房宿",
+      "ondoku": "ぼうしゅく",
+      "kundoku": "そいぼし",
+      "koseiseisu": 4,
+      "gendai_seiza_no_ichi": "さそり座 頭部",
+      "kyosei": "さそり座π星"
+    },
+    {
+      "shisho": "東方 青龍",
+      "shuku_mei": "心宿",
+      "ondoku": "しんしゅく",
+      "kundoku": "なかごぼし",
+      "koseiseisu": 3,
+      "gendai_seiza_no_ichi": "さそり座 中央部",
+      "kyosei": "さそり座σ星"
+    },
+    {
+      "shisho": "東方 青龍",
+      "shuku_mei": "尾宿",
+      "ondoku": "びしゅく",
+      "kundoku": "あしたれぼし",
+      "koseiseisu": 9,
+      "gendai_seiza_no_ichi": "さそり座 尾部",
+      "kyosei": "さそり座μ 1 星"
+    },
+    {
+      "shisho": "東方 青龍",
+      "shuku_mei": "箕宿",
+      "ondoku": "きしゅく",
+      "kundoku": "みぼし",
+      "koseiseisu": 4,
+      "gendai_seiza_no_ichi": "いて座 南部",
+      "kyosei": "いて座γ 2 星"
+    },
+    {
+      "shisho": "北方 玄武",
+      "shuku_mei": "斗宿",
+      "ondoku": "としゅく",
+      "kundoku": "ひきつぼし",
+      "koseiseisu": 6,
+      "gendai_seiza_no_ichi": "いて座 中央部（ 南斗六星 ）",
+      "kyosei": "いて座φ星"
+    },
+    {
+      "shisho": "北方 玄武",
+      "shuku_mei": "牛宿",
+      "ondoku": "ぎゅうしゅく",
+      "kundoku": "いなみぼし",
+      "koseiseisu": 6,
+      "gendai_seiza_no_ichi": "やぎ座",
+      "kyosei": "やぎ座β星"
+    },
+    {
+      "shisho": "北方 玄武",
+      "shuku_mei": "女宿",
+      "ondoku": "じょしゅく",
+      "kundoku": "うるきぼし",
+      "koseiseisu": 4,
+      "gendai_seiza_no_ichi": "みずがめ座 西端部",
+      "kyosei": "みずがめ座ε星"
+    },
+    {
+      "shisho": "北方 玄武",
+      "shuku_mei": "虚宿",
+      "ondoku": "きょしゅく",
+      "kundoku": "とみてぼし",
+      "koseiseisu": 2,
+      "gendai_seiza_no_ichi": "みずがめ座 西部",
+      "kyosei": "みずがめ座β星"
+    },
+    {
+      "shisho": "北方 玄武",
+      "shuku_mei": "危宿",
+      "ondoku": "きしゅく",
+      "kundoku": "うみやめぼし",
+      "koseiseisu": 3,
+      "gendai_seiza_no_ichi": "みずがめ座 一部・ ペガスス座 頭部",
+      "kyosei": "みずがめ座α星"
+    },
+    {
+      "shisho": "北方 玄武",
+      "shuku_mei": "室宿",
+      "ondoku": "しっしゅく",
+      "kundoku": "はついぼし",
+      "koseiseisu": 2,
+      "gendai_seiza_no_ichi": "ペガススの四辺形 の西辺",
+      "kyosei": "ペガスス座α星"
+    },
+    {
+      "shisho": "北方 玄武",
+      "shuku_mei": "壁宿",
+      "ondoku": "へきしゅく",
+      "kundoku": "なまめぼし",
+      "koseiseisu": 2,
+      "gendai_seiza_no_ichi": "ペガススの四辺形 の東辺",
+      "kyosei": "ペガスス座γ星"
+    },
+    {
+      "shisho": "西方 白虎",
+      "shuku_mei": "奎宿",
+      "ondoku": "けいしゅく",
+      "kundoku": "とかきぼし",
+      "koseiseisu": 16,
+      "gendai_seiza_no_ichi": "アンドロメダ座",
+      "kyosei": "アンドロメダ座η星"
+    },
+    {
+      "shisho": "西方 白虎",
+      "shuku_mei": "婁宿",
+      "ondoku": "ろうしゅく",
+      "kundoku": "たたらぼし",
+      "koseiseisu": 3,
+      "gendai_seiza_no_ichi": "おひつじ座 西部",
+      "kyosei": "おひつじ座β星"
+    },
+    {
+      "shisho": "西方 白虎",
+      "shuku_mei": "胃宿",
+      "ondoku": "いしゅく",
+      "kundoku": "えきえぼし",
+      "koseiseisu": 3,
+      "gendai_seiza_no_ichi": "おひつじ座 東部",
+      "kyosei": "おひつじ座35番星 （ 英語版 ）"
+    },
+    {
+      "shisho": "西方 白虎",
+      "shuku_mei": "昴宿",
+      "ondoku": "ぼうしゅく",
+      "kundoku": "すばるぼし",
+      "koseiseisu": 7,
+      "gendai_seiza_no_ichi": "おうし座 （ プレアデス ）",
+      "kyosei": "おうし座17番星"
+    },
+    {
+      "shisho": "西方 白虎",
+      "shuku_mei": "畢宿",
+      "ondoku": "ひっしゅく",
+      "kundoku": "あめふりぼし",
+      "koseiseisu": 8,
+      "gendai_seiza_no_ichi": "おうし座 頭部（ ヒアデス ）",
+      "kyosei": "おうし座ε星"
+    },
+    {
+      "shisho": "西方 白虎",
+      "shuku_mei": "觜宿",
+      "ondoku": "ししゅく",
+      "kundoku": "とろきぼし",
+      "koseiseisu": 3,
+      "gendai_seiza_no_ichi": "オリオン座 頭部",
+      "kyosei": "オリオン座λ星"
+    },
+    {
+      "shisho": "西方 白虎",
+      "shuku_mei": "参宿",
+      "ondoku": "さんしゅく",
+      "kundoku": "からすきぼし",
+      "koseiseisu": 7,
+      "gendai_seiza_no_ichi": "オリオン座",
+      "kyosei": "オリオン座ζ星"
+    },
+    {
+      "shisho": "南方 朱雀",
+      "shuku_mei": "井宿",
+      "ondoku": "せいしゅく",
+      "kundoku": "ちちりぼし",
+      "koseiseisu": 8,
+      "gendai_seiza_no_ichi": "ふたご座 南西部",
+      "kyosei": "ふたご座μ星"
+    },
+    {
+      "shisho": "南方 朱雀",
+      "shuku_mei": "鬼宿",
+      "ondoku": "きしゅく",
+      "kundoku": "たまおのぼし",
+      "koseiseisu": 4,
+      "gendai_seiza_no_ichi": "かに座 中央部",
+      "kyosei": "かに座θ星"
+    },
+    {
+      "shisho": "南方 朱雀",
+      "shuku_mei": "柳宿",
+      "ondoku": "りゅうしゅく",
+      "kundoku": "ぬりこぼし",
+      "koseiseisu": 8,
+      "gendai_seiza_no_ichi": "うみへび座 頭部",
+      "kyosei": "うみへび座δ星 （ 英語版 ）"
+    },
+    {
+      "shisho": "南方 朱雀",
+      "shuku_mei": "星宿",
+      "ondoku": "せいしゅく",
+      "kundoku": "ほとおりぼし",
+      "koseiseisu": 7,
+      "gendai_seiza_no_ichi": "うみへび座 心臓部",
+      "kyosei": "うみへび座α星"
+    },
+    {
+      "shisho": "南方 朱雀",
+      "shuku_mei": "張宿",
+      "ondoku": "ちょうしゅく",
+      "kundoku": "ちりこぼし",
+      "koseiseisu": 6,
+      "gendai_seiza_no_ichi": "うみへび座 中央部",
+      "kyosei": "うみへび座υ 1 星"
+    },
+    {
+      "shisho": "南方 朱雀",
+      "shuku_mei": "翼宿",
+      "ondoku": "よくしゅく",
+      "kundoku": "たすきぼし",
+      "koseiseisu": 22,
+      "gendai_seiza_no_ichi": "コップ座 ・ うみへび座",
+      "kyosei": "コップ座α星"
+    },
+    {
+      "shisho": "南方 朱雀",
+      "shuku_mei": "軫宿",
+      "ondoku": "しんしゅく",
+      "kundoku": "みつかけぼし",
+      "koseiseisu": 4,
+      "gendai_seiza_no_ichi": "からす座",
+      "kyosei": "からす座γ星"
+    }
+  ],
+  "meta": {
+    "title": "二十八宿一覧 - Free Download",
+    "description": "暦注にも用いられる二十八宿の一覧。四象（青龍・玄武・白虎・朱雀）、宿名、音読・訓読、構成星数、現代の星座での位置、距星を掲載。 Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "二十八宿一覧 | ListBase",
+    "seo_description": "Download 二十八宿一覧 — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/二十八宿"
+    ]
+  }
+}

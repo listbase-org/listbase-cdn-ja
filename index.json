@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-07T02:21:13.174Z",
-  "total_datasets": 660,
-  "total_records": 476746,
+  "generated": "2026-12-07T02:21:24.665Z",
+  "total_datasets": 661,
+  "total_records": 476774,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -17588,6 +17588,34 @@
         "xlsx": {
           "name": "ja-kyusei_JA.xlsx",
           "size": 7306
+        }
+      }
+    },
+    {
+      "id": "ja-nijuhasshuku",
+      "name": "二十八宿一覧",
+      "category": "time",
+      "record_count": 28,
+      "columns": [
+        "shisho",
+        "shuku_mei",
+        "ondoku",
+        "kundoku",
+        "koseiseisu",
+        "gendai_seiza_no_ichi",
+        "kyosei"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/二十八宿",
+      "updated": "2026-12",
+      "size": 9311,
+      "files": {
+        "csv": {
+          "name": "ja-nijuhasshuku_JA.csv",
+          "size": 3308
+        },
+        "xlsx": {
+          "name": "ja-nijuhasshuku_JA.xlsx",
+          "size": 8579
         }
       }
     },
