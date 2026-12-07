@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-07T02:21:01.223Z",
-  "total_datasets": 659,
-  "total_records": 476710,
+  "generated": "2026-12-07T02:21:13.174Z",
+  "total_datasets": 660,
+  "total_records": 476746,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1347,6 +1347,31 @@
         "xlsx": {
           "name": "ja-kyodo-riyo-kyodo-kenkyu-kyoten_JA.xlsx",
           "size": 10432
+        }
+      }
+    },
+    {
+      "id": "ja-kyusei-koto-gakko",
+      "name": "旧制高等学校一覧",
+      "category": "education",
+      "record_count": 36,
+      "columns": [
+        "gakko_mei",
+        "shugyo_nengen",
+        "setsuritsu_nen",
+        "shinsei_daigaku"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/旧制高等学校",
+      "updated": "2026-12",
+      "size": 8003,
+      "files": {
+        "csv": {
+          "name": "ja-kyusei-koto-gakko_JA.csv",
+          "size": 2586
+        },
+        "xlsx": {
+          "name": "ja-kyusei-koto-gakko_JA.xlsx",
+          "size": 8130
         }
       }
     },
