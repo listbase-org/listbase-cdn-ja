@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-08T02:15:46.263Z",
-  "total_datasets": 663,
-  "total_records": 476821,
+  "generated": "2026-12-08T02:15:58.192Z",
+  "total_datasets": 664,
+  "total_records": 476898,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -2364,6 +2364,34 @@
         "xlsx": {
           "name": "ja-nihon-ginko-shiten_JA.xlsx",
           "size": 9737
+        }
+      }
+    },
+    {
+      "id": "ja-nihon-no-kinen-kahei",
+      "name": "日本の記念貨幣一覧",
+      "category": "finance",
+      "record_count": 77,
+      "columns": [
+        "記念別",
+        "額面",
+        "販売価格",
+        "材質",
+        "発行貨幣種類数",
+        "発行年",
+        "発行枚数"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の記念貨幣",
+      "updated": "2026-12",
+      "size": 24367,
+      "files": {
+        "csv": {
+          "name": "ja-nihon-no-kinen-kahei_JA.csv",
+          "size": 10152
+        },
+        "xlsx": {
+          "name": "ja-nihon-no-kinen-kahei_JA.xlsx",
+          "size": 10403
         }
       }
     },
