@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-08T02:15:34.346Z",
-  "total_datasets": 662,
-  "total_records": 476791,
+  "generated": "2026-12-08T02:15:46.263Z",
+  "total_datasets": 663,
+  "total_records": 476821,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -929,6 +929,31 @@
         "xlsx": {
           "name": "ja-chiikibetsu-saitei-chingin-suii_JA.xlsx",
           "size": 34510
+        }
+      }
+    },
+    {
+      "id": "ja-hatsuden-jigyosha-shutsuryoku",
+      "name": "日本の発電事業者別 発電所数・最大出力（上位30社・2022年）",
+      "category": "economy",
+      "record_count": 30,
+      "columns": [
+        "順位",
+        "事業者名",
+        "発電所数",
+        "最大出力_kW"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の電力会社",
+      "updated": "2026-12",
+      "size": 5989,
+      "files": {
+        "csv": {
+          "name": "ja-hatsuden-jigyosha-shutsuryoku_JA.csv",
+          "size": 1259
+        },
+        "xlsx": {
+          "name": "ja-hatsuden-jigyosha-shutsuryoku_JA.xlsx",
+          "size": 7796
         }
       }
     },
