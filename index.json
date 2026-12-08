@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-07T02:21:24.665Z",
-  "total_datasets": 661,
-  "total_records": 476774,
+  "generated": "2026-12-08T02:15:34.346Z",
+  "total_datasets": 662,
+  "total_records": 476791,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 11
+      "dataset_count": 12
     }
   ],
   "datasets": [
@@ -20445,6 +20445,32 @@
         "xlsx": {
           "name": "ja-beaufort-furyoku-kaikyu_JA.xlsx",
           "size": 8491
+        }
+      }
+    },
+    {
+      "id": "ja-futon-jis-sunpo",
+      "name": "ふとんの標準寸法（JIS L 4403）",
+      "category": "units",
+      "record_count": 17,
+      "columns": [
+        "種類",
+        "用途",
+        "略号",
+        "幅_cm",
+        "長さ_cm"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/布団",
+      "updated": "2026-12",
+      "size": 4129,
+      "files": {
+        "csv": {
+          "name": "ja-futon-jis-sunpo_JA.csv",
+          "size": 839
+        },
+        "xlsx": {
+          "name": "ja-futon-jis-sunpo_JA.xlsx",
+          "size": 7204
         }
       }
     },
