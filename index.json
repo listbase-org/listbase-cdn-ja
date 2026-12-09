@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-08T02:15:58.192Z",
-  "total_datasets": 664,
-  "total_records": 476898,
+  "generated": "2026-12-09T02:22:22.489Z",
+  "total_datasets": 665,
+  "total_records": 476932,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -8682,6 +8682,36 @@
         "xlsx": {
           "name": "ja-shiho-shiken-gokakusha-suii_JA.xlsx",
           "size": 7764
+        }
+      }
+    },
+    {
+      "id": "ja-shikei-shikko-su-kochisho-betsu",
+      "name": "死刑執行数の推移（拘置所別・1993年以降）",
+      "category": "law",
+      "record_count": 34,
+      "columns": [
+        "nen",
+        "sapporo",
+        "sendai",
+        "tokyo",
+        "nagoya",
+        "osaka",
+        "hiroshima",
+        "fukuoka",
+        "kei"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本における死刑",
+      "updated": "2026-12",
+      "size": 8532,
+      "files": {
+        "csv": {
+          "name": "ja-shikei-shikko-su-kochisho-betsu_JA.csv",
+          "size": 1408
+        },
+        "xlsx": {
+          "name": "ja-shikei-shikko-su-kochisho-betsu_JA.xlsx",
+          "size": 7839
         }
       }
     },

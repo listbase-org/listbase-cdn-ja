@@ -1,0 +1,445 @@
+{
+  "id": "ja-shikei-shikko-su-kochisho-betsu",
+  "name": "死刑執行数の推移（拘置所別・1993年以降）",
+  "title": "死刑執行数の推移（拘置所別・1993年以降）",
+  "description": "1993年の死刑執行再開以降の日本における年別の死刑執行数を、執行場所となった拘置所・拘置支所（札幌・仙台・東京・名古屋・大阪・広島・福岡）別に集計した表。",
+  "category": "law",
+  "source": "https://ja.wikipedia.org/wiki/日本における死刑",
+  "source_url": "https://ja.wikipedia.org/wiki/日本における死刑",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "nen",
+      "label": "Nen",
+      "type": "number"
+    },
+    {
+      "key": "sapporo",
+      "label": "Sapporo",
+      "type": "number"
+    },
+    {
+      "key": "sendai",
+      "label": "Sendai",
+      "type": "number"
+    },
+    {
+      "key": "tokyo",
+      "label": "Tokyo",
+      "type": "number"
+    },
+    {
+      "key": "nagoya",
+      "label": "Nagoya",
+      "type": "number"
+    },
+    {
+      "key": "osaka",
+      "label": "Osaka",
+      "type": "number"
+    },
+    {
+      "key": "hiroshima",
+      "label": "Hiroshima",
+      "type": "number"
+    },
+    {
+      "key": "fukuoka",
+      "label": "Fukuoka",
+      "type": "number"
+    },
+    {
+      "key": "kei",
+      "label": "Kei",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nen": 1993,
+      "sapporo": 1,
+      "sendai": 1,
+      "tokyo": 1,
+      "nagoya": 0,
+      "osaka": 4,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 7
+    },
+    {
+      "nen": 1994,
+      "sapporo": 0,
+      "sendai": 1,
+      "tokyo": 1,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 2
+    },
+    {
+      "nen": 1995,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 3,
+      "nagoya": 1,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 1,
+      "kei": 6
+    },
+    {
+      "nen": 1996,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 4,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 2,
+      "kei": 6
+    },
+    {
+      "nen": 1997,
+      "sapporo": 2,
+      "sendai": 0,
+      "tokyo": 2,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 4
+    },
+    {
+      "nen": 1998,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 1,
+      "nagoya": 2,
+      "osaka": 0,
+      "hiroshima": 1,
+      "fukuoka": 2,
+      "kei": 6
+    },
+    {
+      "nen": 1999,
+      "sapporo": 0,
+      "sendai": 1,
+      "tokyo": 1,
+      "nagoya": 1,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 2,
+      "kei": 5
+    },
+    {
+      "nen": 2000,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 2,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 1,
+      "kei": 3
+    },
+    {
+      "nen": 2001,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 1,
+      "nagoya": 1,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 2
+    },
+    {
+      "nen": 2002,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 1,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 1,
+      "kei": 2
+    },
+    {
+      "nen": 2003,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 1
+    },
+    {
+      "nen": 2004,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 1,
+      "kei": 2
+    },
+    {
+      "nen": 2005,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 1
+    },
+    {
+      "nen": 2006,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 2,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 1,
+      "fukuoka": 0,
+      "kei": 4
+    },
+    {
+      "nen": 2007,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 5,
+      "nagoya": 1,
+      "osaka": 2,
+      "hiroshima": 0,
+      "fukuoka": 1,
+      "kei": 9
+    },
+    {
+      "nen": 2008,
+      "sapporo": 0,
+      "sendai": 1,
+      "tokyo": 7,
+      "nagoya": 0,
+      "osaka": 5,
+      "hiroshima": 0,
+      "fukuoka": 2,
+      "kei": 15
+    },
+    {
+      "nen": 2009,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 2,
+      "nagoya": 2,
+      "osaka": 2,
+      "hiroshima": 0,
+      "fukuoka": 1,
+      "kei": 7
+    },
+    {
+      "nen": 2010,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 2,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 2
+    },
+    {
+      "nen": 2011,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 0
+    },
+    {
+      "nen": 2012,
+      "sapporo": 0,
+      "sendai": 1,
+      "tokyo": 2,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 1,
+      "fukuoka": 2,
+      "kei": 7
+    },
+    {
+      "nen": 2013,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 5,
+      "nagoya": 1,
+      "osaka": 2,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 8
+    },
+    {
+      "nen": 2014,
+      "sapporo": 0,
+      "sendai": 1,
+      "tokyo": 1,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 3
+    },
+    {
+      "nen": 2015,
+      "sapporo": 0,
+      "sendai": 1,
+      "tokyo": 1,
+      "nagoya": 1,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 3
+    },
+    {
+      "nen": 2016,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 2,
+      "kei": 3
+    },
+    {
+      "nen": 2017,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 2,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 1,
+      "fukuoka": 0,
+      "kei": 4
+    },
+    {
+      "nen": 2018,
+      "sapporo": 0,
+      "sendai": 1,
+      "tokyo": 6,
+      "nagoya": 2,
+      "osaka": 4,
+      "hiroshima": 1,
+      "fukuoka": 1,
+      "kei": 15
+    },
+    {
+      "nen": 2019,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 1,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 2,
+      "kei": 3
+    },
+    {
+      "nen": 2020,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 0
+    },
+    {
+      "nen": 2021,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 2,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 3
+    },
+    {
+      "nen": 2022,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 1,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 1
+    },
+    {
+      "nen": 2023,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 0
+    },
+    {
+      "nen": 2024,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 0
+    },
+    {
+      "nen": 2025,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 1,
+      "nagoya": 0,
+      "osaka": 0,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 1
+    },
+    {
+      "nen": 2026,
+      "sapporo": 0,
+      "sendai": 0,
+      "tokyo": 0,
+      "nagoya": 0,
+      "osaka": 1,
+      "hiroshima": 0,
+      "fukuoka": 0,
+      "kei": 1
+    }
+  ],
+  "meta": {
+    "title": "死刑執行数の推移（拘置所別・1993年以降） - Free Download",
+    "description": "1993年の死刑執行再開以降の日本における年別の死刑執行数を、執行場所となった拘置所・拘置支所（札幌・仙台・東京・名古屋・大阪・広島・福岡）別に集計した表。 Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "死刑執行数の推移（拘置所別・1993年以降） | ListBase",
+    "seo_description": "Download 死刑執行数の推移（拘置所別・1993年以降） — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本における死刑"
+    ]
+  }
+}
