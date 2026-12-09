@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-09T02:22:33.323Z",
-  "total_datasets": 666,
-  "total_records": 476981,
+  "generated": "2026-12-09T02:22:45.414Z",
+  "total_datasets": 667,
+  "total_records": 477081,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -8027,6 +8027,33 @@
         "xlsx": {
           "name": "ja-tokubetsu-shiseki_JA.xlsx",
           "size": 8875
+        }
+      }
+    },
+    {
+      "id": "ja-zoku-nihon-100-meijo",
+      "name": "続日本100名城一覧",
+      "category": "history",
+      "record_count": 100,
+      "columns": [
+        "no",
+        "shiro",
+        "todofuken",
+        "shichoson",
+        "stamp_basho",
+        "biko"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/続日本100名城",
+      "updated": "2026-12",
+      "size": 25555,
+      "files": {
+        "csv": {
+          "name": "ja-zoku-nihon-100-meijo_JA.csv",
+          "size": 12196
+        },
+        "xlsx": {
+          "name": "ja-zoku-nihon-100-meijo_JA.xlsx",
+          "size": 13768
         }
       }
     },
