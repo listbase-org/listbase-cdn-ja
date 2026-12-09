@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-09T02:22:22.489Z",
-  "total_datasets": 665,
-  "total_records": 476932,
+  "generated": "2026-12-09T02:22:33.323Z",
+  "total_datasets": 666,
+  "total_records": 476981,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -1807,6 +1807,33 @@
         "xlsx": {
           "name": "ja-seiyu-award-jushosha_JA.xlsx",
           "size": 14360
+        }
+      }
+    },
+    {
+      "id": "ja-super-sentai-series",
+      "name": "スーパー戦隊シリーズ 作品一覧",
+      "category": "entertainment",
+      "record_count": 49,
+      "columns": [
+        "no",
+        "sakuhinmei",
+        "hoso_kaishi",
+        "hoso_shuryo",
+        "washu",
+        "memo"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/スーパー戦隊シリーズ",
+      "updated": "2026-12",
+      "size": 22053,
+      "files": {
+        "csv": {
+          "name": "ja-super-sentai-series_JA.csv",
+          "size": 14400
+        },
+        "xlsx": {
+          "name": "ja-super-sentai-series_JA.xlsx",
+          "size": 13424
         }
       }
     },
