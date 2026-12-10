@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-09T02:22:45.414Z",
-  "total_datasets": 667,
-  "total_records": 477081,
+  "generated": "2026-12-10T02:18:01.002Z",
+  "total_datasets": 668,
+  "total_records": 477284,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -16378,6 +16378,38 @@
         "xlsx": {
           "name": "ja-kazan-ichiran_JA.xlsx",
           "size": 15371
+        }
+      }
+    },
+    {
+      "id": "ja-kisho-kansoku-shijo-zenkoku-ranking",
+      "name": "気象観測 歴代全国ランキング（気温・降水量・風速・積雪）",
+      "category": "science",
+      "record_count": 203,
+      "columns": [
+        "koumoku",
+        "tani",
+        "juni",
+        "todofuken",
+        "chiten",
+        "kishodai_to",
+        "kansokuchi",
+        "shiryo_fusoku",
+        "fuko",
+        "kijitsu",
+        "genzai_kansoku"
+      ],
+      "source": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+      "updated": "2026-12",
+      "size": 69049,
+      "files": {
+        "csv": {
+          "name": "ja-kisho-kansoku-shijo-zenkoku-ranking_JA.csv",
+          "size": 23401
+        },
+        "xlsx": {
+          "name": "ja-kisho-kansoku-shijo-zenkoku-ranking_JA.xlsx",
+          "size": 18201
         }
       }
     },
