@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-10T02:18:01.002Z",
-  "total_datasets": 668,
-  "total_records": 477284,
+  "generated": "2026-12-10T02:18:13.045Z",
+  "total_datasets": 669,
+  "total_records": 477337,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -8981,6 +8981,31 @@
         "xlsx": {
           "name": "ja-nihon-yusen-taisho_JA.xlsx",
           "size": 8687
+        }
+      }
+    },
+    {
+      "id": "ja-ongakuka-secchi-koto-gakko",
+      "name": "音楽科を設置する日本の高等学校一覧",
+      "category": "music",
+      "record_count": 53,
+      "columns": [
+        "gakko",
+        "gakka_course",
+        "todofuken",
+        "chiho"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の音楽科設置高等学校一覧",
+      "updated": "2026-12",
+      "size": 10397,
+      "files": {
+        "csv": {
+          "name": "ja-ongakuka-secchi-koto-gakko_JA.csv",
+          "size": 4089
+        },
+        "xlsx": {
+          "name": "ja-ongakuka-secchi-koto-gakko_JA.xlsx",
+          "size": 8617
         }
       }
     },

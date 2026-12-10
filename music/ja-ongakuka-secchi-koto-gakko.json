@@ -1,0 +1,364 @@
+{
+  "id": "ja-ongakuka-secchi-koto-gakko",
+  "name": "音楽科を設置する日本の高等学校一覧",
+  "title": "音楽科を設置する日本の高等学校一覧",
+  "description": "音楽科・音楽コースを設置する日本の高等学校の一覧。学校名、学科・コース名、都道府県、地方。",
+  "category": "music",
+  "source": "https://ja.wikipedia.org/wiki/日本の音楽科設置高等学校一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の音楽科設置高等学校一覧",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "gakko",
+      "label": "Gakko",
+      "type": "string"
+    },
+    {
+      "key": "gakka_course",
+      "label": "Gakka Course",
+      "type": "string"
+    },
+    {
+      "key": "todofuken",
+      "label": "Todofuken",
+      "type": "string"
+    },
+    {
+      "key": "chiho",
+      "label": "Chiho",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "gakko": "北星学園女子高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "北海道",
+      "chiho": "北海道"
+    },
+    {
+      "gakko": "札幌大谷高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "北海道",
+      "chiho": "北海道"
+    },
+    {
+      "gakko": "常盤木学園高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "宮城県",
+      "chiho": "東北地方"
+    },
+    {
+      "gakko": "山形県立山形北高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "山形県",
+      "chiho": "東北地方"
+    },
+    {
+      "gakko": "郡山女子大学附属高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "福島県",
+      "chiho": "東北地方"
+    },
+    {
+      "gakko": "茨城県立水戸第三高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "茨城県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "茨城県立取手松陽高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "茨城県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "聖徳大学附属取手聖徳女子高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "茨城県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "宇都宮短期大学附属高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "栃木県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "群馬県立西邑楽高等学校",
+      "gakka_course": "芸術科音楽コース",
+      "todofuken": "群馬県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "埼玉県立芸術総合高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "埼玉県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "埼玉県立松伏高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "埼玉県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "埼玉県立大宮光陵高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "埼玉県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "武蔵野音楽大学附属高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "埼玉県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "東邦音楽大学附属東邦第二高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "埼玉県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "東京芸術大学音楽学部附属音楽高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "東京音楽大学付属高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "桐朋女子高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "東京都立総合芸術高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "東邦音楽大学附属東邦高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "品川学藝高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "国立音楽大学附属高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "上野学園高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "東京都",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "神奈川県立相模原弥栄高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "神奈川県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "北鎌倉女子学園高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "神奈川県",
+      "chiho": "関東地方"
+    },
+    {
+      "gakko": "新潟県立新潟中央高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "新潟県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "甲斐清和高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "山梨県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "長野県小諸義塾高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "長野県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "岐阜県立加納高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "岐阜県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "浜松学芸高等学校",
+      "gakka_course": "芸術科音楽コース",
+      "todofuken": "静岡県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "静岡県立清水南高等学校",
+      "gakka_course": "芸術科音楽専攻",
+      "todofuken": "静岡県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "静岡県立沼津西高等学校",
+      "gakka_course": "芸術科音楽専攻",
+      "todofuken": "静岡県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "静岡県立浜松江之島高等学校",
+      "gakka_course": "芸術科音楽専攻",
+      "todofuken": "静岡県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "愛知県立明和高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "愛知県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "桜丘高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "愛知県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "同朋高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "愛知県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "名古屋市立菊里高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "愛知県",
+      "chiho": "中部地方"
+    },
+    {
+      "gakko": "滋賀県立石山高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "滋賀県",
+      "chiho": "近畿地方"
+    },
+    {
+      "gakko": "京都市立京都堀川音楽高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "京都府",
+      "chiho": "近畿地方"
+    },
+    {
+      "gakko": "大阪府立夕陽丘高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "大阪府",
+      "chiho": "近畿地方"
+    },
+    {
+      "gakko": "相愛高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "大阪府",
+      "chiho": "近畿地方"
+    },
+    {
+      "gakko": "兵庫県立西宮高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "兵庫県",
+      "chiho": "近畿地方"
+    },
+    {
+      "gakko": "奈良県立高円芸術高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "奈良県",
+      "chiho": "近畿地方"
+    },
+    {
+      "gakko": "梅光学院高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "山口県",
+      "chiho": "中国地方"
+    },
+    {
+      "gakko": "徳島県立名西高等学校",
+      "gakka_course": "芸術科音楽コース",
+      "todofuken": "徳島県",
+      "chiho": "四国地方"
+    },
+    {
+      "gakko": "香川県立坂出高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "香川県",
+      "chiho": "四国地方"
+    },
+    {
+      "gakko": "高松第一高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "香川県",
+      "chiho": "四国地方"
+    },
+    {
+      "gakko": "高知県立高知丸の内高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "高知県",
+      "chiho": "四国地方"
+    },
+    {
+      "gakko": "福岡女学院高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "福岡県",
+      "chiho": "九州地方"
+    },
+    {
+      "gakko": "福岡第一高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "福岡県",
+      "chiho": "九州地方"
+    },
+    {
+      "gakko": "大分県立芸術緑丘高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "大分県",
+      "chiho": "九州地方"
+    },
+    {
+      "gakko": "鹿児島県立松陽高等学校",
+      "gakka_course": "音楽科",
+      "todofuken": "鹿児島県",
+      "chiho": "九州地方"
+    },
+    {
+      "gakko": "沖縄県立開邦高等学校",
+      "gakka_course": "芸術科音楽コース",
+      "todofuken": "沖縄県",
+      "chiho": "九州地方"
+    }
+  ],
+  "meta": {
+    "title": "音楽科を設置する日本の高等学校一覧 - Free Download",
+    "description": "音楽科・音楽コースを設置する日本の高等学校の一覧。学校名、学科・コース名、都道府県、地方。 Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "音楽科を設置する日本の高等学校一覧 | ListBase",
+    "seo_description": "Download 音楽科を設置する日本の高等学校一覧 — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の音楽科設置高等学校一覧"
+    ]
+  }
+}
