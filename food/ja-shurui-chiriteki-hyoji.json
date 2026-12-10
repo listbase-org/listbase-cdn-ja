@@ -1,0 +1,240 @@
+{
+  "id": "ja-shurui-chiriteki-hyoji",
+  "name": "酒類の地理的表示（GI）一覧",
+  "title": "酒類の地理的表示（GI）一覧",
+  "description": "国税庁長官が指定する日本の酒類の地理的表示（GI）の一覧（壱岐・球磨・琉球・薩摩・白山・山梨・日本酒など）。名称、産地の範囲、酒類区分、管理機関、指定日（2022年指定分まで）。",
+  "category": "food",
+  "source": "https://ja.wikipedia.org/wiki/日本の地理的表示一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の地理的表示一覧",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "meisho",
+      "label": "Meisho",
+      "type": "string"
+    },
+    {
+      "key": "sanchi_no_han_i",
+      "label": "Sanchi No Han I",
+      "type": "string"
+    },
+    {
+      "key": "shurui_kubun",
+      "label": "Shurui Kubun",
+      "type": "string"
+    },
+    {
+      "key": "kanri_kikan",
+      "label": "Kanri Kikan",
+      "type": "string"
+    },
+    {
+      "key": "shitei_bi",
+      "label": "Shitei Bi",
+      "type": "string"
+    },
+    {
+      "key": "biko",
+      "label": "Biko",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "meisho": "壱岐",
+      "sanchi_no_han_i": "長崎県壱岐市",
+      "shurui_kubun": "蒸留酒（単式蒸留焼酎）",
+      "kanri_kikan": "壱岐焼酎管理委員会",
+      "shitei_bi": "1995年6月30日",
+      "biko": ""
+    },
+    {
+      "meisho": "球磨",
+      "sanchi_no_han_i": "熊本県球磨郡及び人吉市",
+      "shurui_kubun": "蒸留酒（単式蒸留焼酎）",
+      "kanri_kikan": "球磨焼酎管理委員会",
+      "shitei_bi": "1995年6月30日",
+      "biko": ""
+    },
+    {
+      "meisho": "琉球",
+      "sanchi_no_han_i": "沖縄県",
+      "shurui_kubun": "蒸留酒（単式蒸留焼酎、原料用アルコール）",
+      "kanri_kikan": "GI琉球管理委員会",
+      "shitei_bi": "1995年6月30日",
+      "biko": ""
+    },
+    {
+      "meisho": "薩摩",
+      "sanchi_no_han_i": "鹿児島県（奄美市及び大島郡を除く）",
+      "shurui_kubun": "蒸留酒（単式蒸留焼酎）",
+      "kanri_kikan": "薩摩焼酎管理委員会",
+      "shitei_bi": "2005年12月22日",
+      "biko": ""
+    },
+    {
+      "meisho": "白山",
+      "sanchi_no_han_i": "石川県白山市",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "GI白山清酒管理機構",
+      "shitei_bi": "2005年12月22日",
+      "biko": ""
+    },
+    {
+      "meisho": "山梨",
+      "sanchi_no_han_i": "山梨県",
+      "shurui_kubun": "ぶどう酒（果実酒）",
+      "kanri_kikan": "地理的表示「山梨」管理委員会",
+      "shitei_bi": "2015年7月16日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "山梨",
+      "sanchi_no_han_i": "山梨県",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "山梨県酒造協同組合",
+      "shitei_bi": "2021年4月28日",
+      "biko": ""
+    },
+    {
+      "meisho": "日本酒",
+      "sanchi_no_han_i": "日本国",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "",
+      "shitei_bi": "2015年12月25日",
+      "biko": "この地理的表示については、酒類の地理的表示に関する表示基準第11項の規定を適用しない。"
+    },
+    {
+      "meisho": "山形",
+      "sanchi_no_han_i": "山形県",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "山形県酒造協同組合",
+      "shitei_bi": "2016年12月16日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "山形",
+      "sanchi_no_han_i": "山形県",
+      "shurui_kubun": "ぶどう酒（果実酒）",
+      "kanri_kikan": "ワイン地理的表示「山形」使用管理委員会",
+      "shitei_bi": "2021年6月30日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "北海道",
+      "sanchi_no_han_i": "北海道",
+      "shurui_kubun": "ぶどう酒（果実酒）",
+      "kanri_kikan": "地理的表示「北海道」使用管理委員会",
+      "shitei_bi": "2018年6月28日",
+      "biko": ""
+    },
+    {
+      "meisho": "灘五郷",
+      "sanchi_no_han_i": "兵庫県神戸市灘区、東灘区、芦屋市、西宮市",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "灘五郷酒造協同組合",
+      "shitei_bi": "2018年6月28日",
+      "biko": ""
+    },
+    {
+      "meisho": "はりま",
+      "sanchi_no_han_i": "兵庫県姫路市、相生市、加古川市、赤穂市、西脇市、三木市、高砂市、小野市、加西市、宍粟市、加東市、たつの市、明石市、多可町、稲美町、播磨町、市川町、福崎町、神河町、太子町、上郡町及び佐用町",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "はりま酒研究会",
+      "shitei_bi": "2020年3月16日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "三重",
+      "sanchi_no_han_i": "三重県",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "三重県酒造協同組合",
+      "shitei_bi": "2020年6月19日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "和歌山梅酒",
+      "sanchi_no_han_i": "和歌山県",
+      "shurui_kubun": "その他の酒類（リキュール）",
+      "kanri_kikan": "GI和歌山梅酒管理委員会",
+      "shitei_bi": "2020年9月7日",
+      "biko": ""
+    },
+    {
+      "meisho": "利根沼田",
+      "sanchi_no_han_i": "群馬県沼田市、利根郡片品村、川場村、昭和村、みなかみ町",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "GI利根沼田協議会",
+      "shitei_bi": "2021年1月22日",
+      "biko": ""
+    },
+    {
+      "meisho": "萩",
+      "sanchi_no_han_i": "山口県萩市および阿武郡阿武町",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "萩地区地理的表示管理委員会",
+      "shitei_bi": "2021年3月30日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "佐賀",
+      "sanchi_no_han_i": "佐賀県",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "GI佐賀管理委員会",
+      "shitei_bi": "2021年6月14日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "大阪",
+      "sanchi_no_han_i": "大阪府",
+      "shurui_kubun": "ぶどう酒（果実酒）",
+      "kanri_kikan": "地理的表示「大阪」管理委員会",
+      "shitei_bi": "2021年6月30日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "長野",
+      "sanchi_no_han_i": "長野県",
+      "shurui_kubun": "ぶどう酒（果実酒）",
+      "kanri_kikan": "長野県原産地呼称管理委員会",
+      "shitei_bi": "2021年6月30日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "長野",
+      "sanchi_no_han_i": "長野県",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "長野県原産地呼称管理委員会",
+      "shitei_bi": "2021年6月30日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "新潟",
+      "sanchi_no_han_i": "新潟県",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "新潟県酒造協同組合",
+      "shitei_bi": "2022年2月7日",
+      "biko": "商標その他の表示あり"
+    },
+    {
+      "meisho": "滋賀",
+      "sanchi_no_han_i": "滋賀県",
+      "shurui_kubun": "清酒",
+      "kanri_kikan": "滋賀県酒造業協同組合",
+      "shitei_bi": "2022年4月13日",
+      "biko": "商標その他の表示あり"
+    }
+  ],
+  "meta": {
+    "title": "酒類の地理的表示（GI）一覧 - Free Download",
+    "description": "国税庁長官が指定する日本の酒類の地理的表示（GI）の一覧（壱岐・球磨・琉球・薩摩・白山・山梨・日本酒など）。名称、産地の範囲、酒類区分、管理機関、指定日（2022年指定分まで）。 Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "酒類の地理的表示（GI）一覧 | ListBase",
+    "seo_description": "Download 酒類の地理的表示（GI）一覧 — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の地理的表示一覧"
+    ]
+  }
+}

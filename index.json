@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-10T02:18:13.045Z",
-  "total_datasets": 669,
-  "total_records": 477337,
+  "generated": "2026-12-10T02:18:24.643Z",
+  "total_datasets": 670,
+  "total_records": 477360,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -2935,6 +2935,33 @@
         "xlsx": {
           "name": "ja-shokuhin-kigyo_JA.xlsx",
           "size": 23366
+        }
+      }
+    },
+    {
+      "id": "ja-shurui-chiriteki-hyoji",
+      "name": "酒類の地理的表示（GI）一覧",
+      "category": "food",
+      "record_count": 23,
+      "columns": [
+        "meisho",
+        "sanchi_no_han_i",
+        "shurui_kubun",
+        "kanri_kikan",
+        "shitei_bi",
+        "biko"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の地理的表示一覧",
+      "updated": "2026-12",
+      "size": 8442,
+      "files": {
+        "csv": {
+          "name": "ja-shurui-chiriteki-hyoji_JA.csv",
+          "size": 3342
+        },
+        "xlsx": {
+          "name": "ja-shurui-chiriteki-hyoji_JA.xlsx",
+          "size": 8501
         }
       }
     },
