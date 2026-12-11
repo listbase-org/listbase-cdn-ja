@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-10T02:18:24.643Z",
-  "total_datasets": 670,
-  "total_records": 477360,
+  "generated": "2026-12-11T02:21:12.807Z",
+  "total_datasets": 671,
+  "total_records": 477460,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -18114,6 +18114,34 @@
         "xlsx": {
           "name": "ja-nihon-100-meijo_JA.xlsx",
           "size": 14090
+        }
+      }
+    },
+    {
+      "id": "ja-nihon-hyakumeizan",
+      "name": "日本百名山一覧",
+      "category": "tourism",
+      "record_count": 100,
+      "columns": [
+        "bango",
+        "sanmei",
+        "yomi",
+        "hyoko_m",
+        "sankei",
+        "todofuken",
+        "biko"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本百名山",
+      "updated": "2026-12",
+      "size": 25740,
+      "files": {
+        "csv": {
+          "name": "ja-nihon-hyakumeizan_JA.csv",
+          "size": 11324
+        },
+        "xlsx": {
+          "name": "ja-nihon-hyakumeizan_JA.xlsx",
+          "size": 12919
         }
       }
     },

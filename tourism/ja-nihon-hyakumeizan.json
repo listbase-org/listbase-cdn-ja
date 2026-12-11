@@ -1,0 +1,961 @@
+{
+  "id": "ja-nihon-hyakumeizan",
+  "name": "日本百名山一覧",
+  "title": "日本百名山一覧",
+  "description": "深田久弥の随筆『日本百名山』（1964年）で選ばれた100の山の一覧。番号、山名、読み、標高（m）、山系、所在都道府県、国立公園などの備考を収録。",
+  "category": "tourism",
+  "source": "https://ja.wikipedia.org/wiki/日本百名山",
+  "source_url": "https://ja.wikipedia.org/wiki/日本百名山",
+  "updated": "2026-12",
+  "record_count": 100,
+  "columns": [
+    {
+      "key": "bango",
+      "label": "Bango",
+      "type": "number"
+    },
+    {
+      "key": "sanmei",
+      "label": "Sanmei",
+      "type": "string"
+    },
+    {
+      "key": "yomi",
+      "label": "Yomi",
+      "type": "string"
+    },
+    {
+      "key": "hyoko_m",
+      "label": "Hyoko M",
+      "type": "number"
+    },
+    {
+      "key": "sankei",
+      "label": "Sankei",
+      "type": "string"
+    },
+    {
+      "key": "todofuken",
+      "label": "Todofuken",
+      "type": "string"
+    },
+    {
+      "key": "biko",
+      "label": "Biko",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "bango": 1,
+      "sanmei": "利尻岳",
+      "yomi": "りしりだけ",
+      "hyoko_m": 1721,
+      "sankei": "利尻島",
+      "todofuken": "北海道",
+      "biko": "利尻礼文サロベツ国立公園"
+    },
+    {
+      "bango": 2,
+      "sanmei": "羅臼岳",
+      "yomi": "らうすだけ",
+      "hyoko_m": 1660,
+      "sankei": "知床半島",
+      "todofuken": "北海道",
+      "biko": "知床 (世界遺産) 知床国立公園"
+    },
+    {
+      "bango": 3,
+      "sanmei": "斜里岳",
+      "yomi": "しゃりだけ",
+      "hyoko_m": 1547,
+      "sankei": "知床半島",
+      "todofuken": "北海道",
+      "biko": "斜里岳道立自然公園"
+    },
+    {
+      "bango": 4,
+      "sanmei": "阿寒岳",
+      "yomi": "あかんだけ",
+      "hyoko_m": 1499,
+      "sankei": "独立峰",
+      "todofuken": "北海道",
+      "biko": "阿寒摩周国立公園"
+    },
+    {
+      "bango": 5,
+      "sanmei": "大雪山",
+      "yomi": "たいせつざん",
+      "hyoko_m": 2291,
+      "sankei": "大雪山系",
+      "todofuken": "北海道",
+      "biko": "大雪山国立公園 北海道の最高峰"
+    },
+    {
+      "bango": 6,
+      "sanmei": "トムラウシ",
+      "yomi": "とむらうし",
+      "hyoko_m": 2141,
+      "sankei": "大雪山系",
+      "todofuken": "北海道",
+      "biko": "大雪山国立公園"
+    },
+    {
+      "bango": 7,
+      "sanmei": "十勝岳",
+      "yomi": "とかちだけ",
+      "hyoko_m": 2077,
+      "sankei": "大雪山系",
+      "todofuken": "北海道",
+      "biko": "大雪山国立公園"
+    },
+    {
+      "bango": 8,
+      "sanmei": "幌尻岳",
+      "yomi": "ぽろしりだけ",
+      "hyoko_m": 2052,
+      "sankei": "日高山脈",
+      "todofuken": "北海道",
+      "biko": "日高山脈襟裳十勝国立公園"
+    },
+    {
+      "bango": 9,
+      "sanmei": "後方羊蹄山",
+      "yomi": "しりべしやま",
+      "hyoko_m": 1898,
+      "sankei": "独立峰",
+      "todofuken": "北海道",
+      "biko": "支笏洞爺国立公園 蝦夷富士"
+    },
+    {
+      "bango": 10,
+      "sanmei": "岩木山",
+      "yomi": "いわきさん",
+      "hyoko_m": 1625,
+      "sankei": "独立峰",
+      "todofuken": "青森県",
+      "biko": "津軽国定公園 津軽富士 青森県の最高峰"
+    },
+    {
+      "bango": 11,
+      "sanmei": "八甲田山",
+      "yomi": "はっこうださん",
+      "hyoko_m": 1584,
+      "sankei": "奥羽山脈",
+      "todofuken": "青森県",
+      "biko": "十和田八幡平国立公園"
+    },
+    {
+      "bango": 12,
+      "sanmei": "八幡平",
+      "yomi": "はちまんたい",
+      "hyoko_m": 1614,
+      "sankei": "奥羽山脈",
+      "todofuken": "岩手県・秋田県",
+      "biko": "十和田八幡平国立公園"
+    },
+    {
+      "bango": 13,
+      "sanmei": "岩手山",
+      "yomi": "いわてさん",
+      "hyoko_m": 2038,
+      "sankei": "奥羽山脈",
+      "todofuken": "岩手県",
+      "biko": "十和田八幡平国立公園 岩手県の最高峰"
+    },
+    {
+      "bango": 14,
+      "sanmei": "早池峰",
+      "yomi": "はやちね",
+      "hyoko_m": 1917,
+      "sankei": "北上山地",
+      "todofuken": "岩手県",
+      "biko": "早池峰国定公園"
+    },
+    {
+      "bango": 15,
+      "sanmei": "鳥海山",
+      "yomi": "ちょうかいさん",
+      "hyoko_m": 2236,
+      "sankei": "出羽山地",
+      "todofuken": "秋田県・山形県",
+      "biko": "鳥海国定公園 山形県の最高峰"
+    },
+    {
+      "bango": 16,
+      "sanmei": "月山",
+      "yomi": "がっさん",
+      "hyoko_m": 1984,
+      "sankei": "出羽山地",
+      "todofuken": "山形県",
+      "biko": "磐梯朝日国立公園"
+    },
+    {
+      "bango": 17,
+      "sanmei": "朝日岳",
+      "yomi": "あさひだけ",
+      "hyoko_m": 1870,
+      "sankei": "朝日山地",
+      "todofuken": "山形県・新潟県",
+      "biko": "磐梯朝日国立公園"
+    },
+    {
+      "bango": 18,
+      "sanmei": "蔵王山",
+      "yomi": "ざおうさん",
+      "hyoko_m": 1841,
+      "sankei": "奥羽山脈",
+      "todofuken": "宮城県・山形県",
+      "biko": "蔵王国定公園 宮城県の最高峰"
+    },
+    {
+      "bango": 19,
+      "sanmei": "飯豊山",
+      "yomi": "いいでさん",
+      "hyoko_m": 2128,
+      "sankei": "飯豊山地",
+      "todofuken": "山形県・福島県・新潟県",
+      "biko": "磐梯朝日国立公園"
+    },
+    {
+      "bango": 20,
+      "sanmei": "吾妻山",
+      "yomi": "あづまさん",
+      "hyoko_m": 2035,
+      "sankei": "奥羽山脈",
+      "todofuken": "山形県・福島県",
+      "biko": "磐梯朝日国立公園"
+    },
+    {
+      "bango": 21,
+      "sanmei": "安達太良山",
+      "yomi": "あだたらやま",
+      "hyoko_m": 1709,
+      "sankei": "奥羽山脈",
+      "todofuken": "福島県",
+      "biko": "磐梯朝日国立公園"
+    },
+    {
+      "bango": 22,
+      "sanmei": "磐梯山",
+      "yomi": "ばんだいさん",
+      "hyoko_m": 1816,
+      "sankei": "奥羽山脈",
+      "todofuken": "福島県",
+      "biko": "磐梯朝日国立公園"
+    },
+    {
+      "bango": 23,
+      "sanmei": "会津駒ヶ岳",
+      "yomi": "あいづこまがだけ",
+      "hyoko_m": 2133,
+      "sankei": "越後山脈",
+      "todofuken": "福島県",
+      "biko": "尾瀬国立公園"
+    },
+    {
+      "bango": 24,
+      "sanmei": "那須岳",
+      "yomi": "なすだけ",
+      "hyoko_m": 1917,
+      "sankei": "那須連山",
+      "todofuken": "福島県・栃木県",
+      "biko": "日光国立公園"
+    },
+    {
+      "bango": 25,
+      "sanmei": "魚沼駒ヶ岳",
+      "yomi": "うおぬまこまがたけ",
+      "hyoko_m": 2003,
+      "sankei": "越後山脈",
+      "todofuken": "新潟県",
+      "biko": "越後三山只見国定公園"
+    },
+    {
+      "bango": 26,
+      "sanmei": "平ヶ岳",
+      "yomi": "ひらがたけ",
+      "hyoko_m": 2141,
+      "sankei": "三国山脈",
+      "todofuken": "新潟県・群馬県",
+      "biko": "越後三山只見国定公園"
+    },
+    {
+      "bango": 27,
+      "sanmei": "巻機山",
+      "yomi": "まきはたやま",
+      "hyoko_m": 1967,
+      "sankei": "三国山脈",
+      "todofuken": "新潟県・群馬県",
+      "biko": "魚沼連峰県立自然公園"
+    },
+    {
+      "bango": 28,
+      "sanmei": "燧岳",
+      "yomi": "ひうちだけ",
+      "hyoko_m": 2356,
+      "sankei": "越後山脈",
+      "todofuken": "福島県",
+      "biko": "尾瀬国立公園 福島県の最高峰"
+    },
+    {
+      "bango": 29,
+      "sanmei": "至仏山",
+      "yomi": "しぶつさん",
+      "hyoko_m": 2228,
+      "sankei": "越後山脈",
+      "todofuken": "群馬県",
+      "biko": "尾瀬国立公園"
+    },
+    {
+      "bango": 30,
+      "sanmei": "谷川岳",
+      "yomi": "たにがわだけ",
+      "hyoko_m": 1977,
+      "sankei": "三国山脈",
+      "todofuken": "新潟県・群馬県",
+      "biko": "上信越高原国立公園"
+    },
+    {
+      "bango": 31,
+      "sanmei": "雨飾山",
+      "yomi": "あまかざりやま",
+      "hyoko_m": 1963,
+      "sankei": "頸城山塊",
+      "todofuken": "新潟県・長野県",
+      "biko": "妙高戸隠連山国立公園"
+    },
+    {
+      "bango": 32,
+      "sanmei": "苗場山",
+      "yomi": "なえばさん",
+      "hyoko_m": 2145,
+      "sankei": "三国山脈",
+      "todofuken": "新潟県・長野県",
+      "biko": "上信越高原国立公園"
+    },
+    {
+      "bango": 33,
+      "sanmei": "妙高山",
+      "yomi": "みょうこうさん",
+      "hyoko_m": 2454,
+      "sankei": "頸城山塊",
+      "todofuken": "新潟県",
+      "biko": "妙高戸隠連山国立公園"
+    },
+    {
+      "bango": 34,
+      "sanmei": "火打山",
+      "yomi": "ひうちやま",
+      "hyoko_m": 2462,
+      "sankei": "頸城山塊",
+      "todofuken": "新潟県",
+      "biko": "妙高戸隠連山国立公園"
+    },
+    {
+      "bango": 35,
+      "sanmei": "高妻山",
+      "yomi": "たかつまやま",
+      "hyoko_m": 2353,
+      "sankei": "戸隠連峰",
+      "todofuken": "新潟県・長野県",
+      "biko": "妙高戸隠連山国立公園"
+    },
+    {
+      "bango": 36,
+      "sanmei": "男体山",
+      "yomi": "なんたいさん",
+      "hyoko_m": 2486,
+      "sankei": "日光連山",
+      "todofuken": "栃木県",
+      "biko": "日光国立公園"
+    },
+    {
+      "bango": 37,
+      "sanmei": "奥白根山",
+      "yomi": "おくしらねさん",
+      "hyoko_m": 2578,
+      "sankei": "日光連山",
+      "todofuken": "栃木県・群馬県",
+      "biko": "日光国立公園 栃木県の最高峰 群馬県の最高峰"
+    },
+    {
+      "bango": 38,
+      "sanmei": "皇海山",
+      "yomi": "すかいさん",
+      "hyoko_m": 2144,
+      "sankei": "足尾山地",
+      "todofuken": "栃木県・群馬県",
+      "biko": "日光国立公園"
+    },
+    {
+      "bango": 39,
+      "sanmei": "武尊山",
+      "yomi": "ほたかやま",
+      "hyoko_m": 2158,
+      "sankei": "越後山脈",
+      "todofuken": "群馬県",
+      "biko": ""
+    },
+    {
+      "bango": 40,
+      "sanmei": "赤城山",
+      "yomi": "あかぎやま",
+      "hyoko_m": 1828,
+      "sankei": "独立峰",
+      "todofuken": "群馬県",
+      "biko": "県立赤城公園"
+    },
+    {
+      "bango": 41,
+      "sanmei": "草津白根山",
+      "yomi": "くさつしらねさん",
+      "hyoko_m": 2171,
+      "sankei": "独立峰",
+      "todofuken": "群馬県",
+      "biko": "上信越高原国立公園"
+    },
+    {
+      "bango": 42,
+      "sanmei": "四阿山",
+      "yomi": "あずまやさん",
+      "hyoko_m": 2354,
+      "sankei": "菅平高原",
+      "todofuken": "群馬県・長野県",
+      "biko": "上信越高原国立公園"
+    },
+    {
+      "bango": 43,
+      "sanmei": "浅間山",
+      "yomi": "あさまやま",
+      "hyoko_m": 2568,
+      "sankei": "浅間山系",
+      "todofuken": "群馬県・長野県",
+      "biko": "上信越高原国立公園"
+    },
+    {
+      "bango": 44,
+      "sanmei": "筑波山",
+      "yomi": "つくばさん",
+      "hyoko_m": 877,
+      "sankei": "八溝山地",
+      "todofuken": "茨城県",
+      "biko": "水郷筑波国定公園"
+    },
+    {
+      "bango": 45,
+      "sanmei": "白馬岳",
+      "yomi": "しろうまだけ",
+      "hyoko_m": 2932,
+      "sankei": "後立山連峰",
+      "todofuken": "長野県・富山県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 46,
+      "sanmei": "五竜岳",
+      "yomi": "ごりゅうだけ",
+      "hyoko_m": 2814,
+      "sankei": "後立山連峰",
+      "todofuken": "長野県・富山県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 47,
+      "sanmei": "鹿島槍岳",
+      "yomi": "かしまやりだけ",
+      "hyoko_m": 2889,
+      "sankei": "後立山連峰",
+      "todofuken": "長野県・富山県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 48,
+      "sanmei": "剱岳",
+      "yomi": "つるぎだけ",
+      "hyoko_m": 2999,
+      "sankei": "立山連峰",
+      "todofuken": "富山県",
+      "biko": "中部山岳国立公園 氷河 が現存"
+    },
+    {
+      "bango": 49,
+      "sanmei": "立山 本峰",
+      "yomi": "たてやま",
+      "hyoko_m": 3015,
+      "sankei": "立山連峰",
+      "todofuken": "富山県",
+      "biko": "中部山岳国立公園 氷河が現存 富山県の最高峰"
+    },
+    {
+      "bango": 50,
+      "sanmei": "薬師岳",
+      "yomi": "やくしだけ",
+      "hyoko_m": 2926,
+      "sankei": "飛騨山脈",
+      "todofuken": "富山県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 51,
+      "sanmei": "黒部五郎岳",
+      "yomi": "くろべごろうだけ",
+      "hyoko_m": 2840,
+      "sankei": "飛騨山脈",
+      "todofuken": "富山県・岐阜県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 52,
+      "sanmei": "黒岳",
+      "yomi": "くろだけ",
+      "hyoko_m": 2986,
+      "sankei": "飛騨山脈",
+      "todofuken": "富山県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 53,
+      "sanmei": "鷲羽岳",
+      "yomi": "わしばだけ",
+      "hyoko_m": 2924,
+      "sankei": "飛騨山脈",
+      "todofuken": "長野県・富山県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 54,
+      "sanmei": "槍ヶ岳",
+      "yomi": "やりがたけ",
+      "hyoko_m": 3180,
+      "sankei": "飛騨山脈",
+      "todofuken": "長野県・岐阜県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 55,
+      "sanmei": "穂高岳",
+      "yomi": "ほたかだけ",
+      "hyoko_m": 3190,
+      "sankei": "飛騨山脈",
+      "todofuken": "長野県・岐阜県",
+      "biko": "中部山岳国立公園 長野県の最高峰 岐阜県の最高峰"
+    },
+    {
+      "bango": 56,
+      "sanmei": "常念岳",
+      "yomi": "じょうねんだけ",
+      "hyoko_m": 2857,
+      "sankei": "常念山脈",
+      "todofuken": "長野県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 57,
+      "sanmei": "笠ヶ岳",
+      "yomi": "かさがだけ",
+      "hyoko_m": 2897,
+      "sankei": "飛騨山脈",
+      "todofuken": "岐阜県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 58,
+      "sanmei": "焼岳",
+      "yomi": "やけだけ",
+      "hyoko_m": 2455,
+      "sankei": "飛騨山脈",
+      "todofuken": "長野県・岐阜県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 59,
+      "sanmei": "乗鞍岳",
+      "yomi": "のりくらだけ",
+      "hyoko_m": 3026,
+      "sankei": "飛騨山脈",
+      "todofuken": "長野県・岐阜県",
+      "biko": "中部山岳国立公園"
+    },
+    {
+      "bango": 60,
+      "sanmei": "御嶽山",
+      "yomi": "おんたけさん",
+      "hyoko_m": 3067,
+      "sankei": "独立峰",
+      "todofuken": "長野県・岐阜県",
+      "biko": "御岳県立公園（長野県） 御嶽山県立自然公園（岐阜県）"
+    },
+    {
+      "bango": 61,
+      "sanmei": "美ヶ原",
+      "yomi": "うつくしがはら",
+      "hyoko_m": 2034,
+      "sankei": "中信高原",
+      "todofuken": "長野県",
+      "biko": "八ヶ岳中信高原国定公園"
+    },
+    {
+      "bango": 62,
+      "sanmei": "霧ヶ峰",
+      "yomi": "きりがみね",
+      "hyoko_m": 1925,
+      "sankei": "中信高原",
+      "todofuken": "長野県",
+      "biko": "八ヶ岳中信高原国定公園"
+    },
+    {
+      "bango": 63,
+      "sanmei": "蓼科山",
+      "yomi": "たてしなやま",
+      "hyoko_m": 2530,
+      "sankei": "八ヶ岳連峰",
+      "todofuken": "長野県",
+      "biko": "八ヶ岳中信高原国定公園"
+    },
+    {
+      "bango": 64,
+      "sanmei": "八ヶ岳",
+      "yomi": "やつがたけ",
+      "hyoko_m": 2899,
+      "sankei": "八ヶ岳連峰",
+      "todofuken": "長野県・山梨県",
+      "biko": "八ヶ岳中信高原国定公園"
+    },
+    {
+      "bango": 65,
+      "sanmei": "両神山",
+      "yomi": "りょうかみさん",
+      "hyoko_m": 1723,
+      "sankei": "奥秩父山塊",
+      "todofuken": "埼玉県",
+      "biko": "秩父多摩甲斐国立公園"
+    },
+    {
+      "bango": 66,
+      "sanmei": "雲取山",
+      "yomi": "くもとりやま",
+      "hyoko_m": 2017,
+      "sankei": "奥秩父山塊",
+      "todofuken": "埼玉県・東京都・山梨県",
+      "biko": "秩父多摩甲斐国立公園 東京都の最高峰"
+    },
+    {
+      "bango": 67,
+      "sanmei": "甲武信岳",
+      "yomi": "こぶしだけ",
+      "hyoko_m": 2475,
+      "sankei": "奥秩父山塊",
+      "todofuken": "埼玉県・長野県・山梨県",
+      "biko": "秩父多摩甲斐国立公園"
+    },
+    {
+      "bango": 68,
+      "sanmei": "金峰山",
+      "yomi": "きんぷさん",
+      "hyoko_m": 2599,
+      "sankei": "奥秩父山塊",
+      "todofuken": "長野県・山梨県",
+      "biko": "秩父多摩甲斐国立公園"
+    },
+    {
+      "bango": 69,
+      "sanmei": "瑞牆山",
+      "yomi": "みずがきやま",
+      "hyoko_m": 2230,
+      "sankei": "奥秩父山塊",
+      "todofuken": "山梨県",
+      "biko": "秩父多摩甲斐国立公園"
+    },
+    {
+      "bango": 70,
+      "sanmei": "大菩薩岳",
+      "yomi": "だいぼさつだけ",
+      "hyoko_m": 2057,
+      "sankei": "奥秩父山塊",
+      "todofuken": "山梨県",
+      "biko": "秩父多摩甲斐国立公園"
+    },
+    {
+      "bango": 71,
+      "sanmei": "丹沢山",
+      "yomi": "たんざわさん",
+      "hyoko_m": 1673,
+      "sankei": "丹沢山地",
+      "todofuken": "神奈川県",
+      "biko": "丹沢大山国定公園"
+    },
+    {
+      "bango": 72,
+      "sanmei": "富士山",
+      "yomi": "ふじさん",
+      "hyoko_m": 3776,
+      "sankei": "独立峰",
+      "todofuken": "山梨県・静岡県",
+      "biko": "富士箱根伊豆国立公園 山梨県の最高峰 静岡県の最高峰"
+    },
+    {
+      "bango": 73,
+      "sanmei": "天城山",
+      "yomi": "あまぎさん",
+      "hyoko_m": 1405,
+      "sankei": "伊豆半島",
+      "todofuken": "静岡県",
+      "biko": "富士箱根伊豆国立公園"
+    },
+    {
+      "bango": 74,
+      "sanmei": "木曽駒ヶ岳",
+      "yomi": "きそこまがたけ",
+      "hyoko_m": 2956,
+      "sankei": "木曽山脈",
+      "todofuken": "長野県",
+      "biko": "中央アルプス国定公園"
+    },
+    {
+      "bango": 75,
+      "sanmei": "空木岳",
+      "yomi": "うつぎだけ",
+      "hyoko_m": 2864,
+      "sankei": "木曽山脈",
+      "todofuken": "長野県",
+      "biko": "中央アルプス国定公園"
+    },
+    {
+      "bango": 76,
+      "sanmei": "恵那山",
+      "yomi": "えなさん",
+      "hyoko_m": 2191,
+      "sankei": "木曽山脈",
+      "todofuken": "長野県・岐阜県",
+      "biko": "中央アルプス国定公園（長野県） 胞山県立自然公園（岐阜県）"
+    },
+    {
+      "bango": 77,
+      "sanmei": "甲斐駒ヶ岳",
+      "yomi": "かいこまがたけ",
+      "hyoko_m": 2967,
+      "sankei": "赤石山脈",
+      "todofuken": "山梨県・長野県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 78,
+      "sanmei": "仙丈岳",
+      "yomi": "せんじょうだけ",
+      "hyoko_m": 3033,
+      "sankei": "赤石山脈",
+      "todofuken": "山梨県・長野県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 79,
+      "sanmei": "鳳凰山",
+      "yomi": "ほうおうざん",
+      "hyoko_m": 2840,
+      "sankei": "赤石山脈",
+      "todofuken": "山梨県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 80,
+      "sanmei": "北岳",
+      "yomi": "きただけ",
+      "hyoko_m": 3193,
+      "sankei": "赤石山脈",
+      "todofuken": "山梨県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 81,
+      "sanmei": "間ノ岳",
+      "yomi": "あいのだけ",
+      "hyoko_m": 3190,
+      "sankei": "赤石山脈",
+      "todofuken": "山梨県・静岡県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 82,
+      "sanmei": "塩見岳",
+      "yomi": "しおみだけ",
+      "hyoko_m": 3052,
+      "sankei": "赤石山脈",
+      "todofuken": "長野県・静岡県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 83,
+      "sanmei": "悪沢岳",
+      "yomi": "わるさわだけ",
+      "hyoko_m": 3141,
+      "sankei": "赤石山脈",
+      "todofuken": "長野県・静岡県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 84,
+      "sanmei": "赤石岳",
+      "yomi": "あかいしだけ",
+      "hyoko_m": 3120,
+      "sankei": "赤石山脈",
+      "todofuken": "長野県・静岡県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 85,
+      "sanmei": "聖岳",
+      "yomi": "ひじりだけ",
+      "hyoko_m": 3013,
+      "sankei": "赤石山脈",
+      "todofuken": "長野県・静岡県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 86,
+      "sanmei": "光岳",
+      "yomi": "てかりだけ",
+      "hyoko_m": 2591,
+      "sankei": "赤石山脈",
+      "todofuken": "長野県・静岡県",
+      "biko": "南アルプス国立公園"
+    },
+    {
+      "bango": 87,
+      "sanmei": "白山",
+      "yomi": "はくさん",
+      "hyoko_m": 2702,
+      "sankei": "両白山地",
+      "todofuken": "岐阜県・石川県",
+      "biko": "白山国立公園"
+    },
+    {
+      "bango": 88,
+      "sanmei": "荒島岳",
+      "yomi": "あらしまだけ",
+      "hyoko_m": 1523,
+      "sankei": "越美山地",
+      "todofuken": "福井県",
+      "biko": "奥越高原県立自然公園"
+    },
+    {
+      "bango": 89,
+      "sanmei": "伊吹山",
+      "yomi": "いぶきやま",
+      "hyoko_m": 1377,
+      "sankei": "伊吹山地",
+      "todofuken": "岐阜県・滋賀県",
+      "biko": "琵琶湖国定公園 滋賀県の最高峰"
+    },
+    {
+      "bango": 90,
+      "sanmei": "大台ヶ原山",
+      "yomi": "おおだいがはらやま",
+      "hyoko_m": 1695,
+      "sankei": "台高山脈",
+      "todofuken": "三重県・奈良県",
+      "biko": "吉野熊野国立公園 三重県の最高峰"
+    },
+    {
+      "bango": 91,
+      "sanmei": "大峰山",
+      "yomi": "おおみねさん",
+      "hyoko_m": 1915,
+      "sankei": "紀伊山地",
+      "todofuken": "奈良県",
+      "biko": "吉野熊野国立公園 奈良県の最高峰"
+    },
+    {
+      "bango": 92,
+      "sanmei": "大山",
+      "yomi": "だいせん",
+      "hyoko_m": 1729,
+      "sankei": "中国山地",
+      "todofuken": "鳥取県",
+      "biko": "大山隠岐国立公園 鳥取県の最高峰"
+    },
+    {
+      "bango": 93,
+      "sanmei": "剣山",
+      "yomi": "つるぎさん",
+      "hyoko_m": 1955,
+      "sankei": "四国山地",
+      "todofuken": "徳島県",
+      "biko": "剣山国定公園 徳島県の最高峰"
+    },
+    {
+      "bango": 94,
+      "sanmei": "石鎚山",
+      "yomi": "いしづちさん",
+      "hyoko_m": 1982,
+      "sankei": "四国山地",
+      "todofuken": "愛媛県",
+      "biko": "石鎚国定公園 愛媛県の最高峰"
+    },
+    {
+      "bango": 95,
+      "sanmei": "九重山",
+      "yomi": "くじゅうさん",
+      "hyoko_m": 1791,
+      "sankei": "九重火山群",
+      "todofuken": "大分県",
+      "biko": "阿蘇くじゅう国立公園 大分県の最高峰"
+    },
+    {
+      "bango": 96,
+      "sanmei": "祖母山",
+      "yomi": "そぼさん",
+      "hyoko_m": 1756,
+      "sankei": "九州山地",
+      "todofuken": "大分県・宮崎県",
+      "biko": "祖母傾国定公園 宮崎県の最高峰"
+    },
+    {
+      "bango": 97,
+      "sanmei": "阿蘇山",
+      "yomi": "あそさん",
+      "hyoko_m": 1592,
+      "sankei": "阿蘇カルデラ",
+      "todofuken": "熊本県",
+      "biko": "阿蘇くじゅう国立公園"
+    },
+    {
+      "bango": 98,
+      "sanmei": "霧島山",
+      "yomi": "きりしまやま",
+      "hyoko_m": 1700,
+      "sankei": "えびの高原",
+      "todofuken": "宮崎県・鹿児島県",
+      "biko": "霧島錦江湾国立公園"
+    },
+    {
+      "bango": 99,
+      "sanmei": "開聞岳",
+      "yomi": "かいもんだけ",
+      "hyoko_m": 924,
+      "sankei": "南薩火山群",
+      "todofuken": "鹿児島県",
+      "biko": "霧島錦江湾国立公園"
+    },
+    {
+      "bango": 100,
+      "sanmei": "宮ノ浦岳",
+      "yomi": "みやのうらだけ",
+      "hyoko_m": 1936,
+      "sankei": "屋久島",
+      "todofuken": "鹿児島県",
+      "biko": "屋久島国立公園 鹿児島県の最高峰"
+    }
+  ],
+  "meta": {
+    "title": "日本百名山一覧 - Free Download",
+    "description": "深田久弥の随筆『日本百名山』（1964年）で選ばれた100の山の一覧。番号、山名、読み、標高（m）、山系、所在都道府県、国立公園などの備考を収録。 Contains 100 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本百名山一覧 | ListBase",
+    "seo_description": "Download 日本百名山一覧 — 100 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 100 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本百名山"
+    ]
+  }
+}
