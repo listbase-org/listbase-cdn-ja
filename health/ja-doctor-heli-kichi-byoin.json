@@ -1,0 +1,574 @@
+{
+  "id": "ja-doctor-heli-kichi-byoin",
+  "name": "ドクターヘリ基地病院一覧",
+  "title": "ドクターヘリ基地病院一覧",
+  "description": "全国のドクターヘリ事業の一覧。都道府県、事業名、基地病院（所在地）、運航開始年月、運航受託会社、使用機種を収録。",
+  "category": "health",
+  "source": "https://ja.wikipedia.org/wiki/ドクターヘリ",
+  "source_url": "https://ja.wikipedia.org/wiki/ドクターヘリ",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "chiho",
+      "label": "Chiho",
+      "type": "string"
+    },
+    {
+      "key": "todofuken_jigyo",
+      "label": "Todofuken Jigyo",
+      "type": "string"
+    },
+    {
+      "key": "kichi_byoin",
+      "label": "Kichi Byoin",
+      "type": "string"
+    },
+    {
+      "key": "unko_kaishi",
+      "label": "Unko Kaishi",
+      "type": "string"
+    },
+    {
+      "key": "unko_jutaku",
+      "label": "Unko Jutaku",
+      "type": "string"
+    },
+    {
+      "key": "kishu",
+      "label": "Kishu",
+      "type": "string"
+    },
+    {
+      "key": "biko",
+      "label": "Biko",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "chiho": "北海道",
+      "todofuken_jigyo": "道央ドクターヘリ",
+      "kichi_byoin": "手稲渓仁会病院（札幌市 手稲区）",
+      "unko_kaishi": "2005年4月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": ""
+    },
+    {
+      "chiho": "北海道",
+      "todofuken_jigyo": "道北ドクターヘリ",
+      "kichi_byoin": "旭川赤十字病院（旭川市）",
+      "unko_kaishi": "2009年10月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "BK117C-2",
+      "biko": ""
+    },
+    {
+      "chiho": "北海道",
+      "todofuken_jigyo": "道東ドクターヘリ",
+      "kichi_byoin": "市立釧路総合病院（釧路市）",
+      "unko_kaishi": "2009年10月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": "基幹連携病院： 釧路孝仁会記念病院（釧路市）"
+    },
+    {
+      "chiho": "北海道",
+      "todofuken_jigyo": "道南ドクターヘリ",
+      "kichi_byoin": "市立函館病院（函館市）",
+      "unko_kaishi": "2015年2月",
+      "unko_jutaku": "鹿児島国際航空",
+      "kishu": "AW109 SP",
+      "biko": ""
+    },
+    {
+      "chiho": "東北",
+      "todofuken_jigyo": "青森県",
+      "kichi_byoin": "青森県立中央病院（青森市）",
+      "unko_kaishi": "2012年10月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": "青森県は2機相互協力運航 2012年10月までは八戸と輪番で配備 青森、岩手、秋田で大規模災害や重複時に相互運航"
+    },
+    {
+      "chiho": "東北",
+      "todofuken_jigyo": "青森県",
+      "kichi_byoin": "八戸市立市民病院（八戸市）",
+      "unko_kaishi": "2009年3月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": "青森県は2機相互協力運航 2011年4月から2012年10月までは青森と輪番で配備 青森、岩手、秋田で大規模災害や重複時に相互運航"
+    },
+    {
+      "chiho": "東北",
+      "todofuken_jigyo": "秋田県",
+      "kichi_byoin": "秋田赤十字病院（秋田市）",
+      "unko_kaishi": "2012年1月",
+      "unko_jutaku": "朝日航洋",
+      "kishu": "BK117C-2",
+      "biko": "青森、岩手、秋田県で大規模災害や重複時に相互運航"
+    },
+    {
+      "chiho": "東北",
+      "todofuken_jigyo": "岩手県",
+      "kichi_byoin": "岩手医科大学附属病院（盛岡市）",
+      "unko_kaishi": "2012年5月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": "青森、岩手、秋田、宮城県で大規模災害や重複時に相互運航"
+    },
+    {
+      "chiho": "東北",
+      "todofuken_jigyo": "山形県",
+      "kichi_byoin": "山形県立中央病院（山形市）",
+      "unko_kaishi": "2012年11月",
+      "unko_jutaku": "東北エアサービス",
+      "kishu": "BK117C-2",
+      "biko": "福島県、宮城県、新潟県との広域連携"
+    },
+    {
+      "chiho": "東北",
+      "todofuken_jigyo": "宮城県",
+      "kichi_byoin": "国立病院機構仙台医療センター（仙台市 宮城野区）、東北大学病院（仙台市 青葉区）",
+      "unko_kaishi": "2016年10月28日",
+      "unko_jutaku": "東北エアサービス",
+      "kishu": "BK117C-2",
+      "biko": "岩手県、山形県、福島県との広域連携 基地病院は輪番制 格納庫、給油設備は仙台医療センターの地上ヘリポートに設置されている。"
+    },
+    {
+      "chiho": "東北",
+      "todofuken_jigyo": "福島県",
+      "kichi_byoin": "福島県立医科大学附属病院（福島市）",
+      "unko_kaishi": "2008年1月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": "茨城県と広域連携、新潟県と山形県、宮城県との広域連携"
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "茨城県",
+      "kichi_byoin": "国立病院機構水戸医療センター（茨城町）、水戸済生会総合病院（水戸市）",
+      "unko_kaishi": "2010年7月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "MD902 BK117",
+      "biko": "基地病院は 輪番 制 日〜火が国立病院機構水戸医療センター 水〜土が水戸済生会総合病院 群馬県及び栃木県ドクターヘリの広域連携、福島県、千葉県のそれぞれと広域連携"
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "栃木県",
+      "kichi_byoin": "獨協医科大学病院（壬生町）",
+      "unko_kaishi": "2010年1月",
+      "unko_jutaku": "本田航空",
+      "kishu": "EC135",
+      "biko": "茨城県、群馬県および栃木県ドクターヘリの広域連携"
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "群馬県",
+      "kichi_byoin": "前橋赤十字病院（前橋市）",
+      "unko_kaishi": "2009年2月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "BK117",
+      "biko": "茨城県、栃木県ドクターヘリの広域連携 重複・多数傷病者時に埼玉県及び新潟県ドクターヘリと相互運航ドクターヘリ運用後、防災ヘリの急患搬送件数が4割減（平成21年度）"
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "埼玉県",
+      "kichi_byoin": "埼玉医科大学総合医療センター（川越市）",
+      "unko_kaishi": "2007年10月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "MD902",
+      "biko": "重複・多数傷病者時に群馬県および新潟県ドクターヘリと相互運航ドクターヘリ（日中）と消防防災ヘリ（早朝・夜間）による埼玉県独自24時間運航体制（埼玉県防災航空隊 と 埼玉医科大学国際医療センター の協力）"
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "千葉県 北総ドクターヘリ",
+      "kichi_byoin": "日本医科大学千葉北総病院（印西市）",
+      "unko_kaishi": "2001年10月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "MD902 BK117",
+      "biko": "茨城県南部も対応 新潟県中越沖地震 岩手・宮城内陸地震 に千葉 DMAT として出動"
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "千葉県 君津ドクターヘリ",
+      "kichi_byoin": "君津中央病院（木更津市）",
+      "unko_kaishi": "2009年1月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "MD902 BK117",
+      "biko": ""
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "神奈川県",
+      "kichi_byoin": "東海大学医学部付属病院（伊勢原市）",
+      "unko_kaishi": "2002年7月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "BK117",
+      "biko": "山梨県と一部地域で相互出動協定"
+    },
+    {
+      "chiho": "関東地方",
+      "todofuken_jigyo": "東京都",
+      "kichi_byoin": "杏林大学医学部付属病院（三鷹市）",
+      "unko_kaishi": "2022年3月31日",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "BK117",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "山梨県",
+      "kichi_byoin": "山梨県立中央病院（甲府市）",
+      "unko_kaishi": "2012年4月",
+      "unko_jutaku": "ジャネット・本田航空・ヒラタ学園",
+      "kishu": "EC135P2+",
+      "biko": "神奈川県と一部地域で相互出動協定"
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "長野県 信州ドクターヘリ佐久",
+      "kichi_byoin": "佐久医療センター（佐久市）",
+      "unko_kaishi": "2005年7月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": "佐久総合病院 の再編により基地病院を 佐久医療センター へ移行"
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "長野県 信州ドクターヘリ松本",
+      "kichi_byoin": "信州大学医学部附属病院（松本市）",
+      "unko_kaishi": "2011年10月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "新潟県",
+      "kichi_byoin": "新潟大学医歯学総合病院（新潟市）",
+      "unko_kaishi": "2012年10月",
+      "unko_jutaku": "東邦航空",
+      "kishu": "BK117C-2",
+      "biko": "群馬県および埼玉県ドクターヘリと広域連携、福島県と山形県との広域連携 2023年3月20日から東邦航空に変更"
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "新潟県",
+      "kichi_byoin": "長岡赤十字病院（長岡市）",
+      "unko_kaishi": "2017年3月",
+      "unko_jutaku": "つくば航空・静岡エアコミュータ",
+      "kishu": "AW109SP",
+      "biko": "群馬県および埼玉県と広域連携予定"
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "富山県",
+      "kichi_byoin": "富山県立中央病院（富山市）",
+      "unko_kaishi": "2015年8月",
+      "unko_jutaku": "東邦航空",
+      "kishu": "AW109SP",
+      "biko": "岐阜県の一部地域（飛騨地区北部）と広域連携し、岐阜県と共同運航を実施 2021年4月に委託先を静岡エアコミュータと鹿児島国際航空から変更"
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "石川県",
+      "kichi_byoin": "石川県立中央病院（金沢市）",
+      "unko_kaishi": "2018年9月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "ベル429",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "福井県",
+      "kichi_byoin": "福井県立病院（福井市）",
+      "unko_kaishi": "2021年5月",
+      "unko_jutaku": "セントラルヘリコプターサービス",
+      "kishu": "BK117",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "静岡県東部ドクターヘリ",
+      "kichi_byoin": "順天堂大学医学部附属静岡病院（伊豆の国市）",
+      "unko_kaishi": "2004年3月",
+      "unko_jutaku": "セントラルヘリコプターサービス",
+      "kishu": "BK117",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "静岡県西部ドクターヘリ",
+      "kichi_byoin": "聖隷三方原病院（浜松市）",
+      "unko_kaishi": "2001年10月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "ベル429",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "愛知県",
+      "kichi_byoin": "愛知医科大学病院（長久手市）",
+      "unko_kaishi": "2002年1月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "愛知県",
+      "kichi_byoin": "藤田医科大学病院（豊明市）",
+      "unko_kaishi": "2024年2月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "ベル429 BK117",
+      "biko": ""
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "岐阜県",
+      "kichi_byoin": "岐阜大学医学部附属病院（岐阜市）",
+      "unko_kaishi": "2011年2月9日",
+      "unko_jutaku": "セントラルヘリコプターサービス",
+      "kishu": "BK117",
+      "biko": "福井県の一部地域（大野市 和泉地区）での共同運航を実施 。福井県単独運航の開始後も継続 。"
+    },
+    {
+      "chiho": "中部地方",
+      "todofuken_jigyo": "三重県",
+      "kichi_byoin": "三重大学医学部附属病院（津市）、伊勢赤十字病院（伊勢市）",
+      "unko_kaishi": "2012年2月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": "基地病院は2か月間隔の輪番制"
+    },
+    {
+      "chiho": "近畿地方",
+      "todofuken_jigyo": "大阪府",
+      "kichi_byoin": "大阪大学医学部附属病院（吹田市）",
+      "unko_kaishi": "2008年1月",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "愛称は KANSAI・もず 関西広域連合 による共同運航を実施（共同運航）滋賀県・京都府南部・奈良県一部（相互運航）和歌山県一部"
+    },
+    {
+      "chiho": "近畿地方",
+      "todofuken_jigyo": "奈良県",
+      "kichi_byoin": "奈良県立医科大学附属病院（橿原市）",
+      "unko_kaishi": "2017年3月",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "ヘリが常駐する基幹連携病院は 南奈良総合医療センター 関西広域連合による共同運航を実施（共同運航）三重県・和歌山県"
+    },
+    {
+      "chiho": "近畿地方",
+      "todofuken_jigyo": "和歌山県",
+      "kichi_byoin": "和歌山県立医科大学附属病院（和歌山市）",
+      "unko_kaishi": "2003年1月",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "関西広域連合による共同運航を実施（共同運航）奈良県の一部・三重県の一部（相互運航）大阪府の一部・徳島県の一部"
+    },
+    {
+      "chiho": "近畿地方",
+      "todofuken_jigyo": "三府県ドクターヘリ（兵庫県）",
+      "kichi_byoin": "公立豊岡病院組合立豊岡病院（豊岡市）",
+      "unko_kaishi": "2010年4月",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "愛称は KANSAI・こうのとり 関西広域連合による共同運航（共同運航）兵庫県北部、 京都府北部 、鳥取県"
+    },
+    {
+      "chiho": "近畿地方",
+      "todofuken_jigyo": "兵庫県ドクターヘリ（兵庫県）",
+      "kichi_byoin": "兵庫県立加古川医療センター（加古川市）",
+      "unko_kaishi": "2013年11月30日",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "愛称は KANSAI・はばタン 関西広域連合による共同運航を実施 準基地病院： 兵庫県立はりま姫路総合医療センター（姫路市）"
+    },
+    {
+      "chiho": "近畿地方",
+      "todofuken_jigyo": "京滋ドクターヘリ（滋賀県 、 京都府）",
+      "kichi_byoin": "済生会滋賀県病院（栗東市）",
+      "unko_kaishi": "2015年4月28日",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "愛称は KANSAI・ゆりかもめ 関西広域連合による共同運航を実施（共同運航）滋賀県、 京都府南部 、 福井県 嶺南 。福井県単独運航の開始後も継続 。"
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "徳島県",
+      "kichi_byoin": "徳島県立中央病院（徳島市）",
+      "unko_kaishi": "2012年10月",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "愛称は KANSAI・藍バード 関西広域連合による共同運航を実施（共同運航）兵庫県 淡路島 、高知県の一部（相互運航）和歌山県の一部"
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "高知県",
+      "kichi_byoin": "高知医療センター（高知市）",
+      "unko_kaishi": "2011年3月",
+      "unko_jutaku": "西日本空輸・四国航空",
+      "kishu": "BK117C-1",
+      "biko": ""
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "香川県",
+      "kichi_byoin": "香川県立中央病院（高松市）、香川大学医学部附属病院（三木町）",
+      "unko_kaishi": "2022年4月18日",
+      "unko_jutaku": "四国航空",
+      "kishu": "BK117",
+      "biko": "基地病院は1週間毎の当番制"
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "愛媛県",
+      "kichi_byoin": "愛媛県立中央病院（松山市）",
+      "unko_kaishi": "2017年2月1日",
+      "unko_jutaku": "中日本航空・愛媛航空",
+      "kishu": "EC135P2（JA17TV）",
+      "biko": "基幹連携病院： 愛媛大学医学部附属病院（東温市） 当面は発進基地方式（松山空港 待機）および屋上ヘリポート待機方式を併用予定。"
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "鳥取県",
+      "kichi_byoin": "鳥取大学医学部附属病院（米子市）",
+      "unko_kaishi": "2018年3月",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "愛称は KANSAI・おしどり"
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "岡山県",
+      "kichi_byoin": "川崎医科大学附属病院（倉敷市）",
+      "unko_kaishi": "2001年4月",
+      "unko_jutaku": "セントラルヘリコプターサービス",
+      "kishu": "BK117",
+      "biko": ""
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "広島県",
+      "kichi_byoin": "広島大学病院（広島市）",
+      "unko_kaishi": "2013年5月",
+      "unko_jutaku": "中日本航空",
+      "kishu": "EC135",
+      "biko": ""
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "島根県",
+      "kichi_byoin": "島根県立中央病院（出雲市）",
+      "unko_kaishi": "2011年6月",
+      "unko_jutaku": "セントラルヘリコプターサービス",
+      "kishu": "BK117",
+      "biko": "連携病院： 島根大学医学部附属病院"
+    },
+    {
+      "chiho": "中国・四国",
+      "todofuken_jigyo": "山口県",
+      "kichi_byoin": "山口大学医学部附属病院（宇部市）",
+      "unko_kaishi": "2011年1月",
+      "unko_jutaku": "エアロトヨタ",
+      "kishu": "BK117C-2",
+      "biko": ""
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "福岡県",
+      "kichi_byoin": "久留米大学病院（久留米市）",
+      "unko_kaishi": "2002年2月1日",
+      "unko_jutaku": "西日本空輸",
+      "kishu": "BK117C-2",
+      "biko": "（共同運用）大分・佐賀県、山口県離島の急患搬送も受託"
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "長崎県",
+      "kichi_byoin": "国立病院機構長崎医療センター（大村市）",
+      "unko_kaishi": "2006年6月",
+      "unko_jutaku": "ヒラタ学園",
+      "kishu": "EC135",
+      "biko": "2026年12月1日より西日本空輸で運航"
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "佐賀県",
+      "kichi_byoin": "佐賀大学医学部附属病院（佐賀市）",
+      "unko_kaishi": "2014年1月17日",
+      "unko_jutaku": "西日本空輸",
+      "kishu": "ベル429",
+      "biko": "協力病院： 佐賀県医療センター好生館"
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "大分県",
+      "kichi_byoin": "大分大学医学部附属病院（由布市）",
+      "unko_kaishi": "2012年10月1日",
+      "unko_jutaku": "西日本空輸",
+      "kishu": "BK117C-2",
+      "biko": ""
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "熊本県",
+      "kichi_byoin": "熊本赤十字病院（熊本市）",
+      "unko_kaishi": "2014年1月16日",
+      "unko_jutaku": "西日本空輸",
+      "kishu": "BK117C-2",
+      "biko": ""
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "宮崎県",
+      "kichi_byoin": "宮崎大学医学部附属病院（宮崎市）",
+      "unko_kaishi": "2014年4月17日",
+      "unko_jutaku": "西日本空輸",
+      "kishu": "BK117C-2",
+      "biko": ""
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "鹿児島県",
+      "kichi_byoin": "鹿児島市立病院（鹿児島市）",
+      "unko_kaishi": "2011年12月",
+      "unko_jutaku": "鹿児島国際航空",
+      "kishu": "A109SP",
+      "biko": ""
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "鹿児島県",
+      "kichi_byoin": "県立大島病院（奄美市）",
+      "unko_kaishi": "2016年12月27日",
+      "unko_jutaku": "鹿児島国際航空",
+      "kishu": "AW109SP",
+      "biko": "導入に先行して 地域救命救急センター を整備。"
+    },
+    {
+      "chiho": "九州・沖縄県",
+      "todofuken_jigyo": "沖縄県",
+      "kichi_byoin": "浦添総合病院（浦添市）",
+      "unko_kaishi": "2008年12月1日",
+      "unko_jutaku": "鹿児島国際航空",
+      "kishu": "AW109SP",
+      "biko": "鹿児島県南部の離島まで運航（徳之島 、 沖永良部島 、 与論島） 2005年までは民間救急ヘリのU-PITSを運用していた。"
+    }
+  ],
+  "meta": {
+    "title": "ドクターヘリ基地病院一覧 - Free Download",
+    "description": "全国のドクターヘリ事業の一覧。都道府県、事業名、基地病院（所在地）、運航開始年月、運航受託会社、使用機種を収録。 Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "ドクターヘリ基地病院一覧 | ListBase",
+    "seo_description": "Download ドクターヘリ基地病院一覧 — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/ドクターヘリ"
+    ]
+  }
+}
