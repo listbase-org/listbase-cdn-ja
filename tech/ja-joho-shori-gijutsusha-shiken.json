@@ -1,0 +1,118 @@
+{
+  "id": "ja-joho-shori-gijutsusha-shiken",
+  "name": "情報処理技術者試験の試験区分一覧",
+  "title": "情報処理技術者試験の試験区分一覧",
+  "description": "IPA（情報処理推進機構）が実施する国家試験「情報処理技術者試験」の試験区分（ITパスポート試験から高度試験まで）・スキルレベル（1〜4）・略号・英語名称の一覧。",
+  "category": "tech",
+  "source": "https://ja.wikipedia.org/wiki/情報処理技術者試験",
+  "source_url": "https://ja.wikipedia.org/wiki/情報処理技術者試験",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "shiken_kubun",
+      "label": "Shiken Kubun",
+      "type": "string"
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "type": "number"
+    },
+    {
+      "key": "ryakugo",
+      "label": "Ryakugo",
+      "type": "string"
+    },
+    {
+      "key": "eigo_meisho",
+      "label": "Eigo Meisho",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "shiken_kubun": "ITパスポート試験",
+      "level": 1,
+      "ryakugo": "IP",
+      "eigo_meisho": "Information Technology Passport Examination"
+    },
+    {
+      "shiken_kubun": "情報セキュリティマネジメント試験",
+      "level": 2,
+      "ryakugo": "SG",
+      "eigo_meisho": "Information Security Management Examination"
+    },
+    {
+      "shiken_kubun": "基本情報技術者試験",
+      "level": 2,
+      "ryakugo": "FE",
+      "eigo_meisho": "Fundamental Information Technology Engineer Examination"
+    },
+    {
+      "shiken_kubun": "応用情報技術者試験",
+      "level": 3,
+      "ryakugo": "AP",
+      "eigo_meisho": "Applied Information Technology Engineer Examination"
+    },
+    {
+      "shiken_kubun": "ITストラテジスト試験",
+      "level": 4,
+      "ryakugo": "ST",
+      "eigo_meisho": "Information Technology Strategist Examination"
+    },
+    {
+      "shiken_kubun": "システムアーキテクト試験",
+      "level": 4,
+      "ryakugo": "SA",
+      "eigo_meisho": "Systems Architect Examination"
+    },
+    {
+      "shiken_kubun": "プロジェクトマネージャ試験",
+      "level": 4,
+      "ryakugo": "PM",
+      "eigo_meisho": "Project Manager Examination"
+    },
+    {
+      "shiken_kubun": "ネットワークスペシャリスト試験",
+      "level": 4,
+      "ryakugo": "NW",
+      "eigo_meisho": "Network Specialist Examination"
+    },
+    {
+      "shiken_kubun": "データベーススペシャリスト試験",
+      "level": 4,
+      "ryakugo": "DB",
+      "eigo_meisho": "Database Specialist Examination"
+    },
+    {
+      "shiken_kubun": "エンベデッドシステムスペシャリスト試験",
+      "level": 4,
+      "ryakugo": "ES",
+      "eigo_meisho": "Embedded Systems Specialist Examination"
+    },
+    {
+      "shiken_kubun": "ITサービスマネージャ試験",
+      "level": 4,
+      "ryakugo": "SM",
+      "eigo_meisho": "Information Technology Service Manager Examination"
+    },
+    {
+      "shiken_kubun": "システム監査技術者試験",
+      "level": 4,
+      "ryakugo": "AU",
+      "eigo_meisho": "Systems Auditor Examination"
+    }
+  ],
+  "meta": {
+    "title": "情報処理技術者試験の試験区分一覧 - Free Download",
+    "description": "IPA（情報処理推進機構）が実施する国家試験「情報処理技術者試験」の試験区分（ITパスポート試験から高度試験まで）・スキルレベル（1〜4）・略号・英語名称の一覧。 Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "情報処理技術者試験の試験区分一覧 | ListBase",
+    "seo_description": "Download 情報処理技術者試験の試験区分一覧 — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/情報処理技術者試験"
+    ]
+  }
+}

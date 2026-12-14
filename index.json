@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-14T02:25:45.150Z",
-  "total_datasets": 673,
-  "total_records": 477577,
+  "generated": "2026-12-14T02:25:57.547Z",
+  "total_datasets": 674,
+  "total_records": 477589,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -17548,6 +17548,31 @@
         "xlsx": {
           "name": "ja-h3-uchiage-kiroku_JA.xlsx",
           "size": 9400
+        }
+      }
+    },
+    {
+      "id": "ja-joho-shori-gijutsusha-shiken",
+      "name": "情報処理技術者試験の試験区分一覧",
+      "category": "tech",
+      "record_count": 12,
+      "columns": [
+        "shiken_kubun",
+        "level",
+        "ryakugo",
+        "eigo_meisho"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/情報処理技術者試験",
+      "updated": "2026-12",
+      "size": 4041,
+      "files": {
+        "csv": {
+          "name": "ja-joho-shori-gijutsusha-shiken_JA.csv",
+          "size": 1143
+        },
+        "xlsx": {
+          "name": "ja-joho-shori-gijutsusha-shiken_JA.xlsx",
+          "size": 7407
         }
       }
     },
