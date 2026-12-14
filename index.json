@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-14T02:25:57.547Z",
-  "total_datasets": 674,
-  "total_records": 477589,
+  "generated": "2026-12-14T02:26:08.639Z",
+  "total_datasets": 675,
+  "total_records": 477607,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -17999,6 +17999,33 @@
         "xlsx": {
           "name": "ja-rokuyo-kyureki_JA.xlsx",
           "size": 7061
+        }
+      }
+    },
+    {
+      "id": "ja-senzen-shukusaijitsu",
+      "name": "戦前の祝祭日一覧（四大節・祭日、1873〜1948年）",
+      "category": "time",
+      "record_count": 18,
+      "columns": [
+        "shubetsu",
+        "meisho",
+        "kijitsu",
+        "tekiyo_kaishi",
+        "tekiyo_shuryo",
+        "biko"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/祝祭日",
+      "updated": "2026-12",
+      "size": 6225,
+      "files": {
+        "csv": {
+          "name": "ja-senzen-shukusaijitsu_JA.csv",
+          "size": 1864
+        },
+        "xlsx": {
+          "name": "ja-senzen-shukusaijitsu_JA.xlsx",
+          "size": 7868
         }
       }
     },

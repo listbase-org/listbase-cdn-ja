@@ -1,0 +1,200 @@
+{
+  "id": "ja-senzen-shukusaijitsu",
+  "name": "戦前の祝祭日一覧（四大節・祭日、1873〜1948年）",
+  "title": "戦前の祝祭日一覧（四大節・祭日、1873〜1948年）",
+  "description": "明治6年（1873年）から昭和23年（1948年）の「国民の祝日に関する法律」施行まで定められていた日本の祝日・祭日（紀元節、天長節、新嘗祭など）の期日、適用開始・終了年と備考。",
+  "category": "time",
+  "source": "https://ja.wikipedia.org/wiki/祝祭日",
+  "source_url": "https://ja.wikipedia.org/wiki/祝祭日",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "shubetsu",
+      "label": "Shubetsu",
+      "type": "string"
+    },
+    {
+      "key": "meisho",
+      "label": "Meisho",
+      "type": "string"
+    },
+    {
+      "key": "kijitsu",
+      "label": "Kijitsu",
+      "type": "string"
+    },
+    {
+      "key": "tekiyo_kaishi",
+      "label": "Tekiyo Kaishi",
+      "type": "string"
+    },
+    {
+      "key": "tekiyo_shuryo",
+      "label": "Tekiyo Shuryo",
+      "type": "string"
+    },
+    {
+      "key": "biko",
+      "label": "Biko",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "shubetsu": "祝日",
+      "meisho": "（四方節）",
+      "kijitsu": "1月1日",
+      "tekiyo_kaishi": "-",
+      "tekiyo_shuryo": "-",
+      "biko": "法令で定められてはいない。年初の慣習による。のちの元日（元旦）"
+    },
+    {
+      "shubetsu": "祝日",
+      "meisho": "新年宴会",
+      "kijitsu": "1月5日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "-",
+      "biko": ""
+    },
+    {
+      "shubetsu": "祝日",
+      "meisho": "紀元節",
+      "kijitsu": "2月11日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "-",
+      "biko": "のちの建国記念の日（1967年〜）"
+    },
+    {
+      "shubetsu": "祝日",
+      "meisho": "天長節",
+      "kijitsu": "4月29日",
+      "tekiyo_kaishi": "1927年",
+      "tekiyo_shuryo": "-",
+      "biko": "大正天皇崩御により、昭和天皇誕生日へ移行。のちの天皇誕生日（〜1988年）→ みどりの日（1989〜2006年）→ 昭和の日（2007年〜）"
+    },
+    {
+      "shubetsu": "祝日",
+      "meisho": "天長節",
+      "kijitsu": "8月31日",
+      "tekiyo_kaishi": "1913年",
+      "tekiyo_shuryo": "1926年",
+      "biko": "明治天皇崩御により、大正天皇誕生日へ移行"
+    },
+    {
+      "shubetsu": "祝日",
+      "meisho": "天長節祝日",
+      "kijitsu": "10月31日",
+      "tekiyo_kaishi": "1913年",
+      "tekiyo_shuryo": "1926年",
+      "biko": "大正天皇誕生日が盛暑期であるため、2ヶ月後も天長節の祝日とした"
+    },
+    {
+      "shubetsu": "祝日",
+      "meisho": "天長節",
+      "kijitsu": "11月3日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "1911年",
+      "biko": "のちの明治節（1927年〜）"
+    },
+    {
+      "shubetsu": "祝日",
+      "meisho": "明治節",
+      "kijitsu": "11月3日",
+      "tekiyo_kaishi": "1927年",
+      "tekiyo_shuryo": "-",
+      "biko": "のちの文化の日"
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "元始祭",
+      "kijitsu": "1月3日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "-",
+      "biko": ""
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "孝明天皇祭",
+      "kijitsu": "1月30日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "1912年",
+      "biko": "明治天皇崩御により廃止"
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "春季皇霊祭",
+      "kijitsu": "春分日（3月21日ごろ）",
+      "tekiyo_kaishi": "1879年",
+      "tekiyo_shuryo": "-",
+      "biko": ""
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "神武天皇祭",
+      "kijitsu": "4月3日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "-",
+      "biko": ""
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "明治天皇祭",
+      "kijitsu": "7月30日",
+      "tekiyo_kaishi": "1913年",
+      "tekiyo_shuryo": "1926年",
+      "biko": "明治天皇崩御により施行、大正天皇崩御により廃止"
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "神嘗祭",
+      "kijitsu": "9月17日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "1878年",
+      "biko": "10月17日に移行する形で廃止"
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "秋季皇霊祭",
+      "kijitsu": "秋分日（9月23日ごろ）",
+      "tekiyo_kaishi": "1878年",
+      "tekiyo_shuryo": "-",
+      "biko": ""
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "神嘗祭",
+      "kijitsu": "10月17日",
+      "tekiyo_kaishi": "1879年",
+      "tekiyo_shuryo": "-",
+      "biko": "9月17日から移行する形で施行"
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "新嘗祭",
+      "kijitsu": "11月23日",
+      "tekiyo_kaishi": "制定時",
+      "tekiyo_shuryo": "-",
+      "biko": "のちの勤労感謝の日"
+    },
+    {
+      "shubetsu": "祭日",
+      "meisho": "大正天皇祭",
+      "kijitsu": "12月25日",
+      "tekiyo_kaishi": "1927年",
+      "tekiyo_shuryo": "-",
+      "biko": "大正天皇崩御により施行"
+    }
+  ],
+  "meta": {
+    "title": "戦前の祝祭日一覧（四大節・祭日、1873〜1948年） - Free Download",
+    "description": "明治6年（1873年）から昭和23年（1948年）の「国民の祝日に関する法律」施行まで定められていた日本の祝日・祭日（紀元節、天長節、新嘗祭など）の期日、適用開始・終了年と備考。 Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "戦前の祝祭日一覧（四大節・祭日、1873〜1948年） | ListBase",
+    "seo_description": "Download 戦前の祝祭日一覧（四大節・祭日、1873〜1948年） — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/祝祭日"
+    ]
+  }
+}
