@@ -1,12 +1,12 @@
 {
   "lang": "ja",
-  "generated": "2026-12-11T02:21:25.757Z",
-  "total_datasets": 672,
-  "total_records": 477517,
+  "generated": "2026-12-14T02:25:45.150Z",
+  "total_datasets": 673,
+  "total_records": 477577,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -234,6 +234,29 @@
         "xlsx": {
           "name": "ja-ine-hinshu-norin_JA.xlsx",
           "size": 42379
+        }
+      }
+    },
+    {
+      "id": "ja-jidori-ichiran",
+      "name": "日本の地鶏一覧（都道府県別）",
+      "category": "agriculture",
+      "record_count": 60,
+      "columns": [
+        "meisho",
+        "todofuken"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/地鶏",
+      "updated": "2026-12",
+      "size": 6381,
+      "files": {
+        "csv": {
+          "name": "ja-jidori-ichiran_JA.csv",
+          "size": 1961
+        },
+        "xlsx": {
+          "name": "ja-jidori-ichiran_JA.xlsx",
+          "size": 8246
         }
       }
     },

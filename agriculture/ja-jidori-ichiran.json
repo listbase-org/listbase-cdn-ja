@@ -1,0 +1,276 @@
+{
+  "id": "ja-jidori-ichiran",
+  "name": "日本の地鶏一覧（都道府県別）",
+  "title": "日本の地鶏一覧（都道府県別）",
+  "description": "日本各地の地鶏・銘柄地鶏（比内地鶏、名古屋コーチン、阿波尾鶏、天草大王、みやざき地頭鶏など）の名称と産地の都道府県の一覧。",
+  "category": "agriculture",
+  "source": "https://ja.wikipedia.org/wiki/地鶏",
+  "source_url": "https://ja.wikipedia.org/wiki/地鶏",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "meisho",
+      "label": "Meisho",
+      "type": "string"
+    },
+    {
+      "key": "todofuken",
+      "label": "Todofuken",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "meisho": "北海地鶏",
+      "todofuken": "北海道"
+    },
+    {
+      "meisho": "青森シャモロック",
+      "todofuken": "青森県"
+    },
+    {
+      "meisho": "南部かしわ",
+      "todofuken": "岩手県"
+    },
+    {
+      "meisho": "比内鶏または比内地鶏",
+      "todofuken": "秋田県"
+    },
+    {
+      "meisho": "やまがた地鶏",
+      "todofuken": "山形県"
+    },
+    {
+      "meisho": "川俣シャモ",
+      "todofuken": "福島県"
+    },
+    {
+      "meisho": "会津地鶏",
+      "todofuken": "福島県"
+    },
+    {
+      "meisho": "奥久慈しゃも",
+      "todofuken": "茨城県"
+    },
+    {
+      "meisho": "やさとしゃも",
+      "todofuken": "茨城県"
+    },
+    {
+      "meisho": "筑波地鶏",
+      "todofuken": "茨城県"
+    },
+    {
+      "meisho": "栃木しゃも",
+      "todofuken": "栃木県"
+    },
+    {
+      "meisho": "上州地鶏",
+      "todofuken": "群馬県"
+    },
+    {
+      "meisho": "タマシャモ",
+      "todofuken": "埼玉県"
+    },
+    {
+      "meisho": "房総地どり",
+      "todofuken": "千葉県"
+    },
+    {
+      "meisho": "にいがた地鶏",
+      "todofuken": "新潟県"
+    },
+    {
+      "meisho": "福地鶏",
+      "todofuken": "福井県"
+    },
+    {
+      "meisho": "甲州地どり",
+      "todofuken": "山梨県"
+    },
+    {
+      "meisho": "信州黄金シャモ",
+      "todofuken": "長野県"
+    },
+    {
+      "meisho": "かながわ鶏",
+      "todofuken": "神奈川県"
+    },
+    {
+      "meisho": "美濃地鶏",
+      "todofuken": "岐阜県"
+    },
+    {
+      "meisho": "奥美濃古地鶏（郡上地鶏）",
+      "todofuken": "岐阜県"
+    },
+    {
+      "meisho": "一黒シャモ",
+      "todofuken": "静岡県"
+    },
+    {
+      "meisho": "駿河シャモ",
+      "todofuken": "静岡県"
+    },
+    {
+      "meisho": "名古屋種",
+      "todofuken": "愛知県"
+    },
+    {
+      "meisho": "純系名古屋コーチン",
+      "todofuken": "愛知県"
+    },
+    {
+      "meisho": "熊野地どり",
+      "todofuken": "三重県"
+    },
+    {
+      "meisho": "松阪地どり",
+      "todofuken": "三重県"
+    },
+    {
+      "meisho": "伊勢二見ヶ浦夫婦地鶏",
+      "todofuken": "三重県"
+    },
+    {
+      "meisho": "近江しゃも",
+      "todofuken": "滋賀県"
+    },
+    {
+      "meisho": "京地どり",
+      "todofuken": "京都府"
+    },
+    {
+      "meisho": "地鶏丹波黒どり",
+      "todofuken": "京都府"
+    },
+    {
+      "meisho": "京赤地どり",
+      "todofuken": "京都府"
+    },
+    {
+      "meisho": "葵之地鶏",
+      "todofuken": "大阪府"
+    },
+    {
+      "meisho": "丹波地どり",
+      "todofuken": "兵庫県"
+    },
+    {
+      "meisho": "松風地どり",
+      "todofuken": "兵庫県"
+    },
+    {
+      "meisho": "大和肉鶏",
+      "todofuken": "奈良県"
+    },
+    {
+      "meisho": "紀州地鶏",
+      "todofuken": "和歌山県"
+    },
+    {
+      "meisho": "鳥取地どりピヨ",
+      "todofuken": "鳥取県"
+    },
+    {
+      "meisho": "おかやま地どり",
+      "todofuken": "岡山県"
+    },
+    {
+      "meisho": "岡山桃太郎地どり",
+      "todofuken": "岡山県"
+    },
+    {
+      "meisho": "阿波尾鶏",
+      "todofuken": "徳島県"
+    },
+    {
+      "meisho": "讃岐コーチン",
+      "todofuken": "香川県"
+    },
+    {
+      "meisho": "地鶏瀬戸赤どり",
+      "todofuken": "香川県"
+    },
+    {
+      "meisho": "伊予赤どり",
+      "todofuken": "愛媛県"
+    },
+    {
+      "meisho": "伊予路しゃも",
+      "todofuken": "愛媛県"
+    },
+    {
+      "meisho": "媛っこ地鶏",
+      "todofuken": "愛媛県"
+    },
+    {
+      "meisho": "奥伊予地鶏",
+      "todofuken": "愛媛県"
+    },
+    {
+      "meisho": "道後地鶏",
+      "todofuken": "愛媛県"
+    },
+    {
+      "meisho": "土佐はちきん地鶏",
+      "todofuken": "高知県"
+    },
+    {
+      "meisho": "土佐ジロー",
+      "todofuken": "高知県"
+    },
+    {
+      "meisho": "はかた地どり",
+      "todofuken": "福岡県"
+    },
+    {
+      "meisho": "つしま地どり",
+      "todofuken": "長崎県"
+    },
+    {
+      "meisho": "天草大王",
+      "todofuken": "熊本県"
+    },
+    {
+      "meisho": "熊本コーチン",
+      "todofuken": "熊本県"
+    },
+    {
+      "meisho": "豊のしゃも",
+      "todofuken": "大分県"
+    },
+    {
+      "meisho": "おおいた冠地どり",
+      "todofuken": "大分県"
+    },
+    {
+      "meisho": "みやざき地頭鶏",
+      "todofuken": "宮崎県"
+    },
+    {
+      "meisho": "さつま地鶏",
+      "todofuken": "鹿児島県"
+    },
+    {
+      "meisho": "さつま若しゃも",
+      "todofuken": "鹿児島県"
+    },
+    {
+      "meisho": "黒さつま鶏",
+      "todofuken": "鹿児島県"
+    }
+  ],
+  "meta": {
+    "title": "日本の地鶏一覧（都道府県別） - Free Download",
+    "description": "日本各地の地鶏・銘柄地鶏（比内地鶏、名古屋コーチン、阿波尾鶏、天草大王、みやざき地頭鶏など）の名称と産地の都道府県の一覧。 Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の地鶏一覧（都道府県別） | ListBase",
+    "seo_description": "Download 日本の地鶏一覧（都道府県別） — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/地鶏"
+    ]
+  }
+}
