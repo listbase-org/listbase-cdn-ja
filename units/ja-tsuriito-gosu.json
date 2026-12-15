@@ -1,0 +1,106 @@
+{
+  "id": "ja-tsuriito-gosu",
+  "name": "釣り糸の号数と直径・強度の目安",
+  "title": "釣り糸の号数と直径・強度の目安",
+  "description": "日本で使われる釣り糸の太さの単位「号」（0.6号〜6号）ごとの標準直径（mm）と、ナイロンライン・PEラインの強度の目安（kg）。",
+  "category": "units",
+  "source": "https://ja.wikipedia.org/wiki/釣り糸",
+  "source_url": "https://ja.wikipedia.org/wiki/釣り糸",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "gosu",
+      "label": "Gosu",
+      "type": "string"
+    },
+    {
+      "key": "chokkei_mm",
+      "label": "Chokkei Mm",
+      "type": "number"
+    },
+    {
+      "key": "nylon_kyodo_kg",
+      "label": "Nylon Kyodo Kg",
+      "type": "number"
+    },
+    {
+      "key": "pe_kyodo_kg",
+      "label": "Pe Kyodo Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "gosu": "0.6号",
+      "chokkei_mm": 0.128,
+      "nylon_kyodo_kg": 0.5,
+      "pe_kyodo_kg": 1.5
+    },
+    {
+      "gosu": "0.8号",
+      "chokkei_mm": 0.148,
+      "nylon_kyodo_kg": 1,
+      "pe_kyodo_kg": 3
+    },
+    {
+      "gosu": "1号",
+      "chokkei_mm": 0.165,
+      "nylon_kyodo_kg": 2,
+      "pe_kyodo_kg": 5.5
+    },
+    {
+      "gosu": "1.5号",
+      "chokkei_mm": 0.203,
+      "nylon_kyodo_kg": 3,
+      "pe_kyodo_kg": 8
+    },
+    {
+      "gosu": "2号",
+      "chokkei_mm": 0.234,
+      "nylon_kyodo_kg": 4,
+      "pe_kyodo_kg": 12
+    },
+    {
+      "gosu": "2.5号",
+      "chokkei_mm": 0.261,
+      "nylon_kyodo_kg": 5,
+      "pe_kyodo_kg": 15
+    },
+    {
+      "gosu": "3号",
+      "chokkei_mm": 0.285,
+      "nylon_kyodo_kg": 6,
+      "pe_kyodo_kg": 17.5
+    },
+    {
+      "gosu": "4号",
+      "chokkei_mm": 0.331,
+      "nylon_kyodo_kg": 8,
+      "pe_kyodo_kg": 22
+    },
+    {
+      "gosu": "5号",
+      "chokkei_mm": 0.369,
+      "nylon_kyodo_kg": 10,
+      "pe_kyodo_kg": 26
+    },
+    {
+      "gosu": "6号",
+      "chokkei_mm": 0.438,
+      "nylon_kyodo_kg": 15,
+      "pe_kyodo_kg": 33
+    }
+  ],
+  "meta": {
+    "title": "釣り糸の号数と直径・強度の目安 - Free Download",
+    "description": "日本で使われる釣り糸の太さの単位「号」（0.6号〜6号）ごとの標準直径（mm）と、ナイロンライン・PEラインの強度の目安（kg）。 Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "釣り糸の号数と直径・強度の目安 | ListBase",
+    "seo_description": "Download 釣り糸の号数と直径・強度の目安 — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/釣り糸"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-14T02:26:08.639Z",
-  "total_datasets": 675,
-  "total_records": 477607,
+  "generated": "2026-12-15T02:29:14.778Z",
+  "total_datasets": 676,
+  "total_records": 477617,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 12
+      "dataset_count": 13
     }
   ],
   "datasets": [
@@ -21092,6 +21092,31 @@
         "xlsx": {
           "name": "ja-tatami-sunpo_JA.xlsx",
           "size": 7129
+        }
+      }
+    },
+    {
+      "id": "ja-tsuriito-gosu",
+      "name": "釣り糸の号数と直径・強度の目安",
+      "category": "units",
+      "record_count": 10,
+      "columns": [
+        "gosu",
+        "chokkei_mm",
+        "nylon_kyodo_kg",
+        "pe_kyodo_kg"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/釣り糸",
+      "updated": "2026-12",
+      "size": 2840,
+      "files": {
+        "csv": {
+          "name": "ja-tsuriito-gosu_JA.csv",
+          "size": 307
+        },
+        "xlsx": {
+          "name": "ja-tsuriito-gosu_JA.xlsx",
+          "size": 7004
         }
       }
     }
