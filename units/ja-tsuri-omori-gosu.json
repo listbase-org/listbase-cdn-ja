@@ -1,0 +1,176 @@
+{
+  "id": "ja-tsuri-omori-gosu",
+  "name": "釣り用オモリ（割ビシ・ガン玉）の号数と重さ",
+  "title": "釣り用オモリ（割ビシ・ガン玉）の号数と重さ",
+  "description": "日本の釣り用オモリのうち割ビシ（極小〜3号）とガン玉（8号〜6B号）の号数ごとの重さ（g）の一覧。",
+  "category": "units",
+  "source": "https://ja.wikipedia.org/wiki/オモリ_(釣具)",
+  "source_url": "https://ja.wikipedia.org/wiki/オモリ_(釣具)",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "shurui",
+      "label": "Shurui",
+      "type": "string"
+    },
+    {
+      "key": "gosu",
+      "label": "Gosu",
+      "type": "string"
+    },
+    {
+      "key": "omosa_g",
+      "label": "Omosa G",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "shurui": "割ビシ",
+      "gosu": "極小",
+      "omosa_g": 0.2
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "小小",
+      "omosa_g": 0.22
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "小",
+      "omosa_g": 0.4
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "中",
+      "omosa_g": 0.75
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "大",
+      "omosa_g": 0.9
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "大大",
+      "omosa_g": 1.35
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "特大",
+      "omosa_g": 2.1
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "0.8号",
+      "omosa_g": 2.4
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "1号",
+      "omosa_g": 3
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "1.5号",
+      "omosa_g": 4.5
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "2号",
+      "omosa_g": 6
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "2.5号",
+      "omosa_g": 7.5
+    },
+    {
+      "shurui": "割ビシ",
+      "gosu": "3号",
+      "omosa_g": 9
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "8号",
+      "omosa_g": 0.07
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "7号",
+      "omosa_g": 0.09
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "6号",
+      "omosa_g": 0.12
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "5号",
+      "omosa_g": 0.16
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "4号",
+      "omosa_g": 0.2
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "3号",
+      "omosa_g": 0.25
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "2号",
+      "omosa_g": 0.31
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "1号",
+      "omosa_g": 0.4
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "B号",
+      "omosa_g": 0.55
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "2B号",
+      "omosa_g": 0.75
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "3B号",
+      "omosa_g": 0.95
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "4B号",
+      "omosa_g": 1.2
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "5B号",
+      "omosa_g": 1.85
+    },
+    {
+      "shurui": "ガン玉",
+      "gosu": "6B号",
+      "omosa_g": 2.65
+    }
+  ],
+  "meta": {
+    "title": "釣り用オモリ（割ビシ・ガン玉）の号数と重さ - Free Download",
+    "description": "日本の釣り用オモリのうち割ビシ（極小〜3号）とガン玉（8号〜6B号）の号数ごとの重さ（g）の一覧。 Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "釣り用オモリ（割ビシ・ガン玉）の号数と重さ | ListBase",
+    "seo_description": "Download 釣り用オモリ（割ビシ・ガン玉）の号数と重さ — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/オモリ_(釣具)"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-15T02:29:14.778Z",
-  "total_datasets": 676,
-  "total_records": 477617,
+  "generated": "2026-12-15T02:29:26.350Z",
+  "total_datasets": 677,
+  "total_records": 477644,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 13
+      "dataset_count": 14
     }
   ],
   "datasets": [
@@ -21092,6 +21092,30 @@
         "xlsx": {
           "name": "ja-tatami-sunpo_JA.xlsx",
           "size": 7129
+        }
+      }
+    },
+    {
+      "id": "ja-tsuri-omori-gosu",
+      "name": "釣り用オモリ（割ビシ・ガン玉）の号数と重さ",
+      "category": "units",
+      "record_count": 27,
+      "columns": [
+        "shurui",
+        "gosu",
+        "omosa_g"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/オモリ_(釣具)",
+      "updated": "2026-12",
+      "size": 3943,
+      "files": {
+        "csv": {
+          "name": "ja-tsuri-omori-gosu_JA.csv",
+          "size": 727
+        },
+        "xlsx": {
+          "name": "ja-tsuri-omori-gosu_JA.xlsx",
+          "size": 7242
         }
       }
     },
