@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-15T02:29:26.350Z",
-  "total_datasets": 677,
-  "total_records": 477644,
+  "generated": "2026-12-16T02:17:24.631Z",
+  "total_datasets": 678,
+  "total_records": 477662,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -16801,6 +16801,32 @@
         "xlsx": {
           "name": "ja-kokumin-eiyo-sho_JA.xlsx",
           "size": 12198
+        }
+      }
+    },
+    {
+      "id": "ja-nenrei-3-kubun-betsu-jinko-wariai-suii",
+      "name": "日本の年齢3区分別人口割合の推移",
+      "category": "society",
+      "record_count": 18,
+      "columns": [
+        "nen",
+        "jinko_sennin",
+        "wariai_0_14sai_pct",
+        "wariai_15_64sai_pct",
+        "wariai_65sai_ijo_pct"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の人口統計",
+      "updated": "2026-12",
+      "size": 4843,
+      "files": {
+        "csv": {
+          "name": "ja-nenrei-3-kubun-betsu-jinko-wariai-suii_JA.csv",
+          "size": 730
+        },
+        "xlsx": {
+          "name": "ja-nenrei-3-kubun-betsu-jinko-wariai-suii_JA.xlsx",
+          "size": 7323
         }
       }
     },

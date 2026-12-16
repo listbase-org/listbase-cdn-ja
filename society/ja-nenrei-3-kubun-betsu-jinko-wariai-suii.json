@@ -1,0 +1,177 @@
+{
+  "id": "ja-nenrei-3-kubun-betsu-jinko-wariai-suii",
+  "name": "日本の年齢3区分別人口割合の推移",
+  "title": "日本の年齢3区分別人口割合の推移",
+  "description": "日本の総人口（千人）と年齢3区分（0〜14歳・15〜64歳・65歳以上）別人口割合の推移（1935年以降、国勢調査等に基づく）。",
+  "category": "society",
+  "source": "https://ja.wikipedia.org/wiki/日本の人口統計",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の人口統計",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "nen",
+      "label": "Nen",
+      "type": "number"
+    },
+    {
+      "key": "jinko_sennin",
+      "label": "Jinko Sennin",
+      "type": "number"
+    },
+    {
+      "key": "wariai_0_14sai_pct",
+      "label": "Wariai 0 14sai Pct",
+      "type": "number"
+    },
+    {
+      "key": "wariai_15_64sai_pct",
+      "label": "Wariai 15 64sai Pct",
+      "type": "number"
+    },
+    {
+      "key": "wariai_65sai_ijo_pct",
+      "label": "Wariai 65sai Ijo Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nen": 1935,
+      "jinko_sennin": 69254,
+      "wariai_0_14sai_pct": 36.9,
+      "wariai_15_64sai_pct": 58.5,
+      "wariai_65sai_ijo_pct": 4.7
+    },
+    {
+      "nen": 1940,
+      "jinko_sennin": 73114,
+      "wariai_0_14sai_pct": 36.1,
+      "wariai_15_64sai_pct": 59.2,
+      "wariai_65sai_ijo_pct": 5.7
+    },
+    {
+      "nen": 1945,
+      "jinko_sennin": 71998,
+      "wariai_0_14sai_pct": 36.8,
+      "wariai_15_64sai_pct": 58.1,
+      "wariai_65sai_ijo_pct": 5.1
+    },
+    {
+      "nen": 1950,
+      "jinko_sennin": 83199,
+      "wariai_0_14sai_pct": 35.4,
+      "wariai_15_64sai_pct": 59.6,
+      "wariai_65sai_ijo_pct": 4.9
+    },
+    {
+      "nen": 1955,
+      "jinko_sennin": 89275,
+      "wariai_0_14sai_pct": 33.4,
+      "wariai_15_64sai_pct": 61.2,
+      "wariai_65sai_ijo_pct": 5.3
+    },
+    {
+      "nen": 1960,
+      "jinko_sennin": 93418,
+      "wariai_0_14sai_pct": 30.2,
+      "wariai_15_64sai_pct": 64.1,
+      "wariai_65sai_ijo_pct": 5.7
+    },
+    {
+      "nen": 1965,
+      "jinko_sennin": 98274,
+      "wariai_0_14sai_pct": 25.7,
+      "wariai_15_64sai_pct": 68,
+      "wariai_65sai_ijo_pct": 6.3
+    },
+    {
+      "nen": 1970,
+      "jinko_sennin": 103720,
+      "wariai_0_14sai_pct": 24,
+      "wariai_15_64sai_pct": 68.9,
+      "wariai_65sai_ijo_pct": 7.1
+    },
+    {
+      "nen": 1975,
+      "jinko_sennin": 111939,
+      "wariai_0_14sai_pct": 24.3,
+      "wariai_15_64sai_pct": 67.7,
+      "wariai_65sai_ijo_pct": 7.9
+    },
+    {
+      "nen": 1980,
+      "jinko_sennin": 117060,
+      "wariai_0_14sai_pct": 23.5,
+      "wariai_15_64sai_pct": 67.3,
+      "wariai_65sai_ijo_pct": 9.1
+    },
+    {
+      "nen": 1985,
+      "jinko_sennin": 121048,
+      "wariai_0_14sai_pct": 21.5,
+      "wariai_15_64sai_pct": 68.2,
+      "wariai_65sai_ijo_pct": 10.3
+    },
+    {
+      "nen": 1990,
+      "jinko_sennin": 123611,
+      "wariai_0_14sai_pct": 18.2,
+      "wariai_15_64sai_pct": 69.5,
+      "wariai_65sai_ijo_pct": 12
+    },
+    {
+      "nen": 1995,
+      "jinko_sennin": 125570,
+      "wariai_0_14sai_pct": 15.9,
+      "wariai_15_64sai_pct": 69.4,
+      "wariai_65sai_ijo_pct": 14.5
+    },
+    {
+      "nen": 2000,
+      "jinko_sennin": 126925,
+      "wariai_0_14sai_pct": 14.6,
+      "wariai_15_64sai_pct": 67.9,
+      "wariai_65sai_ijo_pct": 17.3
+    },
+    {
+      "nen": 2005,
+      "jinko_sennin": 127767,
+      "wariai_0_14sai_pct": 13.7,
+      "wariai_15_64sai_pct": 65.8,
+      "wariai_65sai_ijo_pct": 20.1
+    },
+    {
+      "nen": 2010,
+      "jinko_sennin": 128057,
+      "wariai_0_14sai_pct": 13.2,
+      "wariai_15_64sai_pct": 63.7,
+      "wariai_65sai_ijo_pct": 23.1
+    },
+    {
+      "nen": 2015,
+      "jinko_sennin": 127094,
+      "wariai_0_14sai_pct": 12.6,
+      "wariai_15_64sai_pct": 60.7,
+      "wariai_65sai_ijo_pct": 26.6
+    },
+    {
+      "nen": 2020,
+      "jinko_sennin": 126226,
+      "wariai_0_14sai_pct": 12,
+      "wariai_15_64sai_pct": 59.3,
+      "wariai_65sai_ijo_pct": 28.8
+    }
+  ],
+  "meta": {
+    "title": "日本の年齢3区分別人口割合の推移 - Free Download",
+    "description": "日本の総人口（千人）と年齢3区分（0〜14歳・15〜64歳・65歳以上）別人口割合の推移（1935年以降、国勢調査等に基づく）。 Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の年齢3区分別人口割合の推移 | ListBase",
+    "seo_description": "Download 日本の年齢3区分別人口割合の推移 — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の人口統計"
+    ]
+  }
+}
