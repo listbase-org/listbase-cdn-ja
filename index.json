@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-16T02:17:24.631Z",
-  "total_datasets": 678,
-  "total_records": 477662,
+  "generated": "2026-12-16T02:21:39.031Z",
+  "total_datasets": 679,
+  "total_records": 478277,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -2056,6 +2056,38 @@
         "xlsx": {
           "name": "ja-heisei-meisui-hyakusen_JA.xlsx",
           "size": 11169
+        }
+      }
+    },
+    {
+      "id": "ja-jinzoko-ichiran",
+      "name": "日本の人造湖一覧（ダム湖）",
+      "category": "environment",
+      "record_count": 615,
+      "columns": [
+        "jinzoko",
+        "yomi",
+        "chiho",
+        "so_chosui_yoryo_sen_m3",
+        "yuko_chosui_yoryo_sen_m3",
+        "tansui_menseki_ha",
+        "suikei",
+        "kasen",
+        "dam",
+        "kanrisha",
+        "kansei"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の人造湖一覧",
+      "updated": "2026-12",
+      "size": 225403,
+      "files": {
+        "csv": {
+          "name": "ja-jinzoko-ichiran_JA.csv",
+          "size": 79111
+        },
+        "xlsx": {
+          "name": "ja-jinzoko-ichiran_JA.xlsx",
+          "size": 52860
         }
       }
     },
