@@ -1,0 +1,3312 @@
+{
+  "id": "ja-hanabi-taikai-ichiran",
+  "name": "日本の花火大会一覧",
+  "title": "日本の花火大会一覧",
+  "description": "日本各地の主な花火大会の一覧。地方、開催地、名称、開催時期、総打上数を収録。",
+  "category": "entertainment",
+  "source": "https://ja.wikipedia.org/wiki/日本の花火大会一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の花火大会一覧",
+  "updated": "2026-12",
+  "record_count": 407,
+  "columns": [
+    {
+      "key": "chiho",
+      "label": "Chiho",
+      "type": "string"
+    },
+    {
+      "key": "kaisaichi",
+      "label": "Kaisaichi",
+      "type": "string"
+    },
+    {
+      "key": "meisho",
+      "label": "Meisho",
+      "type": "string"
+    },
+    {
+      "key": "kaisaibi",
+      "label": "Kaisaibi",
+      "type": "string"
+    },
+    {
+      "key": "uchiage_su",
+      "label": "Uchiage Su",
+      "type": "number"
+    },
+    {
+      "key": "uchiage_su_hyoki",
+      "label": "Uchiage Su Hyoki",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "洞爺湖町",
+      "meisho": "北海道洞爺湖ロングラン花火大会",
+      "kaisaibi": "4月下旬 - 10月",
+      "uchiage_su": 84000,
+      "uchiage_su_hyoki": "84000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "深川市",
+      "meisho": "ふかがわ夏まつり花火大会",
+      "kaisaibi": "7月第4日曜日",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "2500発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "札幌市",
+      "meisho": "道新・UHB花火大会",
+      "kaisaibi": "7月31日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "函館市",
+      "meisho": "函館港まつり協賛道新花火大会",
+      "kaisaibi": "8月1日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "非公表"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "帯広市",
+      "meisho": "勝毎花火大会",
+      "kaisaibi": "8月13日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "釧路市",
+      "meisho": "釧新花火大会",
+      "kaisaibi": "8月16日",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "8000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "東北町",
+      "meisho": "東北町湖水まつり花火大会",
+      "kaisaibi": "7月最終土曜日",
+      "uchiage_su": 2800,
+      "uchiage_su_hyoki": "2800発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "青森市",
+      "meisho": "浅虫温泉花火大会",
+      "kaisaibi": "8月1日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "五所川原市",
+      "meisho": "五所川原花火大会",
+      "kaisaibi": "8月3日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "青森市",
+      "meisho": "青森花火大会",
+      "kaisaibi": "8月7日",
+      "uchiage_su": 11000,
+      "uchiage_su_hyoki": "11000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "鶴田町",
+      "meisho": "つるたまつり花火大会",
+      "kaisaibi": "8月16日",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "2500発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "奥州市",
+      "meisho": "奥州水沢の花火大会",
+      "kaisaibi": "8月5日",
+      "uchiage_su": 9000,
+      "uchiage_su_hyoki": "9000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "盛岡市",
+      "meisho": "盛岡花火の祭典",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "北上市",
+      "meisho": "北上・みちのく芸能まつり 「トロッコ流しと花火の夕べ」",
+      "kaisaibi": "8月第1金曜日 翌々日（日曜）",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "遠野市",
+      "meisho": "遠野納涼花火まつり",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "一関市",
+      "meisho": "一関夏まつり 磐井川川開き花火大会",
+      "kaisaibi": "8月第1金曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "一関市",
+      "meisho": "おらが自慢のでっかい花火",
+      "kaisaibi": "8月16日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "花巻市",
+      "meisho": "光と音のページェント 花火ファンタジー",
+      "kaisaibi": "8月中旬",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "7000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "塩竈市",
+      "meisho": "塩竈みなと祭 前夜祭花火大会",
+      "kaisaibi": "7月第3月曜日 前日（日曜）",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "石巻市",
+      "meisho": "石巻川開き祭り 花火大会",
+      "kaisaibi": "8月2日",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "6000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "仙台市",
+      "meisho": "仙台七夕花火祭",
+      "kaisaibi": "8月5日",
+      "uchiage_su": 16000,
+      "uchiage_su_hyoki": "16000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "仙台市",
+      "meisho": "泉区民ふるさとまつり",
+      "kaisaibi": "8月第4土曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "能代市",
+      "meisho": "能代の花火",
+      "kaisaibi": "7月第3土曜日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "男鹿市",
+      "meisho": "男鹿日本海花火",
+      "kaisaibi": "8月14日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "大仙市",
+      "meisho": "全国花火競技大会 (大曲の花火)",
+      "kaisaibi": "8月第4土曜日",
+      "uchiage_su": 18000,
+      "uchiage_su_hyoki": "18000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "横手市",
+      "meisho": "増田の花火",
+      "kaisaibi": "9月14日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "酒田市",
+      "meisho": "酒田花火ショー",
+      "kaisaibi": "9月第2土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "山形市",
+      "meisho": "山形大花火大会",
+      "kaisaibi": "8月14日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "大江町",
+      "meisho": "水郷大江夏まつり灯ろう流し花火大会",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "鶴岡市",
+      "meisho": "赤川花火大会",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "12000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "大石田町",
+      "meisho": "大石田まつり最上川花火大会",
+      "kaisaibi": "8月16日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "いわき市 福島県",
+      "meisho": "いわき花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "福島市 福島県",
+      "meisho": "ふくしま花火大会",
+      "kaisaibi": "7月下旬",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "8,000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "郡山市 福島県",
+      "meisho": "あさか野夏まつり花火大会",
+      "kaisaibi": "8月14日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "北海道・東北地方",
+      "kaisaichi": "須賀川市 福島県",
+      "meisho": "須賀川市釈迦堂川花火大会",
+      "kaisaibi": "8月旧盆明け 土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "境町",
+      "meisho": "利根川大花火大会",
+      "kaisaibi": "9月中旬",
+      "uchiage_su": 30000,
+      "uchiage_su_hyoki": "約30,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "大洗町",
+      "meisho": "大洗海上花火大会",
+      "kaisaibi": "9月下旬",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "古河市",
+      "meisho": "古河花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "非公表"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "水戸市",
+      "meisho": "水戸黄門まつり 花火大会",
+      "kaisaibi": "8月第1金曜日",
+      "uchiage_su": 4500,
+      "uchiage_su_hyoki": "4,500発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "鹿嶋市",
+      "meisho": "鹿嶋市花火大会",
+      "kaisaibi": "8月下旬",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "常総市",
+      "meisho": "常総きぬ川花火大会",
+      "kaisaibi": "8月第5土曜日 （9月第1土曜日）",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "土浦市",
+      "meisho": "土浦全国花火競技大会",
+      "kaisaibi": "11月第1土曜日",
+      "uchiage_su": 18000,
+      "uchiage_su_hyoki": "約18,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "真岡市",
+      "meisho": "真岡市夏祭り大花火大会",
+      "kaisaibi": "7月 最終土曜日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "約15,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "小山市",
+      "meisho": "小山の花火",
+      "kaisaibi": "7月 最終日曜日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "足利市",
+      "meisho": "足利花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "宇都宮市",
+      "meisho": "うつのみや花火大会",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "非公開"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "茂木町",
+      "meisho": "花火の祭典“夏”",
+      "kaisaibi": "8月14日",
+      "uchiage_su": 14000,
+      "uchiage_su_hyoki": "14,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "矢板市",
+      "meisho": "やいた花火大会",
+      "kaisaibi": "10月第3土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "玉村町 群馬県",
+      "meisho": "たまむら花火大会",
+      "kaisaibi": "7月第3土曜日",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "12,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "高崎市 群馬県",
+      "meisho": "高崎まつり 大花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "前橋市 群馬県",
+      "meisho": "前橋花火大会",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "伊勢崎市 群馬県",
+      "meisho": "いせさき花火大会",
+      "kaisaibi": "9月 最終土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "秩父市",
+      "meisho": "秩父川瀬祭 花火大会",
+      "kaisaibi": "7月19日",
+      "uchiage_su": 1500,
+      "uchiage_su_hyoki": "1,500発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "越谷市",
+      "meisho": "越谷花火大会",
+      "kaisaibi": "7月 最終土曜日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "さいたま市",
+      "meisho": "さいたま市花火大会 （大和田公園会場）",
+      "kaisaibi": "7月30日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "上尾市",
+      "meisho": "あげお花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "所沢市",
+      "meisho": "西武園ゆうえんち 花火大会",
+      "kaisaibi": "8月指定日",
+      "uchiage_su": 25000,
+      "uchiage_su_hyoki": "25,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "深谷市",
+      "meisho": "深谷花火大会",
+      "kaisaibi": "8月第1日曜日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "熊谷市",
+      "meisho": "熊谷花火大会",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "さいたま市",
+      "meisho": "さいたま市花火大会 （東浦和 大間木公園会場）",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "さいたま市",
+      "meisho": "さいたま市花火大会 （岩槻文化公園会場）",
+      "kaisaibi": "8月第3日曜日",
+      "uchiage_su": 3600,
+      "uchiage_su_hyoki": "3,600発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "鴻巣市",
+      "meisho": "こうのす花火大会",
+      "kaisaibi": "10月第1土曜日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "戸田市",
+      "meisho": "戸田橋花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "13,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "板橋区 東京都",
+      "meisho": "いたばし花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "13,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "足立区 東京都",
+      "meisho": "足立の花火",
+      "kaisaibi": "5月最終土曜日",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "12,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "葛飾区 東京都",
+      "meisho": "葛飾納涼花火大会",
+      "kaisaibi": "7月下旬",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "台東区 ・ 墨田区 東京都",
+      "meisho": "隅田川花火大会",
+      "kaisaibi": "7月 最終土曜日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "立川市 東京都",
+      "meisho": "立川まつり国営昭和記念公園花火大会",
+      "kaisaibi": "7月 最終土曜日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "青梅市 東京都",
+      "meisho": "青梅市納涼花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 3200,
+      "uchiage_su_hyoki": "3,200発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "八王子市 東京都",
+      "meisho": "八王子花火大会",
+      "kaisaibi": "7月最終土曜日または8月第1土曜日",
+      "uchiage_su": 3300,
+      "uchiage_su_hyoki": "3,300発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "江東区 東京都",
+      "meisho": "江東花火大会",
+      "kaisaibi": "8月4日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "新宿区 ・ 渋谷区 東京都",
+      "meisho": "神宮外苑花火大会",
+      "kaisaibi": "8月",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "調布市 東京都",
+      "meisho": "映画のまち調布“夏”花火",
+      "kaisaibi": "不定",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "8,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "港区 東京都",
+      "meisho": "東京花火大祭",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "12,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "江戸川区 東京都",
+      "meisho": "江戸川区花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 14000,
+      "uchiage_su_hyoki": "14,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "市川市",
+      "meisho": "市川市民納涼花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 14000,
+      "uchiage_su_hyoki": "14,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "浦安市",
+      "meisho": "浦安市花火大会",
+      "kaisaibi": "7月第4土曜日",
+      "uchiage_su": 6500,
+      "uchiage_su_hyoki": "6,500発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "香取市",
+      "meisho": "水郷おみがわ花火大会",
+      "kaisaibi": "8月1日",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "8,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "千葉市",
+      "meisho": "幕張ビーチ花火フェスタ",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "松戸市",
+      "meisho": "松戸花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "館山市",
+      "meisho": "館山観光まつり 館山湾花火大会",
+      "kaisaibi": "8月8日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "木更津市",
+      "meisho": "木更津港まつり 花火大会",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "佐倉市",
+      "meisho": "佐倉市民花火大会",
+      "kaisaibi": "8月第一土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "成田市",
+      "meisho": "NARITA花火大会in印旛沼",
+      "kaisaibi": "10月中旬",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "富津市",
+      "meisho": "富津市民花火大会",
+      "kaisaibi": "7月",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "6,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "鎌倉市 神奈川県",
+      "meisho": "鎌倉花火大会",
+      "kaisaibi": "7月下旬",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "横須賀市 神奈川県",
+      "meisho": "よこすか開国花火大会",
+      "kaisaibi": "10月第3日曜日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "厚木市 神奈川県",
+      "meisho": "あつぎ鮎まつり 花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "相模原市 神奈川県",
+      "meisho": "さがみ湖湖上祭花火大会",
+      "kaisaibi": "8月1日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "小田原市 神奈川県",
+      "meisho": "小田原酒匂川花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "茅ヶ崎市 神奈川県",
+      "meisho": "サザンビーチちがさき花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "横浜市 神奈川県",
+      "meisho": "みなとみらいスマートフェスティバル",
+      "kaisaibi": "8月第1月曜日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "横浜市 神奈川県",
+      "meisho": "金沢まつり花火大会",
+      "kaisaibi": "8月第4土曜日",
+      "uchiage_su": 3500,
+      "uchiage_su_hyoki": "3,500発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "綾瀬市 神奈川県",
+      "meisho": "綾瀬市花火大会",
+      "kaisaibi": "8月第4土曜日",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "2,500発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "相模原市 神奈川県",
+      "meisho": "相模原納涼花火大会",
+      "kaisaibi": "8月 最終土曜日",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "8,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "平塚市 神奈川県",
+      "meisho": "湘南ひらつか花火大会",
+      "kaisaibi": "8月 最終金曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "藤沢市 神奈川県",
+      "meisho": "ふじさわ江の島花火大会",
+      "kaisaibi": "10月第3土曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "逗子市 神奈川県",
+      "meisho": "逗子海岸花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "関東地方",
+      "kaisaichi": "湯河原町 神奈川県",
+      "meisho": "湯河原温泉海上花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "南魚沼市",
+      "meisho": "南魚沼市兼続公まつり大煙火大会",
+      "kaisaibi": "7月19日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "弥彦村",
+      "meisho": "弥彦燈籠まつり奉祝花火大会",
+      "kaisaibi": "7月25日",
+      "uchiage_su": 250,
+      "uchiage_su_hyoki": "00 250発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "長岡市",
+      "meisho": "川口まつり大花火大会",
+      "kaisaibi": "7月 最終土曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "柏崎市",
+      "meisho": "ぎおん柏崎まつり 海の大花火大会",
+      "kaisaibi": "7月26日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "上越市",
+      "meisho": "上越まつり 大花火大会（直江津地区）",
+      "kaisaibi": "7月26日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "燕市",
+      "meisho": "燕大花火大会",
+      "kaisaibi": "7月 最終日曜日",
+      "uchiage_su": 200,
+      "uchiage_su_hyoki": "00 200発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "三条市",
+      "meisho": "三条夏まつり大花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "長岡市",
+      "meisho": "長岡まつり 大花火大会",
+      "kaisaibi": "8月2日・3日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "聖籠町",
+      "meisho": "聖籠夏まつり海上花火大会",
+      "kaisaibi": "8月第1日曜日",
+      "uchiage_su": 400,
+      "uchiage_su_hyoki": "00 400発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "長岡市",
+      "meisho": "寺泊港まつり海上大花火大会",
+      "kaisaibi": "8月7日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "新潟市",
+      "meisho": "新潟まつり 花火大会",
+      "kaisaibi": "8月上旬の日曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "非公表"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "佐渡市",
+      "meisho": "両津七夕・川開き大花火大会",
+      "kaisaibi": "8月8日",
+      "uchiage_su": 420,
+      "uchiage_su_hyoki": "00 420発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "村上市",
+      "meisho": "村上市あらかわ大祭花火大会",
+      "kaisaibi": "8月第1金曜日 翌日（土曜）",
+      "uchiage_su": 350,
+      "uchiage_su_hyoki": "00 350発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "加茂市",
+      "meisho": "越後加茂川夏祭り",
+      "kaisaibi": "8月14日",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "1000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "出雲崎町",
+      "meisho": "船まつり大花火大会",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 150,
+      "uchiage_su_hyoki": "00 150発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "小千谷市",
+      "meisho": "おぢやまつり 大花火大会",
+      "kaisaibi": "8月第4土曜日",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "7000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "長岡市",
+      "meisho": "とちお祭大花火大会",
+      "kaisaibi": "8月第4土曜日 翌日（日曜）",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "阿賀野市",
+      "meisho": "水原まつり瓢湖大花火大会",
+      "kaisaibi": "8月25日",
+      "uchiage_su": 500,
+      "uchiage_su_hyoki": "00 500発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "新潟市",
+      "meisho": "阿賀野川ござれや花火",
+      "kaisaibi": "8月25日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "小千谷市",
+      "meisho": "片貝まつり 浅原神社秋季例大祭奉納大煙火",
+      "kaisaibi": "9月9日・10日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "魚沼市",
+      "meisho": "堀之内十五夜まつり大煙火大会",
+      "kaisaibi": "9月第3月曜日 前々日（土曜）",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "松本市",
+      "meisho": "松本水輪花火大会",
+      "kaisaibi": "7月下旬の土曜日",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "7000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "伊那市",
+      "meisho": "伊那まつり花火大会",
+      "kaisaibi": "8月第1日曜日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "上田市",
+      "meisho": "信州上田大花火大会",
+      "kaisaibi": "8月5日",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "約8000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "千曲市",
+      "meisho": "信州千曲市 千曲川納涼煙火大会",
+      "kaisaibi": "8月7日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "安曇野市",
+      "meisho": "安曇野花火",
+      "kaisaibi": "8月14日",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "13000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "諏訪市",
+      "meisho": "諏訪湖祭湖上花火大会",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 40000,
+      "uchiage_su_hyoki": "40000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "長野市",
+      "meisho": "信州新町納涼大会",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "駒ヶ根市",
+      "meisho": "天竜かっぱ祭り",
+      "kaisaibi": "8月第4土曜日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "諏訪市",
+      "meisho": "全国新作花火チャレンジカップ",
+      "kaisaibi": "9 - 10月",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "非公開"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "長野市",
+      "meisho": "長野えびす講煙火大会",
+      "kaisaibi": "11月23日 （ 勤労感謝の日 ）",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "山梨市",
+      "meisho": "笛吹川県下納涼花火大会",
+      "kaisaibi": "7月 最終土曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "山中湖村",
+      "meisho": "山中湖報湖祭",
+      "kaisaibi": "8月1日",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "8000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "市川三郷町",
+      "meisho": "神明の花火大会",
+      "kaisaibi": "8月7日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "笛吹市",
+      "meisho": "石和温泉 花火大会",
+      "kaisaibi": "8月21日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "熱海市",
+      "meisho": "網代温泉海上花火大会",
+      "kaisaibi": "8月第3土曜日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "賀茂郡 東伊豆町",
+      "meisho": "熱川温泉海上花火大会",
+      "kaisaibi": "7月第3週",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "熱海市",
+      "meisho": "熱海温泉海上花火大会",
+      "kaisaibi": "夏・秋・年末に数回",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "静岡市",
+      "meisho": "安倍川花火大会",
+      "kaisaibi": "7月最終土曜日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "約15,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "伊東市",
+      "meisho": "按針祭海の花火大会",
+      "kaisaibi": "8月10日",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "約13,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "伊豆の国市",
+      "meisho": "伊豆の国花火大会",
+      "kaisaibi": "8月1・3・4日",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "1日：12,000〜13,000発 3・4日：800発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "賀茂郡 河津町",
+      "meisho": "今井浜温泉花火大会",
+      "kaisaibi": "7月19日・8月17日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "島田市",
+      "meisho": "大井川大花火大会",
+      "kaisaibi": "8月10日",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "約8,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "御前崎市",
+      "meisho": "御前崎みなと夏祭 ・花火大会",
+      "kaisaibi": "8月上旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "浜松市",
+      "meisho": "鹿島の花火",
+      "kaisaibi": "8月上旬",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "沼津市",
+      "meisho": "狩野川花火大会",
+      "kaisaibi": "8月上旬",
+      "uchiage_su": 9000,
+      "uchiage_su_hyoki": "約9,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "浜松市",
+      "meisho": "かんざんじ温泉灯篭流し花火大会",
+      "kaisaibi": "7月下旬",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "浜松市",
+      "meisho": "佐鳴湖花火大会",
+      "kaisaibi": "8月",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "静岡市 清水区",
+      "meisho": "清水みなと祭り 海上花火大会",
+      "kaisaibi": "8月第1日曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "下田市",
+      "meisho": "白浜海の祭典 納涼花火大会",
+      "kaisaibi": "7月第3土曜日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "浜松市",
+      "meisho": "天王宮大歳神社 夏季大祭奉納煙火",
+      "kaisaibi": "8月第1土・日曜日",
+      "uchiage_su": 200,
+      "uchiage_su_hyoki": "手筒花火約500本 打ち上げ花火2日間で約200発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "伊豆市",
+      "meisho": "土肥サマーフェスティバル海上花火大会",
+      "kaisaibi": "8月18・19・20日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "各日約2000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "賀茂郡 西伊豆町",
+      "meisho": "堂ヶ島火祭り",
+      "kaisaibi": "7月下旬",
+      "uchiage_su": 500,
+      "uchiage_su_hyoki": "約500発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "静岡市",
+      "meisho": "日本平まつり大花火大会",
+      "kaisaibi": "7月下旬",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "12,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "浜松市",
+      "meisho": "パルパル花火ナイト",
+      "kaisaibi": "8月",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "袋井市",
+      "meisho": "ふくろい遠州の花火",
+      "kaisaibi": "8月中旬",
+      "uchiage_su": 30000,
+      "uchiage_su_hyoki": "約30,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "裾野市",
+      "meisho": "富士山すその大花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "浜松市",
+      "meisho": "三ヶ日花火大会",
+      "kaisaibi": "8月第1日曜日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "焼津市",
+      "meisho": "焼津海上花火大会",
+      "kaisaibi": "8月中旬",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "名古屋市 熱田区",
+      "meisho": "熱田まつり の花火",
+      "kaisaibi": "6月5日",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "一宮市",
+      "meisho": "一宮市びさい夏まつり",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "一宮市",
+      "meisho": "奥町花火",
+      "kaisaibi": "8月14日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "知多郡 南知多町",
+      "meisho": "内海メ〜テレ花火大会",
+      "kaisaibi": "8月17日",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "名古屋市 港区",
+      "meisho": "海の日名古屋みなと祭花火大会",
+      "kaisaibi": "海の日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "大府市 ・ 知多郡 東浦町",
+      "meisho": "大府東浦花火大会",
+      "kaisaibi": "不定",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "岡崎市",
+      "meisho": "岡崎城下家康公夏まつり花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "20,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "清須市",
+      "meisho": "尾張西枇杷島まつり花火大会",
+      "kaisaibi": "6月第1土曜日",
+      "uchiage_su": 1700,
+      "uchiage_su_hyoki": "1,700発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "蒲郡市",
+      "meisho": "蒲郡まつり納涼花火大会",
+      "kaisaibi": "7月最終日曜日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "刈谷市",
+      "meisho": "刈谷わんさか祭り 花火大会",
+      "kaisaibi": "8月中旬",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "約7,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "西尾市",
+      "meisho": "吉良花火大会",
+      "kaisaibi": "9月第3土曜日",
+      "uchiage_su": 1700,
+      "uchiage_su_hyoki": "約1,700発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "愛知県内の4市町",
+      "meisho": "衣浦みなとまつり 花火大会",
+      "kaisaibi": "7月第4土曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "豊川市",
+      "meisho": "国府夏まつり",
+      "kaisaibi": "7月最終日曜日",
+      "uchiage_su": 1800,
+      "uchiage_su_hyoki": "1,800発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "江南市",
+      "meisho": "江南市民花火大会",
+      "kaisaibi": "10月上旬",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "豊川市",
+      "meisho": "御油夏まつり",
+      "kaisaibi": "8月第1土・日曜日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "知多郡 南知多町",
+      "meisho": "篠島ぎおん・野島祭り花火大会",
+      "kaisaibi": "7月第2土曜日",
+      "uchiage_su": 500,
+      "uchiage_su_hyoki": "500発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "新城市",
+      "meisho": "新城納涼花火大会",
+      "kaisaibi": "8月13日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "瀬戸市",
+      "meisho": "せともの祭",
+      "kaisaibi": "9月第2土曜日",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "田原市",
+      "meisho": "田原祭り ・五町合同花火大会",
+      "kaisaibi": "9月中旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "田原市",
+      "meisho": "渥美半島花火大会",
+      "kaisaibi": "9月下旬",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "東海市",
+      "meisho": "東海まつり 花火大会",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "常滑市",
+      "meisho": "常滑焼まつり 協賛花火大会",
+      "kaisaibi": "10月上旬",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "常滑市",
+      "meisho": "常滑りんくうビーチサンセット花火",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "豊川市",
+      "meisho": "とよかわ輝まつり",
+      "kaisaibi": "8月第4土曜日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "豊川市",
+      "meisho": "豊川夏まつり",
+      "kaisaibi": "7月",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "豊田市",
+      "meisho": "豊田おいでんまつり 花火大会",
+      "kaisaibi": "7月最終日曜日",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "約15,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "豊橋市",
+      "meisho": "豊橋祇園祭",
+      "kaisaibi": "7月第3金・土曜日",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "約12,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "長久手市",
+      "meisho": "ながくて夏フェス",
+      "kaisaibi": "9月",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "日進市",
+      "meisho": "にっしん夢まつり 夢花火",
+      "kaisaibi": "9月中旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "犬山市",
+      "meisho": "日本ライン夏まつりロングラン花火",
+      "kaisaibi": "8月1〜10日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "豊橋市",
+      "meisho": "炎の祭典",
+      "kaisaibi": "9月第2土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "みよし市",
+      "meisho": "三好池まつり",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "名古屋市 港区",
+      "meisho": "名港水上芸術花火",
+      "kaisaibi": "5月下旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "小牧市",
+      "meisho": "桃の花 花火大会",
+      "kaisaibi": "4月最終土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "西尾市",
+      "meisho": "米津の川まつり 花火大会",
+      "kaisaibi": "8月15日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "下呂市",
+      "meisho": "冬の下呂温泉花火物語〜花火の歳時記〜",
+      "kaisaibi": "1月から3月の毎週土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "各務原市",
+      "meisho": "おがせ池夏まつり 花火大会",
+      "kaisaibi": "7月第3土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "大垣市",
+      "meisho": "岐阜新聞大垣花火大会",
+      "kaisaibi": "7月下旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "恵那市",
+      "meisho": "恵那納涼水上花火大会",
+      "kaisaibi": "7月第4土曜日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "高山市",
+      "meisho": "栃尾温泉やまびこ花火大会",
+      "kaisaibi": "7月最終土曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "加茂郡 白川町",
+      "meisho": "清流白川夏祭り",
+      "kaisaibi": "8月2日",
+      "uchiage_su": 1400,
+      "uchiage_su_hyoki": "1,400発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "下呂市",
+      "meisho": "下呂温泉花火ミュージカル夏・冬公演",
+      "kaisaibi": "8月3日、12月中の土曜日と24日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "郡上市",
+      "meisho": "郡上八幡城下町花火大会",
+      "kaisaibi": "8月第1週",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "高山市",
+      "meisho": "飛騨高山市民花火大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "多治見市",
+      "meisho": "多治見市制記念花火大会",
+      "kaisaibi": "11月上旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "加茂郡 八百津町",
+      "meisho": "蘇水峡川まつり花火大会",
+      "kaisaibi": "8月第1日曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "中津川市",
+      "meisho": "ふくおかふるさと花火大会",
+      "kaisaibi": "8月第1日曜日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "美濃市",
+      "meisho": "美濃市民花火大会",
+      "kaisaibi": "8月上旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "瑞浪市",
+      "meisho": "瑞浪美濃源氏七夕まつり みずなみ祈願大花火大会",
+      "kaisaibi": "8月上旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "揖斐郡 揖斐川町",
+      "meisho": "いびがわの祭り「ありがとう花火」",
+      "kaisaibi": "8月上旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "中津川市",
+      "meisho": "阿木夏祭り花火大会",
+      "kaisaibi": "8月第2土曜日",
+      "uchiage_su": 350,
+      "uchiage_su_hyoki": "350発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "加茂郡 川辺町",
+      "meisho": "川辺おどり花火大会",
+      "kaisaibi": "9月上旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "高山市",
+      "meisho": "ひだ桃源郷くぐの納涼夏まつり くぐの大花火",
+      "kaisaibi": "8月中旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "岐阜市",
+      "meisho": "ぎふ長良川花火大会",
+      "kaisaibi": "8月11日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "中津川市",
+      "meisho": "中山道中津川おいでん祭納涼花火大会",
+      "kaisaibi": "8月12日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "中津川市",
+      "meisho": "つけち夢まつり花火大会",
+      "kaisaibi": "8月13日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "下呂市",
+      "meisho": "飛騨金山花火大会",
+      "kaisaibi": "8月13日",
+      "uchiage_su": 600,
+      "uchiage_su_hyoki": "600発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "関市",
+      "meisho": "関市民花火大会",
+      "kaisaibi": "8月13日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "関市",
+      "meisho": "関市武芸川ふるさと夏まつり 花火大会",
+      "kaisaibi": "8月14日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "恵那市",
+      "meisho": "明智町納涼花火大会",
+      "kaisaibi": "8月14日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "飛騨市",
+      "meisho": "ひだ神岡夏まつり納涼花火大会",
+      "kaisaibi": "8月14日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "関市",
+      "meisho": "津保川花火大会",
+      "kaisaibi": "奇数年8月第3週",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "関市",
+      "meisho": "板取川花火大会",
+      "kaisaibi": "4年おき（4で割り切れる西暦年）8月15日",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "本巣市 ・ 揖斐郡 大野町",
+      "meisho": "根尾川花火大会",
+      "kaisaibi": "10月中旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "岐阜市 柳津町",
+      "meisho": "境川ふれあい夏祭り 花火大会",
+      "kaisaibi": "8月下旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "下呂市 馬瀬",
+      "meisho": "馬瀬川花火大会",
+      "kaisaibi": "8月下旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "美濃加茂市",
+      "meisho": "おん祭MINOKAMO市民花火大会",
+      "kaisaibi": "9月下旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "瑞穂市",
+      "meisho": "GIFUみずほ秋花火",
+      "kaisaibi": "10月下旬",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "不明"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "下新川郡 入善町",
+      "meisho": "舟見七夕まつり",
+      "kaisaibi": "7月6日",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "滑川市",
+      "meisho": "ふるさと龍宮まつり海上花火大会",
+      "kaisaibi": "7月16日",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "富山市",
+      "meisho": "水橋橋まつり",
+      "kaisaibi": "7月22日",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "黒部市",
+      "meisho": "くろべ生地浜海上花火大会",
+      "kaisaibi": "7月29日",
+      "uchiage_su": 1500,
+      "uchiage_su_hyoki": "1,500発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "射水市",
+      "meisho": "富山新港花火大会",
+      "kaisaibi": "7月30日",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "富山市 ・ 高岡市",
+      "meisho": "北日本新聞納涼花火",
+      "kaisaibi": "富山大会：8月1日 高岡大会：8月4日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "両会場合わせて5,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "魚津市",
+      "meisho": "じゃんとこい魚津まつり 海上花火大会",
+      "kaisaibi": "8月第1土曜日、2,000発",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "氷見市",
+      "meisho": "ひみまつり",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "金沢市",
+      "meisho": "全国選抜北陸中日花火大会",
+      "kaisaibi": "8月第1週",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "能美郡 川北町",
+      "meisho": "北國大花火川北大会",
+      "kaisaibi": "8月第1土曜日",
+      "uchiage_su": 18000,
+      "uchiage_su_hyoki": "約18,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "輪島市",
+      "meisho": "輪島市民まつり花火大会",
+      "kaisaibi": "6月第1週",
+      "uchiage_su": 10149,
+      "uchiage_su_hyoki": "10,149発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "丹生郡 越前町",
+      "meisho": "越前みなと大花火",
+      "kaisaibi": "7月第3日曜日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "中部地方",
+      "kaisaichi": "敦賀市",
+      "meisho": "とうろう流しと大花火大会",
+      "kaisaibi": "8月16日",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発前後"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "伊勢市",
+      "meisho": "伊勢神宮奉納全国花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 9000,
+      "uchiage_su_hyoki": "9,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "北牟婁郡 紀北町",
+      "meisho": "きほく燈籠祭",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "熊野市",
+      "meisho": "熊野大花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "桑名市",
+      "meisho": "桑名水郷花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "津市",
+      "meisho": "津花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "多気郡 明和町",
+      "meisho": "上村天王祭奉納煙火大会",
+      "kaisaibi": "",
+      "uchiage_su": 200,
+      "uchiage_su_hyoki": "約200発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "桑名市 長島町浦安",
+      "meisho": "ナガシマスパーランド 花火大競演",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "津市",
+      "meisho": "久居花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "四日市市",
+      "meisho": "四日市花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "愛知郡 愛荘町",
+      "meisho": "愛知川祇園納涼祭花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "大津市",
+      "meisho": "大津志賀花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "甲賀市",
+      "meisho": "甲賀流にんにん大花火",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "長浜市",
+      "meisho": "長浜・北びわ湖大花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "彦根市",
+      "meisho": "彦根・北びわ湖大花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "大津市",
+      "meisho": "びわ湖大花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "京都市 伏見区",
+      "meisho": "京都芸術花火",
+      "kaisaibi": "",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "約13,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "綾部市",
+      "meisho": "あやべ水無月まつり",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "舞鶴市",
+      "meisho": "みなと舞鶴ちゃったまつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "亀岡市",
+      "meisho": "亀岡平和祭保津川市民花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "南丹市",
+      "meisho": "京都南丹市花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "宮津市",
+      "meisho": "宮津燈籠流し花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "城陽市",
+      "meisho": "城陽秋花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "福知山市",
+      "meisho": "福知山HANABI",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "東大阪市",
+      "meisho": "東大阪市民ふれあい祭り花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "岸和田市",
+      "meisho": "岸和田港まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1500,
+      "uchiage_su_hyoki": "1,500発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "大阪市 北区",
+      "meisho": "天神祭 奉納花火",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "大阪市 淀川区",
+      "meisho": "なにわ淀川花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "茨木市",
+      "meisho": "茨木辯天花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "泉佐野市",
+      "meisho": "りんくう花火",
+      "kaisaibi": "",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "1,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "枚方市 ・ 高槻市",
+      "meisho": "水都くらわんか花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "変動制"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "神戸市 中央区",
+      "meisho": "みなとHANABI",
+      "kaisaibi": "",
+      "uchiage_su": 700,
+      "uchiage_su_hyoki": "700発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "芦屋市",
+      "meisho": "芦屋サマーカーニバル",
+      "kaisaibi": "",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "6,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "三田市",
+      "meisho": "三田まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "2,500発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "美方郡 新温泉町",
+      "meisho": "浜坂ふるさと夏祭り花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3500,
+      "uchiage_su_hyoki": "3,500発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "姫路市",
+      "meisho": "姫路みなと祭海上花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "豊岡市",
+      "meisho": "たけの海上花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1700,
+      "uchiage_su_hyoki": "1,700発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "美方郡 香美町",
+      "meisho": "香住ふるさとまつり 海上花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "豊岡市",
+      "meisho": "豊岡柳まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "豊岡市",
+      "meisho": "城崎温泉ふるさと祭り花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 750,
+      "uchiage_su_hyoki": "750発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "朝来市",
+      "meisho": "朝来市和田山夏まつり・和田山地蔵祭",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "池田市 川西市",
+      "meisho": "猪名川花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 6500,
+      "uchiage_su_hyoki": "6,500発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "丹波篠山市",
+      "meisho": "草山花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "1,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "奈良市",
+      "meisho": "若草山の山焼き ・花火",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "葛城市",
+      "meisho": "葛城市花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "桜井市",
+      "meisho": "綱越神社おんぱら祭奉納花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "五條市",
+      "meisho": "吉野川祭納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "和歌山市",
+      "meisho": "和歌山港まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "海南市",
+      "meisho": "スターライトイリュージョン〜SUMMER PARTY!!〜",
+      "kaisaibi": "",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "約6,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "新宮市",
+      "meisho": "熊野徐福万燈祭新宮花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "田辺市",
+      "meisho": "田辺花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "近畿地方",
+      "kaisaichi": "西牟婁郡 白浜町",
+      "meisho": "南紀白浜花火フェスタ",
+      "kaisaibi": "",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "約2,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "鳥取市",
+      "meisho": "鳥取しゃんしゃん祭 ・市民納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "東伯郡 湯梨浜町",
+      "meisho": "水郷祭湖上大花火",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "米子市",
+      "meisho": "米子がいな祭 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "松江市",
+      "meisho": "松江水郷祭湖上花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 9000,
+      "uchiage_su_hyoki": "約9,000発（2日間延べ）"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "笠岡市",
+      "meisho": "笠岡港まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5500,
+      "uchiage_su_hyoki": "約5,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "苫田郡 鏡野町",
+      "meisho": "鏡野町大納涼祭",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "津山市",
+      "meisho": "津山納涼ごんご祭りin吉井川",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "岡山市 北区",
+      "meisho": "おかやま桃太郎まつり 納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "赤磐市",
+      "meisho": "ドイツの森 ミュージック花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3500,
+      "uchiage_su_hyoki": "約3,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "倉敷市 玉島",
+      "meisho": "玉島まつり大花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "玉野市",
+      "meisho": "玉野まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "勝田郡 勝央町",
+      "meisho": "勝央町金時花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "真庭市",
+      "meisho": "落合納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "約2,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "備前市",
+      "meisho": "ひなせみなとまつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "約2,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "岡山市 北区",
+      "meisho": "夏祭りinみつ",
+      "kaisaibi": "",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "約2,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "総社市",
+      "meisho": "総社市民まつり 雪舟フェスタ",
+      "kaisaibi": "",
+      "uchiage_su": 2500,
+      "uchiage_su_hyoki": "約2,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "高梁市",
+      "meisho": "備中名物成羽愛宕大花火",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "総社市",
+      "meisho": "清流まつり",
+      "kaisaibi": "",
+      "uchiage_su": 1300,
+      "uchiage_su_hyoki": "約1,300発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "倉敷市 児島",
+      "meisho": "稗田八幡宮夏祭り 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1200,
+      "uchiage_su_hyoki": "約1,200発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "岡山市 東区",
+      "meisho": "夜待ちまつり",
+      "kaisaibi": "",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "倉敷市 児島",
+      "meisho": "夏フェスKOJIMAどんかっか",
+      "kaisaibi": "",
+      "uchiage_su": 800,
+      "uchiage_su_hyoki": "約800発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "尾道市",
+      "meisho": "おのみち住吉花火まつり",
+      "kaisaibi": "",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "約13,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "尾道市",
+      "meisho": "いんのしま水軍花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "広島市",
+      "meisho": "広島みなと夢花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "広島市",
+      "meisho": "太田川花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "福山市",
+      "meisho": "福山夏まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 14000,
+      "uchiage_su_hyoki": "14,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "三原市",
+      "meisho": "沼田本郷夏まつり",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発前後"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "三次市",
+      "meisho": "みよし市民納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 16000,
+      "uchiage_su_hyoki": "16,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "福山市",
+      "meisho": "弁天島花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "下関市 北九州市 門司区",
+      "meisho": "関門海峡花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 18000,
+      "uchiage_su_hyoki": "計18,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "宇部市",
+      "meisho": "宇部市花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "岩国市",
+      "meisho": "岩国港みなと祭 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1500,
+      "uchiage_su_hyoki": "1,500発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "美祢市",
+      "meisho": "秋吉台観光まつり",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "光市",
+      "meisho": "光花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "光市",
+      "meisho": "みたらい湾花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2700,
+      "uchiage_su_hyoki": "約2,700発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "長門市",
+      "meisho": "ながと仙崎花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "中国地方",
+      "kaisaichi": "萩市",
+      "meisho": "萩・日本海大花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "約8,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "三好市",
+      "meisho": "にし阿波の花火",
+      "kaisaibi": "",
+      "uchiage_su": 20000,
+      "uchiage_su_hyoki": "約20,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "徳島市",
+      "meisho": "徳島ひょうたん島水都祭",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "徳島市",
+      "meisho": "吉野川フェスティバル",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "鳴門市",
+      "meisho": "鳴門市納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": "5,000〜1万発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "吉野川市",
+      "meisho": "吉野川市納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1500,
+      "uchiage_su_hyoki": "1,500発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "小松島市",
+      "meisho": "小松島港まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "三好市",
+      "meisho": "「夏まつりMINO」納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 800,
+      "uchiage_su_hyoki": "800発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "高松市",
+      "meisho": "さぬき高松まつり 花火大会・どんどん高松",
+      "kaisaibi": "",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "12,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "高松市",
+      "meisho": "高松秋のまつり・仏生山大名行列 秋花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "約1,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "丸亀市",
+      "meisho": "まるがめ婆娑羅まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "坂出市",
+      "meisho": "さかいで大橋まつり 海上花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "仲多度郡 多度津町",
+      "meisho": "たどつ夏まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "小豆郡 小豆島町",
+      "meisho": "小豆島まつり",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "松山市",
+      "meisho": "松山港まつり 三津浜花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "宇和島市",
+      "meisho": "うわじま牛鬼まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "合計5,000発前後"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "四国中央市",
+      "meisho": "かわのえ夏まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "四国中央市",
+      "meisho": "みなと祭り・天神祭り花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5500,
+      "uchiage_su_hyoki": "5,500発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "新居浜市",
+      "meisho": "にいはま納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 9000,
+      "uchiage_su_hyoki": "約9,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "八幡浜市",
+      "meisho": "八幡浜みなと花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "大洲市",
+      "meisho": "大洲川まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "2日間合計約4,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "松山市 北条",
+      "meisho": "北条風早海まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "西宇和郡 伊方町 三崎",
+      "meisho": "三崎はなはな祭り",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "室戸市",
+      "meisho": "ふるさと室戸まつり",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "須崎市",
+      "meisho": "須崎まつり海上花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "土佐清水市",
+      "meisho": "市民祭あしずりまつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "高知市",
+      "meisho": "高知市納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "幡多郡 三原村",
+      "meisho": "みはら祭り",
+      "kaisaibi": "",
+      "uchiage_su": 1000,
+      "uchiage_su_hyoki": "1,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "幡多郡 大月町",
+      "meisho": "大月まつり",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "2,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "四万十市",
+      "meisho": "しまんと市民祭しまんと納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 9000,
+      "uchiage_su_hyoki": "9,000発"
+    },
+    {
+      "chiho": "四国地方",
+      "kaisaichi": "宿毛市",
+      "meisho": "市民祭宿毛まつり",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "北九州市 戸畑区 ・ 若松区",
+      "meisho": "くきのうみ花火の祭典",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "福岡市 東区",
+      "meisho": "Fukuoka東区花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "約7,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "那珂川市",
+      "meisho": "なかがわ市民の祭り",
+      "kaisaibi": "",
+      "uchiage_su": 2000,
+      "uchiage_su_hyoki": "約2,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "糸島市",
+      "meisho": "糸島市民まつり",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "約3,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "朝倉市",
+      "meisho": "甘木川花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "約4,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "久留米市",
+      "meisho": "筑後川花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 15000,
+      "uchiage_su_hyoki": "15,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "大牟田市",
+      "meisho": "大蛇山Fire Festival",
+      "kaisaibi": "",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "約6,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "小郡市",
+      "meisho": "夢HANABI",
+      "kaisaibi": "",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "約8,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "みやま市",
+      "meisho": "みやま納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "柳川市",
+      "meisho": "有明海花火フェスタ",
+      "kaisaibi": "",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "6,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "遠賀郡 芦屋町",
+      "meisho": "あしや花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "みやま市",
+      "meisho": "瀬高町納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": "",
+      "uchiage_su_hyoki": ""
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "飯塚市",
+      "meisho": "飯塚納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "約5,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "唐津市",
+      "meisho": "唐津市民花火大会・九州花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "6,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "伊万里市",
+      "meisho": "伊万里市民納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "佐賀市 大和地区",
+      "meisho": "まほろば納涼まつり 川上峡花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 2200,
+      "uchiage_su_hyoki": "2,200発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "長崎市",
+      "meisho": "ながさきみなとまつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "2日間延べ8,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "佐世保市",
+      "meisho": "九州一 大花火まつり",
+      "kaisaibi": "",
+      "uchiage_su": 22000,
+      "uchiage_su_hyoki": "22,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "島原市",
+      "meisho": "島原温泉ガマダス花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "約7,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "天草市",
+      "meisho": "天草ほんどハイヤ祭り・花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "熊本市",
+      "meisho": "江津湖花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "荒尾市",
+      "meisho": "さのよいファイアーカーニバル",
+      "kaisaibi": "",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "約8,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "玉名市",
+      "meisho": "玉名納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "八代市",
+      "meisho": "やつしろ全国花火競技大会",
+      "kaisaibi": "",
+      "uchiage_su": 13000,
+      "uchiage_su_hyoki": "13,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "日田市",
+      "meisho": "日田川開き観光祭",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "各5,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "宇佐市",
+      "meisho": "宇佐市みなとまつり",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "津久見市",
+      "meisho": "つくみ港まつり 納涼花火大会/大分合同新聞納涼花火シリーズ 津久見会場",
+      "kaisaibi": "",
+      "uchiage_su": 5500,
+      "uchiage_su_hyoki": "5,500発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "中津市",
+      "meisho": "中津市民花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "別府市",
+      "meisho": "べっぷ火の海まつり 納涼花火大会/大分合同新聞納涼花火シリーズ 別府会場",
+      "kaisaibi": "",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "7,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "別府市",
+      "meisho": "亀川夏祭り",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "大分市",
+      "meisho": "おおいた「夢」花火",
+      "kaisaibi": "",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "7,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "玖珠郡 玖珠町",
+      "meisho": "大分合同新聞納涼花火シリーズ 玖珠会場",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "国東市",
+      "meisho": "大分合同新聞納涼花火シリーズ 武蔵会場",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "杵築市",
+      "meisho": "杵築市納涼花火大会/大分合同新聞納涼花火シリーズ 杵築会場",
+      "kaisaibi": "",
+      "uchiage_su": 4000,
+      "uchiage_su_hyoki": "4,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "由布市",
+      "meisho": "由布市はさま花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 4500,
+      "uchiage_su_hyoki": "4,500発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "豊後大野市",
+      "meisho": "豊後大野市三重町納涼花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 3000,
+      "uchiage_su_hyoki": "3,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "豊後大野市",
+      "meisho": "豊後犬飼大野川フェスティバル",
+      "kaisaibi": "",
+      "uchiage_su": 3500,
+      "uchiage_su_hyoki": "3,500発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "別府市",
+      "meisho": "べっぷクリスマスHanabiファンタジア",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "各5,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "えびの市",
+      "meisho": "京町温泉夏祭り",
+      "kaisaibi": "",
+      "uchiage_su": 8000,
+      "uchiage_su_hyoki": "8,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "日南市",
+      "meisho": "油津港まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 7000,
+      "uchiage_su_hyoki": "7,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "延岡市",
+      "meisho": "まつりのべおか花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 6000,
+      "uchiage_su_hyoki": "約6,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "鹿児島市",
+      "meisho": "火の島祭り",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "鹿児島市",
+      "meisho": "かごしま錦江湾サマーナイト大花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 12000,
+      "uchiage_su_hyoki": "12,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "志布志市",
+      "meisho": "志布志みなとまつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "枕崎市",
+      "meisho": "さつま黒潮「きばらん海」枕崎港まつり花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "奄美市",
+      "meisho": "奄美まつり 花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 5000,
+      "uchiage_su_hyoki": "5,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "薩摩川内市",
+      "meisho": "川内川花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "宜野湾市",
+      "meisho": "琉球海炎祭",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "国頭郡 本部町",
+      "meisho": "海洋博公園 サマーフェスティバル花火大会",
+      "kaisaibi": "",
+      "uchiage_su": 10000,
+      "uchiage_su_hyoki": "約10,000発"
+    },
+    {
+      "chiho": "九州・沖縄地方",
+      "kaisaichi": "浦添市",
+      "meisho": "浦添てだこまつり",
+      "kaisaibi": "",
+      "uchiage_su": 1500,
+      "uchiage_su_hyoki": "約1,500発（2日間延べ）"
+    }
+  ],
+  "meta": {
+    "title": "日本の花火大会一覧 - Free Download",
+    "description": "日本各地の主な花火大会の一覧。地方、開催地、名称、開催時期、総打上数を収録。 Contains 407 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の花火大会一覧 | ListBase",
+    "seo_description": "Download 日本の花火大会一覧 — 407 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 407 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の花火大会一覧"
+    ]
+  }
+}
