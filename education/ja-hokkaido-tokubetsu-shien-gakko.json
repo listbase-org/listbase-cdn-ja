@@ -1,0 +1,454 @@
+{
+  "id": "ja-hokkaido-tokubetsu-shien-gakko",
+  "name": "北海道の特別支援学校一覧",
+  "title": "北海道の特別支援学校一覧",
+  "description": "北海道内の特別支援学校（国立・公立・私立）の一覧。設置区分、障害種別、所在市区町村、学校名を収録。",
+  "category": "education",
+  "source": "https://ja.wikipedia.org/wiki/北海道特別支援学校一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/北海道特別支援学校一覧",
+  "updated": "2026-12",
+  "record_count": 68,
+  "columns": [
+    {
+      "key": "setchi_kubun",
+      "label": "Setchi Kubun",
+      "type": "string"
+    },
+    {
+      "key": "shogai_shubetsu",
+      "label": "Shogai Shubetsu",
+      "type": "string"
+    },
+    {
+      "key": "shikuchoson",
+      "label": "Shikuchoson",
+      "type": "string"
+    },
+    {
+      "key": "gakko_mei",
+      "label": "Gakko Mei",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "setchi_kubun": "国立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "函館市",
+      "gakko_mei": "北海道教育大学附属特別支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道札幌養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道札幌養護学校もなみ学園分校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道星置養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道札幌あいの里高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道札幌高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道札幌稲穂高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "市立札幌豊明高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "市立札幌みなみの杜高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "旭川市",
+      "gakko_mei": "北海道旭川高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "小樽市",
+      "gakko_mei": "北海道小樽高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "室蘭市",
+      "gakko_mei": "北海道室蘭養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "釧路市",
+      "gakko_mei": "北海道釧路養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "帯広市",
+      "gakko_mei": "北海道帯広養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "北見市",
+      "gakko_mei": "北海道北見支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "夕張市",
+      "gakko_mei": "北海道夕張高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "稚内市",
+      "gakko_mei": "北海道稚内養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "美唄市",
+      "gakko_mei": "北海道美唄養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "紋別市",
+      "gakko_mei": "北海道紋別養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "紋別市",
+      "gakko_mei": "北海道紋別高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "千歳市",
+      "gakko_mei": "北海道千歳高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "伊達市",
+      "gakko_mei": "北海道伊達高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "北広島市",
+      "gakko_mei": "北海道札幌養護学校共栄分校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "北広島市",
+      "gakko_mei": "北海道白樺高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "北斗市",
+      "gakko_mei": "北海道北斗高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "北斗市",
+      "gakko_mei": "北海道七飯養護学校おしま学園分校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "新篠津村",
+      "gakko_mei": "北海道新篠津高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "七飯町",
+      "gakko_mei": "北海道七飯養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "今金町",
+      "gakko_mei": "北海道今金高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "黒松内町",
+      "gakko_mei": "北海道余市養護学校しりべし学園分校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "余市町",
+      "gakko_mei": "北海道余市養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "南幌町",
+      "gakko_mei": "北海道南幌養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "雨竜町",
+      "gakko_mei": "北海道雨竜高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "鷹栖町",
+      "gakko_mei": "北海道鷹栖養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "愛別町",
+      "gakko_mei": "北海道美深高等養護学校あいべつ校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "東川町",
+      "gakko_mei": "北海道東川養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "美深町",
+      "gakko_mei": "北海道美深高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "小平町",
+      "gakko_mei": "北海道小平高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "遠軽町",
+      "gakko_mei": "北海道紋別養護学校ひまわり学園分校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "平取町",
+      "gakko_mei": "北海道平取養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "新ひだか町",
+      "gakko_mei": "北海道平取養護学校静内ペテカリの園分校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "新得町",
+      "gakko_mei": "北海道新得高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "中札内村",
+      "gakko_mei": "北海道中札内高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "幕別町",
+      "gakko_mei": "北海道中札内高等養護学校幕別分校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害",
+      "shikuchoson": "中標津町",
+      "gakko_mei": "北海道中標津支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "視覚障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道札幌視覚支援学校 （2015年（平成27年）4月、 北海道高等盲学校 と 北海道札幌盲学校 が統合され開校）"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "視覚障害",
+      "shikuchoson": "函館市",
+      "gakko_mei": "北海道函館盲学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "視覚障害",
+      "shikuchoson": "旭川市",
+      "gakko_mei": "北海道旭川盲学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "視覚障害",
+      "shikuchoson": "帯広市",
+      "gakko_mei": "北海道帯広盲学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "聴覚障害",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道札幌聾学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "聴覚障害",
+      "shikuchoson": "函館市",
+      "gakko_mei": "北海道函館聾学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "聴覚障害",
+      "shikuchoson": "小樽市",
+      "gakko_mei": "北海道高等聾学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "聴覚障害",
+      "shikuchoson": "旭川市",
+      "gakko_mei": "北海道旭川聾学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "聴覚障害",
+      "shikuchoson": "室蘭市",
+      "gakko_mei": "北海道室蘭聾学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "聴覚障害",
+      "shikuchoson": "帯広市",
+      "gakko_mei": "北海道帯広聾学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道拓北養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道真駒内養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "市立札幌豊成支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "札幌市立北翔養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "函館市",
+      "gakko_mei": "北海道函館養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "旭川市",
+      "gakko_mei": "北海道旭川養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "岩見沢市",
+      "gakko_mei": "北海道岩見沢高等養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由",
+      "shikuchoson": "網走市",
+      "gakko_mei": "北海道網走養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "病弱教育",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "市立札幌山の手支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害 ・ 病弱教育",
+      "shikuchoson": "函館市",
+      "gakko_mei": "北海道函館高等支援学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "肢体不自由 ・ 病弱教育",
+      "shikuchoson": "札幌市",
+      "gakko_mei": "北海道手稲養護学校"
+    },
+    {
+      "setchi_kubun": "公立特別支援学校",
+      "shogai_shubetsu": "知的障害 ・ 聴覚障害",
+      "shikuchoson": "釧路市",
+      "gakko_mei": "北海道釧路鶴野支援学校"
+    },
+    {
+      "setchi_kubun": "私立特別支援学校",
+      "shogai_shubetsu": "病弱教育",
+      "shikuchoson": "網走市",
+      "gakko_mei": "日本体育大学附属高等支援学校"
+    }
+  ],
+  "meta": {
+    "title": "北海道の特別支援学校一覧 - Free Download",
+    "description": "北海道内の特別支援学校（国立・公立・私立）の一覧。設置区分、障害種別、所在市区町村、学校名を収録。 Contains 68 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "北海道の特別支援学校一覧 | ListBase",
+    "seo_description": "Download 北海道の特別支援学校一覧 — 68 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 68 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/北海道特別支援学校一覧"
+    ]
+  }
+}

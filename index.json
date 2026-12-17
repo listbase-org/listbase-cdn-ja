@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-17T02:16:23.544Z",
-  "total_datasets": 680,
-  "total_records": 478684,
+  "generated": "2026-12-17T02:20:09.016Z",
+  "total_datasets": 681,
+  "total_records": 478752,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1265,6 +1265,31 @@
         "xlsx": {
           "name": "ja-daigakuin-hakushi-senko_JA.xlsx",
           "size": 23725
+        }
+      }
+    },
+    {
+      "id": "ja-hokkaido-tokubetsu-shien-gakko",
+      "name": "北海道の特別支援学校一覧",
+      "category": "education",
+      "record_count": 68,
+      "columns": [
+        "setchi_kubun",
+        "shogai_shubetsu",
+        "shikuchoson",
+        "gakko_mei"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/北海道特別支援学校一覧",
+      "updated": "2026-12",
+      "size": 15023,
+      "files": {
+        "csv": {
+          "name": "ja-hokkaido-tokubetsu-shien-gakko_JA.csv",
+          "size": 6376
+        },
+        "xlsx": {
+          "name": "ja-hokkaido-tokubetsu-shien-gakko_JA.xlsx",
+          "size": 8872
         }
       }
     },
