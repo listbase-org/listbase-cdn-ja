@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-17T02:20:09.016Z",
-  "total_datasets": 681,
-  "total_records": 478752,
+  "generated": "2026-12-18T02:26:50.404Z",
+  "total_datasets": 682,
+  "total_records": 478808,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "food",
@@ -2498,6 +2498,36 @@
         "xlsx": {
           "name": "ja-nihon-ginko-shiten_JA.xlsx",
           "size": 9737
+        }
+      }
+    },
+    {
+      "id": "ja-nihon-ginkoken-ichiran",
+      "name": "日本銀行券の一覧（現在発行中・発行終了・失効券）",
+      "category": "finance",
+      "record_count": 56,
+      "columns": [
+        "series_type",
+        "nickname",
+        "face_value_yen",
+        "issue_start_date",
+        "end_or_expiry_date",
+        "obverse_design",
+        "reverse_design",
+        "size_mm",
+        "status"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 24842,
+      "files": {
+        "csv": {
+          "name": "ja-nihon-ginkoken-ichiran_JA.csv",
+          "size": 10477
+        },
+        "xlsx": {
+          "name": "ja-nihon-ginkoken-ichiran_JA.xlsx",
+          "size": 11528
         }
       }
     },

@@ -1,0 +1,687 @@
+{
+  "id": "ja-nihon-ginkoken-ichiran",
+  "name": "日本銀行券の一覧（現在発行中・発行終了・失効券）",
+  "title": "日本銀行券の一覧（現在発行中・発行終了・失効券）",
+  "description": "現在発行中のF号券・E号券から過去に発行されたD号券・C号券・B号券・A号券・兌換券までの日本銀行券一覧。額面、通称、発行開始日、表裏の図案、寸法、有効区分を収録。",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "series_type",
+      "label": "Series Type",
+      "type": "string"
+    },
+    {
+      "key": "nickname",
+      "label": "Nickname",
+      "type": "string"
+    },
+    {
+      "key": "face_value_yen",
+      "label": "Face Value Yen",
+      "type": "number"
+    },
+    {
+      "key": "issue_start_date",
+      "label": "Issue Start Date",
+      "type": "string"
+    },
+    {
+      "key": "end_or_expiry_date",
+      "label": "End Or Expiry Date",
+      "type": "string"
+    },
+    {
+      "key": "obverse_design",
+      "label": "Obverse Design",
+      "type": "string"
+    },
+    {
+      "key": "reverse_design",
+      "label": "Reverse Design",
+      "type": "string"
+    },
+    {
+      "key": "size_mm",
+      "label": "Size Mm",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "series_type": "F一万円券",
+      "nickname": "渋沢1万円",
+      "face_value_yen": 10000,
+      "issue_start_date": "2024年 （令和6年） 7月3日",
+      "end_or_expiry_date": "",
+      "obverse_design": "渋沢栄一",
+      "reverse_design": "東京駅 丸の内駅舎",
+      "size_mm": "76×160",
+      "status": "現在発行中"
+    },
+    {
+      "series_type": "F五千円券",
+      "nickname": "津田5000円",
+      "face_value_yen": 5000,
+      "issue_start_date": "2024年 （令和6年） 7月3日",
+      "end_or_expiry_date": "",
+      "obverse_design": "津田梅子",
+      "reverse_design": "藤",
+      "size_mm": "76×156",
+      "status": "現在発行中"
+    },
+    {
+      "series_type": "F千円券",
+      "nickname": "北里1000円",
+      "face_value_yen": 1000,
+      "issue_start_date": "2024年 （令和6年） 7月3日",
+      "end_or_expiry_date": "",
+      "obverse_design": "北里柴三郎",
+      "reverse_design": "葛飾北斎 筆『 富嶽三十六景 』の「 神奈川沖浪裏 」",
+      "size_mm": "76×150",
+      "status": "現在発行中"
+    },
+    {
+      "series_type": "E一万円券",
+      "nickname": "福沢新1万円",
+      "face_value_yen": 10000,
+      "issue_start_date": "2004年 （平成16年） 11月1日",
+      "end_or_expiry_date": "",
+      "obverse_design": "福澤諭吉",
+      "reverse_design": "平等院 鳳凰堂 鳳凰 像",
+      "size_mm": "76×160",
+      "status": "現在発行中"
+    },
+    {
+      "series_type": "E五千円券",
+      "nickname": "樋口5000円",
+      "face_value_yen": 5000,
+      "issue_start_date": "2004年 （平成16年） 11月1日",
+      "end_or_expiry_date": "",
+      "obverse_design": "樋口一葉",
+      "reverse_design": "尾形光琳 筆「 燕子花図 」",
+      "size_mm": "76×156",
+      "status": "現在発行中"
+    },
+    {
+      "series_type": "E千円券",
+      "nickname": "野口1000円",
+      "face_value_yen": 1000,
+      "issue_start_date": "2004年 （平成16年） 11月1日",
+      "end_or_expiry_date": "",
+      "obverse_design": "野口英世",
+      "reverse_design": "富士山 （ 本栖湖 に映る 逆さ富士 ） 桜",
+      "size_mm": "76×150",
+      "status": "現在発行中"
+    },
+    {
+      "series_type": "D二千円券",
+      "nickname": "首里城2000円",
+      "face_value_yen": 2000,
+      "issue_start_date": "2000年 （平成12年） 7月19日",
+      "end_or_expiry_date": "",
+      "obverse_design": "首里城 守礼門",
+      "reverse_design": "紫式部 『 源氏物語絵巻 』第38帖「 鈴虫 」の絵図と詞書（ 光源氏 、 冷泉帝 ）",
+      "size_mm": "76×154",
+      "status": "現在発行中"
+    },
+    {
+      "series_type": "D一万円券",
+      "nickname": "福沢旧1万円",
+      "face_value_yen": 10000,
+      "issue_start_date": "1984年 （昭和59年） 11月1日",
+      "end_or_expiry_date": "2007年 （平成19年） 4月2日",
+      "obverse_design": "福澤諭吉",
+      "reverse_design": "雉",
+      "size_mm": "76×160",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "D五千円券",
+      "nickname": "新渡戸5000円",
+      "face_value_yen": 5000,
+      "issue_start_date": "1984年 （昭和59年） 11月1日",
+      "end_or_expiry_date": "2007年 （平成19年） 4月2日",
+      "obverse_design": "新渡戸稲造 地球",
+      "reverse_design": "富士山 （ 本栖湖 に映る 逆さ富士 ） 赤松",
+      "size_mm": "76×155",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "D千円券",
+      "nickname": "夏目1000円",
+      "face_value_yen": 1000,
+      "issue_start_date": "1984年 （昭和59年） 11月1日",
+      "end_or_expiry_date": "2007年 （平成19年） 4月2日",
+      "obverse_design": "夏目漱石",
+      "reverse_design": "丹頂",
+      "size_mm": "76×150",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "C五百円券",
+      "nickname": "岩倉新500円",
+      "face_value_yen": 500,
+      "issue_start_date": "1969年 （昭和44年） 11月1日",
+      "end_or_expiry_date": "1994年 （平成6年） 4月1日",
+      "obverse_design": "岩倉具視",
+      "reverse_design": "富士山（ 雁ヶ腹摺山 から望む富士山）",
+      "size_mm": "72×159",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "C千円券",
+      "nickname": "伊藤1000円",
+      "face_value_yen": 1000,
+      "issue_start_date": "1963年 （昭和38年） 11月1日",
+      "end_or_expiry_date": "1986年 （昭和61年） 1月4日",
+      "obverse_design": "伊藤博文",
+      "reverse_design": "日本銀行本店本館",
+      "size_mm": "76×164",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "C一万円券",
+      "nickname": "聖徳1万円",
+      "face_value_yen": 10000,
+      "issue_start_date": "1958年 （昭和33年） 12月1日",
+      "end_or_expiry_date": "1986年 （昭和61年） 1月4日",
+      "obverse_design": "聖徳太子",
+      "reverse_design": "鳳凰",
+      "size_mm": "84×174",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "C五千円券",
+      "nickname": "聖徳5000円",
+      "face_value_yen": 5000,
+      "issue_start_date": "1957年 （昭和32年） 10月1日",
+      "end_or_expiry_date": "1986年 （昭和61年） 1月4日",
+      "obverse_design": "聖徳太子",
+      "reverse_design": "日本銀行本店本館",
+      "size_mm": "80×169",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "B百円券",
+      "nickname": "板垣100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1953年 （昭和28年） 12月1日",
+      "end_or_expiry_date": "1974年 （昭和49年） 8月1日",
+      "obverse_design": "板垣退助",
+      "reverse_design": "国会議事堂",
+      "size_mm": "76×148",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "B五十円券",
+      "nickname": "高橋50円",
+      "face_value_yen": 50,
+      "issue_start_date": "1951年 （昭和26年） 12月1日",
+      "end_or_expiry_date": "1958年 （昭和33年） 10月1日",
+      "obverse_design": "高橋是清",
+      "reverse_design": "日本銀行本店本館",
+      "size_mm": "68×144",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "B五百円券",
+      "nickname": "岩倉旧500円",
+      "face_value_yen": 500,
+      "issue_start_date": "1951年 （昭和26年） 4月2日",
+      "end_or_expiry_date": "1971年 （昭和46年） 1月4日",
+      "obverse_design": "岩倉具視",
+      "reverse_design": "富士山（雁ヶ腹摺山から望む富士山）",
+      "size_mm": "76×156",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "B千円券",
+      "nickname": "聖徳1000円",
+      "face_value_yen": 1000,
+      "issue_start_date": "1950年 （昭和25年） 1月7日",
+      "end_or_expiry_date": "1965年 （昭和40年） 1月4日",
+      "obverse_design": "聖徳太子",
+      "reverse_design": "法隆寺 夢殿",
+      "size_mm": "76×164",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "A一円券",
+      "nickname": "二宮1円",
+      "face_value_yen": 1,
+      "issue_start_date": "1946年 （昭和21年） 3月20日 #",
+      "end_or_expiry_date": "1958年 （昭和33年） 10月1日",
+      "obverse_design": "二宮尊徳 鶏 麦 ・ 稲 などの食料",
+      "reverse_design": "彩紋",
+      "size_mm": "68×124",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "A五円券",
+      "nickname": "彩紋(文様)5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1946年 （昭和21年） 3月8日 ##",
+      "end_or_expiry_date": "1955年 （昭和30年） 4月1日",
+      "obverse_design": "彩紋",
+      "reverse_design": "彩紋",
+      "size_mm": "68×132",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "A百円券",
+      "nickname": "4次100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1946年 （昭和21年） 3月1日 ###",
+      "end_or_expiry_date": "1956年 （昭和31年） 6月5日",
+      "obverse_design": "聖徳太子 法隆寺夢殿 新円標識（ 瑞雲 ）",
+      "reverse_design": "法隆寺 西院伽藍全景",
+      "size_mm": "93×162",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "A十円券",
+      "nickname": "議事堂10円",
+      "face_value_yen": 10,
+      "issue_start_date": "1946年 （昭和21年） 3月1日 ###",
+      "end_or_expiry_date": "1955年 （昭和30年） 4月1日",
+      "obverse_design": "国会議事堂 鳳凰",
+      "reverse_design": "彩紋",
+      "size_mm": "76×140",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "い一円券",
+      "nickname": "中央武内1円",
+      "face_value_yen": 1,
+      "issue_start_date": "1943年 （昭和18年） 12月15日",
+      "end_or_expiry_date": "1958年 （昭和33年） 10月1日",
+      "obverse_design": "武内宿禰",
+      "reverse_design": "宇倍神社 拝殿",
+      "size_mm": "70×122",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "改造一円券",
+      "nickname": "漢数字1円 アラビア数字1円",
+      "face_value_yen": 1,
+      "issue_start_date": "1889年 （明治22年） 5月1日",
+      "end_or_expiry_date": "1958年 （昭和33年） 10月1日",
+      "obverse_design": "武内宿禰 兌換文言（日本語） 発行根拠文言 偽造変造罰則文言",
+      "reverse_design": "一円銀貨 兌換文言（英語）",
+      "size_mm": "85×145",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "旧一円券",
+      "nickname": "大黒1円",
+      "face_value_yen": 1,
+      "issue_start_date": "1885年 （明治18年） 9月8日",
+      "end_or_expiry_date": "1958年 （昭和33年） 10月1日",
+      "obverse_design": "大黒天 一円銀貨 兌換文言（日本語、英語） 発行根拠文言",
+      "reverse_design": "彩紋 偽造変造罰則文言",
+      "size_mm": "78×135",
+      "status": "発行終了（有効）"
+    },
+    {
+      "series_type": "A五銭券",
+      "nickname": "梅5銭",
+      "face_value_yen": 0.05,
+      "issue_start_date": "1948年 （昭和23年） 5月25日",
+      "end_or_expiry_date": "1953年 （昭和28年） 12月31日 (a)",
+      "obverse_design": "梅",
+      "reverse_design": "彩紋",
+      "size_mm": "48×94",
+      "status": "失効"
+    },
+    {
+      "series_type": "A拾錢券",
+      "nickname": "鳩10銭",
+      "face_value_yen": 0.1,
+      "issue_start_date": "1947年 （昭和22年） 9月5日",
+      "end_or_expiry_date": "1953年 （昭和28年） 12月31日 (a)",
+      "obverse_design": "鳩",
+      "reverse_design": "国会議事堂",
+      "size_mm": "52×100",
+      "status": "失効"
+    },
+    {
+      "series_type": "ろ百圓券",
+      "nickname": "3次100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1945年 （昭和20年） 8月17日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "聖徳太子",
+      "reverse_design": "法隆寺 西院伽藍全景",
+      "size_mm": "93×162",
+      "status": "失効"
+    },
+    {
+      "series_type": "ろ拾圓券",
+      "nickname": "4次10円",
+      "face_value_yen": 10,
+      "issue_start_date": "1945年 （昭和20年） 8月17日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "和気清麻呂",
+      "reverse_design": "護王神社 本殿",
+      "size_mm": "81×142",
+      "status": "失効"
+    },
+    {
+      "series_type": "甲千圓券",
+      "nickname": "日本武尊1000円",
+      "face_value_yen": 1000,
+      "issue_start_date": "1945年 （昭和20年） 8月17日 *",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "日本武尊 建部神社 本殿",
+      "reverse_design": "彩紋",
+      "size_mm": "100×172",
+      "status": "失効"
+    },
+    {
+      "series_type": "丙貳百圓券",
+      "nickname": "裏赤200円",
+      "face_value_yen": 200,
+      "issue_start_date": "1945年 （昭和20年） 8月16日 **",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "武内宿禰",
+      "reverse_design": "彩紋",
+      "size_mm": "97×188",
+      "status": "失効"
+    },
+    {
+      "series_type": "丁貳百圓券",
+      "nickname": "藤原200円",
+      "face_value_yen": 200,
+      "issue_start_date": "1945年 （昭和20年） 4月16日 ***",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "藤原鎌足 談山神社 拝殿",
+      "reverse_design": "談山神社 十三重塔",
+      "size_mm": "97×165",
+      "status": "失効"
+    },
+    {
+      "series_type": "い拾錢券",
+      "nickname": "八紘一宇10銭",
+      "face_value_yen": 0.1,
+      "issue_start_date": "1944年 （昭和19年） 11月1日",
+      "end_or_expiry_date": "1953年 （昭和28年） 12月31日 (a)",
+      "obverse_design": "八紘一宇塔",
+      "reverse_design": "彩紋",
+      "size_mm": "51×106",
+      "status": "失効"
+    },
+    {
+      "series_type": "い五錢券",
+      "nickname": "楠公5銭",
+      "face_value_yen": 0.05,
+      "issue_start_date": "1944年 （昭和19年） 11月1日",
+      "end_or_expiry_date": "1953年 （昭和28年） 12月31日 (a)",
+      "obverse_design": "楠木正成",
+      "reverse_design": "彩紋",
+      "size_mm": "48×100",
+      "status": "失効"
+    },
+    {
+      "series_type": "い百圓券",
+      "nickname": "2次100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1944年 （昭和19年） 3月20日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "聖徳太子 法隆寺夢殿",
+      "reverse_design": "法隆寺西院伽藍全景",
+      "size_mm": "93×163",
+      "status": "失効"
+    },
+    {
+      "series_type": "い拾圓券",
+      "nickname": "2次10円 (通し番号 有 ) 3次10円 (通し番号 無 )",
+      "face_value_yen": 10,
+      "issue_start_date": "1943年 （昭和18年） 12月15日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "和気清麻呂",
+      "reverse_design": "護王神社本殿",
+      "size_mm": "81×142",
+      "status": "失効"
+    },
+    {
+      "series_type": "ろ五圓券",
+      "nickname": "3次5円 (通し番号 有 ) 4次5円 (通し番号 無 )",
+      "face_value_yen": 5,
+      "issue_start_date": "1943年 （昭和18年） 12月15日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "菅原道真 北野神社 拝殿",
+      "reverse_design": "彩紋",
+      "size_mm": "76×132",
+      "status": "失効"
+    },
+    {
+      "series_type": "い五圓券",
+      "nickname": "2次5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1942年 （昭和17年） 1月6日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "菅原道真 北野神社拝殿",
+      "reverse_design": "彩紋",
+      "size_mm": "76×132",
+      "status": "失効"
+    },
+    {
+      "series_type": "乙貳拾圓券",
+      "nickname": "タテ書き20円",
+      "face_value_yen": 20,
+      "issue_start_date": "1931年 （昭和6年） 7月21日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "藤原鎌足 談山神社十三重塔",
+      "reverse_design": "談山神社 拝殿",
+      "size_mm": "87×152",
+      "status": "失効"
+    },
+    {
+      "series_type": "丙拾圓券",
+      "nickname": "1次10円",
+      "face_value_yen": 10,
+      "issue_start_date": "1930年 （昭和5年） 5月21日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "和気清麻呂",
+      "reverse_design": "護王神社本殿",
+      "size_mm": "81×142",
+      "status": "失効"
+    },
+    {
+      "series_type": "丁五圓券",
+      "nickname": "1次5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1930年 （昭和5年） 3月1日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "菅原道真 北野神社拝殿",
+      "reverse_design": "彩紋",
+      "size_mm": "76×132",
+      "status": "失効"
+    },
+    {
+      "series_type": "乙百圓券",
+      "nickname": "1次100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1930年 （昭和5年） 1月11日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "聖徳太子 法隆寺夢殿",
+      "reverse_design": "法隆寺西院伽藍全景",
+      "size_mm": "93×162",
+      "status": "失効"
+    },
+    {
+      "series_type": "乙貳百圓券",
+      "nickname": "裏白200円",
+      "face_value_yen": 200,
+      "issue_start_date": "1927年 （昭和2年） 4月25日",
+      "end_or_expiry_date": "1946年 （昭和21年） 3月2日 (b)",
+      "obverse_design": "彩紋",
+      "reverse_design": "印刷なし",
+      "size_mm": "73×123",
+      "status": "失効"
+    },
+    {
+      "series_type": "甲貳拾圓券",
+      "nickname": "横書き20円",
+      "face_value_yen": 20,
+      "issue_start_date": "1917年 （大正6年） 11月20日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "菅原道真",
+      "reverse_design": "北野神社拝殿",
+      "size_mm": "86×149",
+      "status": "失効"
+    },
+    {
+      "series_type": "丙五圓券",
+      "nickname": "大正武内5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1916年 （大正5年） 12月15日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "武内宿禰 宇倍神社 拝殿",
+      "reverse_design": "彩紋",
+      "size_mm": "73×130",
+      "status": "失効"
+    },
+    {
+      "series_type": "乙拾圓券",
+      "nickname": "左和気10円",
+      "face_value_yen": 10,
+      "issue_start_date": "1915年 （大正4年） 5月1日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "和気清麻呂 護王神社本殿",
+      "reverse_design": "彩紋",
+      "size_mm": "89×139",
+      "status": "失効"
+    },
+    {
+      "series_type": "乙五圓券",
+      "nickname": "透し大黒5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1910年 （明治43年） 9月1日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "菅原道真",
+      "reverse_design": "北野神社拝殿",
+      "size_mm": "78×136",
+      "status": "失効"
+    },
+    {
+      "series_type": "甲百圓券",
+      "nickname": "裏紫100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1900年 （明治33年） 12月25日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "藤原鎌足 談山神社全景",
+      "reverse_design": "日本銀行本店本館",
+      "size_mm": "104×180",
+      "status": "失効"
+    },
+    {
+      "series_type": "甲拾圓券",
+      "nickname": "裏猪10円",
+      "face_value_yen": 10,
+      "issue_start_date": "1899年 （明治32年） 10月1日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "和気清麻呂 護王神社拝殿",
+      "reverse_design": "猪",
+      "size_mm": "96×159",
+      "status": "失効"
+    },
+    {
+      "series_type": "甲五圓券",
+      "nickname": "中央武内5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1899年 （明治32年） 4月1日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "武内宿禰 宇倍神社全景",
+      "reverse_design": "彩紋",
+      "size_mm": "85×146",
+      "status": "失効"
+    },
+    {
+      "series_type": "改造百圓券",
+      "nickname": "めがね100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1891年 （明治24年） 11月15日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "藤原鎌足",
+      "reverse_design": "彩紋",
+      "size_mm": "130×210",
+      "status": "失効"
+    },
+    {
+      "series_type": "改造拾圓券",
+      "nickname": "表猪10円",
+      "face_value_yen": 10,
+      "issue_start_date": "1890年 （明治23年） 9月12日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "和気清麻呂 猪",
+      "reverse_design": "彩紋",
+      "size_mm": "100×169",
+      "status": "失効"
+    },
+    {
+      "series_type": "改造五圓券",
+      "nickname": "分銅5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1888年 （明治21年） 12月3日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "菅原道真 分銅",
+      "reverse_design": "彩紋",
+      "size_mm": "95×159",
+      "status": "失効"
+    },
+    {
+      "series_type": "旧五圓券",
+      "nickname": "裏大黒5円",
+      "face_value_yen": 5,
+      "issue_start_date": "1886年 （明治19年） 1月4日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "彩紋",
+      "reverse_design": "大黒天",
+      "size_mm": "87×152",
+      "status": "失効"
+    },
+    {
+      "series_type": "旧百圓券",
+      "nickname": "大黒100円",
+      "face_value_yen": 100,
+      "issue_start_date": "1885年 （明治18年） 9月8日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "大黒天",
+      "reverse_design": "彩紋",
+      "size_mm": "116×186",
+      "status": "失効"
+    },
+    {
+      "series_type": "旧拾圓券",
+      "nickname": "大黒10円",
+      "face_value_yen": 10,
+      "issue_start_date": "1885年 （明治18年） 5月9日",
+      "end_or_expiry_date": "1939年 （昭和14年） 3月31日 (c)",
+      "obverse_design": "大黒天",
+      "reverse_design": "彩紋",
+      "size_mm": "93×156",
+      "status": "失効"
+    }
+  ],
+  "meta": {
+    "title": "日本銀行券の一覧（現在発行中・発行終了・失効券） - Free Download",
+    "description": "現在発行中のF号券・E号券から過去に発行されたD号券・C号券・B号券・A号券・兌換券までの日本銀行券一覧。額面、通称、発行開始日、表裏の図案、寸法、有効区分を収録。 Contains 56 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本銀行券の一覧（現在発行中・発行終了・失効券） | ListBase",
+    "seo_description": "Download 日本銀行券の一覧（現在発行中・発行終了・失効券） — 56 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 56 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
