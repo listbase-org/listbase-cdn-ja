@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-18T02:26:50.404Z",
-  "total_datasets": 682,
-  "total_records": 478808,
+  "generated": "2026-12-18T02:27:01.123Z",
+  "total_datasets": 683,
+  "total_records": 478841,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -8195,6 +8195,36 @@
         "xlsx": {
           "name": "ja-seii-taishogun_JA.xlsx",
           "size": 11458
+        }
+      }
+    },
+    {
+      "id": "ja-sessho-kanpaku-ichiran",
+      "name": "歴代摂政・関白一覧",
+      "category": "history",
+      "record_count": 33,
+      "columns": [
+        "person_number",
+        "name",
+        "sessho_order",
+        "kanpaku_order",
+        "term",
+        "rank_office",
+        "notes",
+        "emperor",
+        "era"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 18146,
+      "files": {
+        "csv": {
+          "name": "ja-sessho-kanpaku-ichiran_JA.csv",
+          "size": 10255
+        },
+        "xlsx": {
+          "name": "ja-sessho-kanpaku-ichiran_JA.xlsx",
+          "size": 9172
         }
       }
     },

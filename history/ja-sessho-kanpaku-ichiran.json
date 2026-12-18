@@ -1,0 +1,434 @@
+{
+  "id": "ja-sessho-kanpaku-ichiran",
+  "name": "歴代摂政・関白一覧",
+  "title": "歴代摂政・関白一覧",
+  "description": "飛鳥時代から幕末（慶応3年）までの歴代摂政・関白の一覧。任官者、代数、在任期間、期間中の官位、在官時の天皇、時代区分を収録。",
+  "category": "history",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "person_number",
+      "label": "Person Number",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "sessho_order",
+      "label": "Sessho Order",
+      "type": "string"
+    },
+    {
+      "key": "kanpaku_order",
+      "label": "Kanpaku Order",
+      "type": "string"
+    },
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "rank_office",
+      "label": "Rank Office",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    },
+    {
+      "key": "emperor",
+      "label": "Emperor",
+      "type": "string"
+    },
+    {
+      "key": "era",
+      "label": "Era",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "未設置",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "推古",
+      "era": "飛鳥時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "未設置",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "舒明",
+      "era": "飛鳥時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "未設置",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "皇極",
+      "era": "飛鳥時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "未設置",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "孝徳",
+      "era": "飛鳥時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "未設置",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "天智",
+      "era": "飛鳥時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "未設置",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "弘文",
+      "era": "飛鳥時代"
+    },
+    {
+      "person_number": "-",
+      "name": "以降永く任官無し",
+      "sessho_order": "以降永く任官無し",
+      "kanpaku_order": "以降永く任官無し",
+      "term": "以降永く任官無し",
+      "rank_office": "以降永く任官無し",
+      "notes": "以降永く任官無し",
+      "emperor": "",
+      "era": "飛鳥時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "良房嫡男の 基経 が事実上の摂政。",
+      "emperor": "清和",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "一説には、基経が関白に留任したとも。",
+      "emperor": "光孝",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "一説には、基経が関白に留任したとも。",
+      "emperor": "宇多",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "基経の死後は、宇多天皇による親政（ 寛平の治 ）が行われ、関白は設置されず。",
+      "emperor": "宇多",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "醍醐天皇による親政（ 延喜の治 ）。基経嫡男の 時平 が事実上の関白。",
+      "emperor": "醍醐",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "村上天皇の親政（ 天暦の治 ）。忠平嫡男の 実頼 が事実上の関白。",
+      "emperor": "村上",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "兼家五男の 道長 が関白職を敬遠し、 内覧 として朝廷を主催。",
+      "emperor": "一条",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "兼家五男の 道長 が関白職を敬遠し、 内覧 として朝廷を主催。",
+      "emperor": "三条",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "師通嫡男の 忠実 は若年で大臣未経験（権大納言）であったため、内覧に留まる。この間に摂関家に代わって白河上皇の権力が強まり、 院政 への道が開かれる。",
+      "emperor": "堀河",
+      "era": "平安時代"
+    },
+    {
+      "person_number": "-",
+      "name": "官職なし",
+      "sessho_order": "官職なし",
+      "kanpaku_order": "官職なし",
+      "term": "官職なし",
+      "rank_office": "官職なし",
+      "notes": "後醍醐天皇による親政（ 建武の新政 ）。親政の精神に則り、摂関職を廃絶する。後に、 足利尊氏 による反乱（ 延元の乱 ）に敗れ、親政は崩壊する。",
+      "emperor": "後醍醐",
+      "era": "鎌倉時代"
+    },
+    {
+      "person_number": "-",
+      "name": "建武3年12月28日（1337年1月30日）、後醍醐天皇が吉野で自身の皇位と自身主宰の朝廷の正統性を宣言。南北朝時代の始め。",
+      "sessho_order": "建武3年12月28日（1337年1月30日）、後醍醐天皇が吉野で自身の皇位と自身主宰の朝廷の正統性を宣言。南北朝時代の始め。",
+      "kanpaku_order": "建武3年12月28日（1337年1月30日）、後醍醐天皇が吉野で自身の皇位と自身主宰の朝廷の正統性を宣言。南北朝時代の始め。",
+      "term": "建武3年12月28日（1337年1月30日）、後醍醐天皇が吉野で自身の皇位と自身主宰の朝廷の正統性を宣言。南北朝時代の始め。",
+      "rank_office": "建武3年12月28日（1337年1月30日）、後醍醐天皇が吉野で自身の皇位と自身主宰の朝廷の正統性を宣言。南北朝時代の始め。",
+      "notes": "建武3年12月28日（1337年1月30日）、後醍醐天皇が吉野で自身の皇位と自身主宰の朝廷の正統性を宣言。南北朝時代の始め。",
+      "emperor": "建武3年12月28日（1337年1月30日）、後醍醐天皇が吉野で自身の皇位と自身主宰の朝廷の正統性を宣言。南北朝時代の始め。",
+      "era": "鎌倉時代"
+    },
+    {
+      "person_number": "-",
+      "name": "補任記録が残されておらず、不明な点が多いが、根本史料に基づいて復元を試みると、およそ以下のとおりになるという 。",
+      "sessho_order": "補任記録が残されておらず、不明な点が多いが、根本史料に基づいて復元を試みると、およそ以下のとおりになるという 。",
+      "kanpaku_order": "補任記録が残されておらず、不明な点が多いが、根本史料に基づいて復元を試みると、およそ以下のとおりになるという 。",
+      "term": "補任記録が残されておらず、不明な点が多いが、根本史料に基づいて復元を試みると、およそ以下のとおりになるという 。",
+      "rank_office": "補任記録が残されておらず、不明な点が多いが、根本史料に基づいて復元を試みると、およそ以下のとおりになるという 。",
+      "notes": "補任記録が残されておらず、不明な点が多いが、根本史料に基づいて復元を試みると、およそ以下のとおりになるという 。",
+      "emperor": "",
+      "era": "南朝"
+    },
+    {
+      "person_number": "-",
+      "name": "官職なし",
+      "sessho_order": "官職なし",
+      "kanpaku_order": "官職なし",
+      "term": "官職なし",
+      "rank_office": "官職なし",
+      "notes": "建武の新政の精神に則り、摂関職を置かず。",
+      "emperor": "後醍醐",
+      "era": "南朝"
+    },
+    {
+      "person_number": "-",
+      "name": "官職なし",
+      "sessho_order": "官職なし",
+      "kanpaku_order": "官職なし",
+      "term": "官職なし",
+      "rank_office": "官職なし",
+      "notes": "建武の新政の精神に則り、摂関職を置かず。",
+      "emperor": "後村上",
+      "era": "南朝"
+    },
+    {
+      "person_number": "-",
+      "name": "元中9年閏10月5日（1392年11月19日）、南朝の後亀山天皇が北朝の後小松天皇の譲位する形で両朝一統が実現（ 明徳の和約 ）。南北朝時代は終焉し、官職も北朝のそれに一統される。",
+      "sessho_order": "元中9年閏10月5日（1392年11月19日）、南朝の後亀山天皇が北朝の後小松天皇の譲位する形で両朝一統が実現（ 明徳の和約 ）。南北朝時代は終焉し、官職も北朝のそれに一統される。",
+      "kanpaku_order": "元中9年閏10月5日（1392年11月19日）、南朝の後亀山天皇が北朝の後小松天皇の譲位する形で両朝一統が実現（ 明徳の和約 ）。南北朝時代は終焉し、官職も北朝のそれに一統される。",
+      "term": "元中9年閏10月5日（1392年11月19日）、南朝の後亀山天皇が北朝の後小松天皇の譲位する形で両朝一統が実現（ 明徳の和約 ）。南北朝時代は終焉し、官職も北朝のそれに一統される。",
+      "rank_office": "元中9年閏10月5日（1392年11月19日）、南朝の後亀山天皇が北朝の後小松天皇の譲位する形で両朝一統が実現（ 明徳の和約 ）。南北朝時代は終焉し、官職も北朝のそれに一統される。",
+      "notes": "元中9年閏10月5日（1392年11月19日）、南朝の後亀山天皇が北朝の後小松天皇の譲位する形で両朝一統が実現（ 明徳の和約 ）。南北朝時代は終焉し、官職も北朝のそれに一統される。",
+      "emperor": "元中9年閏10月5日（1392年11月19日）、南朝の後亀山天皇が北朝の後小松天皇の譲位する形で両朝一統が実現（ 明徳の和約 ）。南北朝時代は終焉し、官職も北朝のそれに一統される。",
+      "era": "南朝"
+    },
+    {
+      "person_number": "-",
+      "name": "正平一統",
+      "sessho_order": "正平一統",
+      "kanpaku_order": "正平一統",
+      "term": "正平一統",
+      "rank_office": "正平一統",
+      "notes": "正平一統",
+      "emperor": "正平一統",
+      "era": "北朝（京都朝廷、持明院統）"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "任官者なし",
+      "term": "任官者なし",
+      "rank_office": "任官者なし",
+      "notes": "秀吉は嫡男 秀頼 の成長まで他の摂関任官を許さず、秀吉没後暫くの間まで空位が続く。",
+      "emperor": "後陽成",
+      "era": "安土桃山時代"
+    },
+    {
+      "person_number": "-",
+      "name": "官職なし",
+      "sessho_order": "官職なし",
+      "kanpaku_order": "官職なし",
+      "term": "官職なし",
+      "rank_office": "官職なし",
+      "notes": "慶応3年12月9日（1868年1月3日）、王政復古の大号令を渙発。摂関職は廃絶される。",
+      "emperor": "明治",
+      "era": "江戸時代"
+    },
+    {
+      "person_number": "-",
+      "name": "1889年（明治22年）11月3日、大日本帝国憲法発布に併せて皇室典範を制定、摂政職のみ復活する。",
+      "sessho_order": "1889年（明治22年）11月3日、大日本帝国憲法発布に併せて皇室典範を制定、摂政職のみ復活する。",
+      "kanpaku_order": "1889年（明治22年）11月3日、大日本帝国憲法発布に併せて皇室典範を制定、摂政職のみ復活する。",
+      "term": "1889年（明治22年）11月3日、大日本帝国憲法発布に併せて皇室典範を制定、摂政職のみ復活する。",
+      "rank_office": "1889年（明治22年）11月3日、大日本帝国憲法発布に併せて皇室典範を制定、摂政職のみ復活する。",
+      "notes": "1889年（明治22年）11月3日、大日本帝国憲法発布に併せて皇室典範を制定、摂政職のみ復活する。",
+      "emperor": "1889年（明治22年）11月3日、大日本帝国憲法発布に併せて皇室典範を制定、摂政職のみ復活する。",
+      "era": "大日本帝国憲法国制下"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "官職なし",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "明治",
+      "era": "大日本帝国憲法国制下"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "官職なし",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "大正",
+      "era": "大日本帝国憲法国制下"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "官職なし",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "昭和",
+      "era": "大日本帝国憲法国制下"
+    },
+    {
+      "person_number": "-",
+      "name": "1947年（昭和22年）1月16日、日本国憲法発布に先んじて皇室典範を改正する。",
+      "sessho_order": "1947年（昭和22年）1月16日、日本国憲法発布に先んじて皇室典範を改正する。",
+      "kanpaku_order": "1947年（昭和22年）1月16日、日本国憲法発布に先んじて皇室典範を改正する。",
+      "term": "1947年（昭和22年）1月16日、日本国憲法発布に先んじて皇室典範を改正する。",
+      "rank_office": "1947年（昭和22年）1月16日、日本国憲法発布に先んじて皇室典範を改正する。",
+      "notes": "1947年（昭和22年）1月16日、日本国憲法発布に先んじて皇室典範を改正する。",
+      "emperor": "1947年（昭和22年）1月16日、日本国憲法発布に先んじて皇室典範を改正する。",
+      "era": "日本国憲法国制下"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "官職なし",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "昭和",
+      "era": "日本国憲法国制下"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "官職なし",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "明仁",
+      "era": "日本国憲法国制下"
+    },
+    {
+      "person_number": "-",
+      "name": "任官者なし",
+      "sessho_order": "任官者なし",
+      "kanpaku_order": "官職なし",
+      "term": "",
+      "rank_office": "",
+      "notes": "",
+      "emperor": "徳仁",
+      "era": "日本国憲法国制下"
+    }
+  ],
+  "meta": {
+    "title": "歴代摂政・関白一覧 - Free Download",
+    "description": "飛鳥時代から幕末（慶応3年）までの歴代摂政・関白の一覧。任官者、代数、在任期間、期間中の官位、在官時の天皇、時代区分を収録。 Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "歴代摂政・関白一覧 | ListBase",
+    "seo_description": "Download 歴代摂政・関白一覧 — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
