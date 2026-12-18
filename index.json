@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-18T02:27:01.123Z",
-  "total_datasets": 683,
-  "total_records": 478841,
+  "generated": "2026-12-18T02:27:12.544Z",
+  "total_datasets": 684,
+  "total_records": 478888,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -7579,6 +7579,32 @@
         "xlsx": {
           "name": "ja-gan-bui-betsu-juni_JA.xlsx",
           "size": 7012
+        }
+      }
+    },
+    {
+      "id": "ja-hokenjo-seireishi",
+      "name": "保健所政令市一覧（都道府県・所管厚生局別）",
+      "category": "health",
+      "record_count": 47,
+      "columns": [
+        "regional_bureau",
+        "prefecture",
+        "designated_cities",
+        "core_cities",
+        "special_cities"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11466,
+      "files": {
+        "csv": {
+          "name": "ja-hokenjo-seireishi_JA.csv",
+          "size": 3563
+        },
+        "xlsx": {
+          "name": "ja-hokenjo-seireishi_JA.xlsx",
+          "size": 8789
         }
       }
     },

@@ -1,0 +1,380 @@
+{
+  "id": "ja-hokenjo-seireishi",
+  "name": "保健所政令市一覧（都道府県・所管厚生局別）",
+  "title": "保健所政令市一覧（都道府県・所管厚生局別）",
+  "description": "都道府県別・所管厚生局別の保健所設置市（政令指定都市・中核市・三号市）一覧。",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "regional_bureau",
+      "label": "Regional Bureau",
+      "type": "string"
+    },
+    {
+      "key": "prefecture",
+      "label": "Prefecture",
+      "type": "string"
+    },
+    {
+      "key": "designated_cities",
+      "label": "Designated Cities",
+      "type": "string"
+    },
+    {
+      "key": "core_cities",
+      "label": "Core Cities",
+      "type": "string"
+    },
+    {
+      "key": "special_cities",
+      "label": "Special Cities",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "regional_bureau": "北海道厚生局",
+      "prefecture": "北海道",
+      "designated_cities": "札幌市",
+      "core_cities": "函館市 旭川市",
+      "special_cities": "小樽市"
+    },
+    {
+      "regional_bureau": "東北厚生局",
+      "prefecture": "青森県",
+      "designated_cities": "",
+      "core_cities": "青森市 八戸市 （2017年1月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東北厚生局",
+      "prefecture": "岩手県",
+      "designated_cities": "",
+      "core_cities": "盛岡市 （2008年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東北厚生局",
+      "prefecture": "宮城県",
+      "designated_cities": "仙台市",
+      "core_cities": "",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東北厚生局",
+      "prefecture": "秋田県",
+      "designated_cities": "",
+      "core_cities": "秋田市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東北厚生局",
+      "prefecture": "山形県",
+      "designated_cities": "",
+      "core_cities": "山形市 （2019年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東北厚生局",
+      "prefecture": "福島県",
+      "designated_cities": "",
+      "core_cities": "郡山市 いわき市 福島市 （2018年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "茨城県",
+      "designated_cities": "",
+      "core_cities": "水戸市 （2020年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "栃木県",
+      "designated_cities": "",
+      "core_cities": "宇都宮市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "群馬県",
+      "designated_cities": "",
+      "core_cities": "前橋市 （2009年4月） 高崎市 （2011年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "埼玉県",
+      "designated_cities": "さいたま市",
+      "core_cities": "川越市 （2003年4月） 越谷市 （2015年4月） 川口市 （2018年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "千葉県",
+      "designated_cities": "千葉市",
+      "core_cities": "船橋市 柏市 （2008年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "東京都",
+      "designated_cities": "",
+      "core_cities": "八王子市 （2015年4月）",
+      "special_cities": "町田市 （2011年4月）"
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "神奈川県",
+      "designated_cities": "横浜市 川崎市 相模原市 （2010年4月）",
+      "core_cities": "横須賀市",
+      "special_cities": "藤沢市 （2006年4月） 茅ヶ崎市 （2017年4月）"
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "新潟県",
+      "designated_cities": "新潟市",
+      "core_cities": "",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "山梨県",
+      "designated_cities": "",
+      "core_cities": "甲府市 （2019年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "関東信越厚生局",
+      "prefecture": "長野県",
+      "designated_cities": "",
+      "core_cities": "長野市 松本市 （2021年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東海北陸厚生局",
+      "prefecture": "富山県",
+      "designated_cities": "",
+      "core_cities": "富山市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東海北陸厚生局",
+      "prefecture": "石川県",
+      "designated_cities": "",
+      "core_cities": "金沢市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東海北陸厚生局",
+      "prefecture": "岐阜県",
+      "designated_cities": "",
+      "core_cities": "岐阜市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東海北陸厚生局",
+      "prefecture": "静岡県",
+      "designated_cities": "静岡市 浜松市",
+      "core_cities": "",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東海北陸厚生局",
+      "prefecture": "愛知県",
+      "designated_cities": "名古屋市",
+      "core_cities": "豊橋市 岡崎市 豊田市 一宮市 （2021年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "東海北陸厚生局",
+      "prefecture": "三重県",
+      "designated_cities": "",
+      "core_cities": "",
+      "special_cities": "四日市市"
+    },
+    {
+      "regional_bureau": "近畿厚生局",
+      "prefecture": "福井県",
+      "designated_cities": "",
+      "core_cities": "福井市 （2019年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "近畿厚生局",
+      "prefecture": "滋賀県",
+      "designated_cities": "",
+      "core_cities": "大津市 （2009年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "近畿厚生局",
+      "prefecture": "京都府",
+      "designated_cities": "京都市",
+      "core_cities": "",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "近畿厚生局",
+      "prefecture": "大阪府",
+      "designated_cities": "大阪市 堺市",
+      "core_cities": "東大阪市 高槻市 豊中市 （2012年4月） 枚方市 （2014年4月） 八尾市 （2018年4月） 寝屋川市 （2019年4月） 吹田市 （2020年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "近畿厚生局",
+      "prefecture": "兵庫県",
+      "designated_cities": "神戸市",
+      "core_cities": "姫路市 西宮市 （2008年4月） 尼崎市 （2009年4月） 明石市 （2018年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "近畿厚生局",
+      "prefecture": "奈良県",
+      "designated_cities": "",
+      "core_cities": "奈良市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "近畿厚生局",
+      "prefecture": "和歌山県",
+      "designated_cities": "",
+      "core_cities": "和歌山市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "鳥取県",
+      "designated_cities": "",
+      "core_cities": "鳥取市 （2018年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "島根県",
+      "designated_cities": "",
+      "core_cities": "松江市 （2018年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "岡山県",
+      "designated_cities": "岡山市 （2009年4月）",
+      "core_cities": "倉敷市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "広島県",
+      "designated_cities": "広島市",
+      "core_cities": "福山市 呉市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "山口県",
+      "designated_cities": "",
+      "core_cities": "下関市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "徳島県",
+      "designated_cities": "",
+      "core_cities": "",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "香川県",
+      "designated_cities": "",
+      "core_cities": "高松市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "愛媛県",
+      "designated_cities": "",
+      "core_cities": "松山市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "中国四国厚生局",
+      "prefecture": "高知県",
+      "designated_cities": "",
+      "core_cities": "高知市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "福岡県",
+      "designated_cities": "福岡市 北九州市",
+      "core_cities": "久留米市 （2008年4月）",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "佐賀県",
+      "designated_cities": "",
+      "core_cities": "",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "長崎県",
+      "designated_cities": "",
+      "core_cities": "長崎市 佐世保市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "熊本県",
+      "designated_cities": "熊本市 （2012年4月）",
+      "core_cities": "",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "大分県",
+      "designated_cities": "",
+      "core_cities": "大分市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "宮崎県",
+      "designated_cities": "",
+      "core_cities": "宮崎市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "鹿児島県",
+      "designated_cities": "",
+      "core_cities": "鹿児島市",
+      "special_cities": ""
+    },
+    {
+      "regional_bureau": "九州厚生局",
+      "prefecture": "沖縄県",
+      "designated_cities": "",
+      "core_cities": "那覇市 （2013年4月）",
+      "special_cities": ""
+    }
+  ],
+  "meta": {
+    "title": "保健所政令市一覧（都道府県・所管厚生局別） - Free Download",
+    "description": "都道府県別・所管厚生局別の保健所設置市（政令指定都市・中核市・三号市）一覧。 Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "保健所政令市一覧（都道府県・所管厚生局別） | ListBase",
+    "seo_description": "Download 保健所政令市一覧（都道府県・所管厚生局別） — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
