@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-19T02:33:32.968Z",
-  "total_datasets": 685,
-  "total_records": 478938,
+  "generated": "2026-12-19T02:33:47.048Z",
+  "total_datasets": 686,
+  "total_records": 479043,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "education",
@@ -1079,6 +1079,33 @@
         "xlsx": {
           "name": "ja-nikkei225-kosei-meigara_JA.xlsx",
           "size": 14042
+        }
+      }
+    },
+    {
+      "id": "ja-rekidai-tsusho-keizai-sangyo-daijin",
+      "name": "歴代通商産業大臣・経済産業大臣一覧",
+      "category": "economy",
+      "record_count": 105,
+      "columns": [
+        "post",
+        "number",
+        "name",
+        "cabinet",
+        "appointed",
+        "party"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/経済産業大臣",
+      "updated": "2026-12",
+      "size": 27631,
+      "files": {
+        "csv": {
+          "name": "ja-rekidai-tsusho-keizai-sangyo-daijin_JA.csv",
+          "size": 13918
+        },
+        "xlsx": {
+          "name": "ja-rekidai-tsusho-keizai-sangyo-daijin_JA.xlsx",
+          "size": 12034
         }
       }
     },
