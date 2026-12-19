@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-18T02:27:12.544Z",
-  "total_datasets": 684,
-  "total_records": 478888,
+  "generated": "2026-12-19T02:33:32.968Z",
+  "total_datasets": 685,
+  "total_records": 478938,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -8676,6 +8676,29 @@
         "xlsx": {
           "name": "ja-bengoshikai_JA.xlsx",
           "size": 8265
+        }
+      }
+    },
+    {
+      "id": "ja-chiho-kensatsucho-ichiran",
+      "name": "日本の地方検察庁一覧",
+      "category": "law",
+      "record_count": 50,
+      "columns": [
+        "name",
+        "special_investigation_department"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/検察庁",
+      "updated": "2026-12",
+      "size": 6240,
+      "files": {
+        "csv": {
+          "name": "ja-chiho-kensatsucho-ichiran_JA.csv",
+          "size": 1427
+        },
+        "xlsx": {
+          "name": "ja-chiho-kensatsucho-ichiran_JA.xlsx",
+          "size": 7655
         }
       }
     },

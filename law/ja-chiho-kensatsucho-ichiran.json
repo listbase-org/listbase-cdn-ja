@@ -1,0 +1,236 @@
+{
+  "id": "ja-chiho-kensatsucho-ichiran",
+  "name": "日本の地方検察庁一覧",
+  "title": "日本の地方検察庁一覧",
+  "description": "日本の地方検察庁（50庁）の一覧。特別捜査部を置く地方検察庁にはその旨を記載。",
+  "category": "law",
+  "source": "https://ja.wikipedia.org/wiki/検察庁",
+  "source_url": "https://ja.wikipedia.org/wiki/検察庁",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "special_investigation_department",
+      "label": "Special Investigation Department",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "札幌地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "函館地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "旭川地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "釧路地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "青森地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "盛岡地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "仙台地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "秋田地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "山形地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "福島地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "水戸地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "宇都宮地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "前橋地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "さいたま地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "千葉地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "東京地方検察庁",
+      "special_investigation_department": "あり"
+    },
+    {
+      "name": "横浜地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "新潟地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "富山地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "金沢地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "福井地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "甲府地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "長野地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "岐阜地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "静岡地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "名古屋地方検察庁",
+      "special_investigation_department": "あり"
+    },
+    {
+      "name": "津地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "大津地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "京都地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "大阪地方検察庁",
+      "special_investigation_department": "あり"
+    },
+    {
+      "name": "神戸地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "奈良地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "和歌山地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "鳥取地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "松江地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "岡山地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "広島地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "山口地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "徳島地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "高松地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "松山地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "高知地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "福岡地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "佐賀地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "長崎地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "熊本地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "大分地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "宮崎地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "鹿児島地方検察庁",
+      "special_investigation_department": ""
+    },
+    {
+      "name": "那覇地方検察庁",
+      "special_investigation_department": ""
+    }
+  ],
+  "meta": {
+    "title": "日本の地方検察庁一覧 - Free Download",
+    "description": "日本の地方検察庁（50庁）の一覧。特別捜査部を置く地方検察庁にはその旨を記載。 Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の地方検察庁一覧 | ListBase",
+    "seo_description": "Download 日本の地方検察庁一覧 — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/検察庁"
+    ]
+  }
+}
