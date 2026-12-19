@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-19T02:33:47.048Z",
-  "total_datasets": 686,
-  "total_records": 479043,
+  "generated": "2026-12-19T02:34:01.585Z",
+  "total_datasets": 687,
+  "total_records": 479063,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -9404,6 +9404,33 @@
         "xlsx": {
           "name": "ja-todofuken-minka_JA.xlsx",
           "size": 9140
+        }
+      }
+    },
+    {
+      "id": "ja-tokyo-ongakusai-jusho",
+      "name": "東京音楽祭 歴代受賞者一覧",
+      "category": "music",
+      "record_count": 20,
+      "columns": [
+        "edition",
+        "year",
+        "winner",
+        "winning_song",
+        "overseas_participants",
+        "domestic_participants"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/東京音楽祭",
+      "updated": "2026-12",
+      "size": 10133,
+      "files": {
+        "csv": {
+          "name": "ja-tokyo-ongakusai-jusho_JA.csv",
+          "size": 5452
+        },
+        "xlsx": {
+          "name": "ja-tokyo-ongakusai-jusho_JA.xlsx",
+          "size": 9608
         }
       }
     },

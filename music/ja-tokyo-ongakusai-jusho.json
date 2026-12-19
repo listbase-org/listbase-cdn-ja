@@ -1,0 +1,216 @@
+{
+  "id": "ja-tokyo-ongakusai-jusho",
+  "name": "東京音楽祭 歴代受賞者一覧",
+  "title": "東京音楽祭 歴代受賞者一覧",
+  "description": "東京音楽祭（1972年〜1992年）の回・開催年ごとの受賞者、受賞曲、主な海外・国内参加アーティストの一覧。",
+  "category": "music",
+  "source": "https://ja.wikipedia.org/wiki/東京音楽祭",
+  "source_url": "https://ja.wikipedia.org/wiki/東京音楽祭",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "winning_song",
+      "label": "Winning Song",
+      "type": "string"
+    },
+    {
+      "key": "overseas_participants",
+      "label": "Overseas Participants",
+      "type": "string"
+    },
+    {
+      "key": "domestic_participants",
+      "label": "Domestic Participants",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "第1回 （ 1972年 ）",
+      "year": 1972,
+      "winner": "雪村いづみ",
+      "winning_song": "「わたしは泣かない」",
+      "overseas_participants": "フリオ・イグレシアス リック・スプリングフィールド アイク・コール （ 英語版 ）",
+      "domestic_participants": "水原弘 伊東ゆかり 尾崎紀世彦 布施明 トワ・エ・モワ"
+    },
+    {
+      "edition": "第2回 （ 1973年 ）",
+      "year": 1973,
+      "winner": "ミッキー・ニューベリー （ 英語版 ）",
+      "winning_song": "「祈りの詩」",
+      "overseas_participants": "オリビア・ニュートン＝ジョン グラシェラ・スサーナ ポール・ウィリアムス リンダ・パール （ 英語版 ） リンジー・ディ・ポール",
+      "domestic_participants": "坂本スミ子 森山良子 尾崎紀世彦 布施明 鹿内孝"
+    },
+    {
+      "edition": "第3回 （ 1974年 ）",
+      "year": 1974,
+      "winner": "ルネ・シマール",
+      "winning_song": "「 ミドリ色の屋根 」",
+      "overseas_participants": "マリー・トラヴァース ザ・スリー・ディグリーズ スーザン・アントン ムスリム・マゴマエフ （マガマエフ）",
+      "domestic_participants": "ザ・ピーナッツ 布施明 五木ひろし"
+    },
+    {
+      "edition": "第4回 （ 1975年 ）",
+      "year": 1975,
+      "winner": "モーリン・マクガヴァン （ 英語版 ）",
+      "winning_song": "「わたしの勲章」",
+      "overseas_participants": "コモドアーズ シスター・スレッジ （ 英語版 ） アストラッド・ジルベルト",
+      "domestic_participants": "しばたはつみ 布施明 五木ひろし アグネス・チャン"
+    },
+    {
+      "edition": "第5回 （ 1976年 ）",
+      "year": 1976,
+      "winner": "ナタリー・コール",
+      "winning_song": "「ミスター・メロディ」",
+      "overseas_participants": "ポインター・シスターズ タニヤ・タッカー （ 英語版 ） ルーファス （ 英語版 ）",
+      "domestic_participants": "梓みちよ フォーリーブス 西城秀樹 田山雅充"
+    },
+    {
+      "edition": "第6回 （ 1977年 ）",
+      "year": 1977,
+      "winner": "マリリン・マックー & ビリー・デイビス・ジュニア （ 英語版 ）",
+      "winning_song": "「ふたりの誓い」",
+      "overseas_participants": "キム・カーンズ マキシン・ナイチンゲール （ 英語版 ） ランナウェイズ",
+      "domestic_participants": "沢田研二 山口百恵 大橋純子 清水健太郎"
+    },
+    {
+      "edition": "第7回 （ 1978年 ）",
+      "year": 1978,
+      "winner": "アル・グリーン",
+      "winning_song": "「愛しのベル」",
+      "overseas_participants": "ケイト・ブッシュ エモーションズ デビー・ブーン （ 英語版 ）",
+      "domestic_participants": "布施明 西城秀樹 五輪真弓 渡辺真知子"
+    },
+    {
+      "edition": "第8回 （ 1979年 ）",
+      "year": 1979,
+      "winner": "リタ・クーリッジ",
+      "winning_song": "「あなたしか見えない」",
+      "overseas_participants": "テイスト・オブ・ハニー アル・ジャロウ セルジオ・メンデス &ブラジル88",
+      "domestic_participants": "ジュディ・オング 沢田研二 大橋純子 竹内まりや"
+    },
+    {
+      "edition": "第9回 （ 1980年 ）",
+      "year": 1980,
+      "winner": "ディオンヌ・ワーウィック",
+      "winning_song": "「思い出に生きる」",
+      "overseas_participants": "スタイリスティックス ザ・ドゥーリーズ カーラ・ボノフ エイミー・スチュアート （ 英語版 ）",
+      "domestic_participants": "小柳ルミ子 松崎しげる 宮本典子 岩崎良美"
+    },
+    {
+      "edition": "第10回 （ 1981年 ）",
+      "year": 1981,
+      "winner": "ノーランズ",
+      "winning_song": "「 セクシー・ミュージック 」",
+      "overseas_participants": "マンハッタンズ （ 英語版 ） レスリー・マッコーエン ランディ・クロフォード ジャーメイン・ジャクソン ビリー&ビーターズ",
+      "domestic_participants": "しばたはつみ 岩崎宏美 山下久美子 もんた&ブラザーズ SKY"
+    },
+    {
+      "edition": "第11回 （ 1982年 ）",
+      "year": 1982,
+      "winner": "ジョン・オバニオン",
+      "winning_song": "「君だけのバラード」",
+      "overseas_participants": "アンジー・ゴールド デイビー・ジョーンズ アレッサンドラ・ムッソリーニ",
+      "domestic_participants": "髙橋真梨子 泰葉 岩崎良美 クリエイション カプチーノ"
+    },
+    {
+      "edition": "第12回 （ 1983年 ）",
+      "year": 1983,
+      "winner": "ライオネル・リッチー ジョー・コッカー & ジェニファー・ウォーンズ",
+      "winning_song": "「ユー・アー」 「 愛と青春の旅だち （ 英語版 ） 」",
+      "overseas_participants": "コニー・スティーブンス （ 英語版 ） ビリー・フィールド （ 英語版 ） ナンシー・ウィルソン アニタ・ムイ",
+      "domestic_participants": "森進一 野口五郎 杉山清貴&オメガトライブ 倉橋ルイ子"
+    },
+    {
+      "edition": "第13回 （ 1984年 ）",
+      "year": 1984,
+      "winner": "ローラ・ブラニガン",
+      "winning_song": "「ラッキー・ワン」",
+      "overseas_participants": "リマール ピア・ザ・ドーラ コリンヌ・エルメス タコ",
+      "domestic_participants": "欧陽菲菲 西城秀樹 香坂みゆき 吉川晃司 清水宏次朗"
+    },
+    {
+      "edition": "第14回 （ 1985年 ）",
+      "year": 1985,
+      "winner": "クール・アンド・ザ・ギャング",
+      "winning_song": "「チェリッシュ」",
+      "overseas_participants": "メヌード デニース・ウィリアムス テリー・デサリオ",
+      "domestic_participants": "MIE 麻倉未稀 ZIG ZAG"
+    },
+    {
+      "edition": "第15回 （ 1986年 ）",
+      "year": 1986,
+      "winner": "マイアミ・サウンド・マシーン",
+      "winning_song": "「 コンガ 」",
+      "overseas_participants": "シャカタク エル・デバージ （ 英語版 ） （元 デバージ ） ナイロンズ （ 英語版 ）",
+      "domestic_participants": "小泉今日子 C-C-B 山下久美子 柳ジョージ"
+    },
+    {
+      "edition": "第16回 （ 1987年 ）",
+      "year": 1987,
+      "winner": "----",
+      "winning_song": "----",
+      "overseas_participants": "ザ・ジェッツ レスリー・チャン カッティング・クルー",
+      "domestic_participants": "森進一 早見優 THE SQUARE"
+    },
+    {
+      "edition": "第17回 （ 1988年 ）",
+      "year": 1988,
+      "winner": "----",
+      "winning_song": "----",
+      "overseas_participants": "ジョディ・ワトリー マイケル・フォーチュナティ レスリー・チャン テレサ・テン",
+      "domestic_participants": "荻野目洋子 浜田麻里 聖飢魔II VOW WOW 石黒ケイ"
+    },
+    {
+      "edition": "第18回 （ 1989年 ）",
+      "year": 1989,
+      "winner": "オフラ・ハザ",
+      "winning_song": "「Im Nin'alu」",
+      "overseas_participants": "アリッサ・ミラノ ウォズ (ノット・ウォズ) ジュリア・フォーダム ダニー・チャン",
+      "domestic_participants": "森川由加里 清水綾子"
+    },
+    {
+      "edition": "第19回 （ 1990年 ）",
+      "year": 1990,
+      "winner": "ウィルソン・フィリップス",
+      "winning_song": "「Hold On」",
+      "overseas_participants": "ボビー・マクファーリン 14カラット・ソウル シニータ ビル・チャンプリン",
+      "domestic_participants": "松岡英明 カブキロックス FUSE"
+    },
+    {
+      "edition": "第20回 （ 1992年 ）",
+      "year": 1992,
+      "winner": "スモーキー・マウンテン （ 英語版 ）",
+      "winning_song": "「 パライソ （ 英語版 ） 」",
+      "overseas_participants": "",
+      "domestic_participants": "バブルガム・ブラザーズ"
+    }
+  ],
+  "meta": {
+    "title": "東京音楽祭 歴代受賞者一覧 - Free Download",
+    "description": "東京音楽祭（1972年〜1992年）の回・開催年ごとの受賞者、受賞曲、主な海外・国内参加アーティストの一覧。 Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "東京音楽祭 歴代受賞者一覧 | ListBase",
+    "seo_description": "Download 東京音楽祭 歴代受賞者一覧 — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/東京音楽祭"
+    ]
+  }
+}
