@@ -1,0 +1,176 @@
+{
+  "id": "ja-senbei-shurui",
+  "name": "日本の主な煎餅の種類一覧",
+  "title": "日本の主な煎餅の種類一覧",
+  "description": "日本の主な煎餅を、煎餅・甘味煎餅・澱粉煎餅の種類別にまとめた一覧。",
+  "category": "food",
+  "source": "https://ja.wikipedia.org/wiki/%E7%85%8E%E9%A4%85",
+  "source_url": "https://ja.wikipedia.org/wiki/%E7%85%8E%E9%A4%85",
+  "updated": "2026-12",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "塩煎餅・醤油煎餅",
+      "type": "煎餅",
+      "description": "醤油 を塗って焼いた煎餅のことも塩煎餅という 。"
+    },
+    {
+      "name": "激辛煎餅",
+      "type": "煎餅",
+      "description": "東京都葛飾区 青戸 に本社を構える『 神田淡平 』発祥のとても辛い辛子煎餅。1986年度の流行語大賞にて『激辛』で銀賞を受賞。"
+    },
+    {
+      "name": "ぬれせんべい",
+      "type": "煎餅",
+      "description": "千葉県 銚子市 が発祥地であり、銚子名産の醤油を使用している"
+    },
+    {
+      "name": "田子作煎餅",
+      "type": "煎餅",
+      "description": ""
+    },
+    {
+      "name": "揚げ煎餅",
+      "type": "煎餅",
+      "description": "ぼんち揚、歌舞伎揚の商標で知られるうるち米を用いた丸いもののほか、綱揚げなど、餅米を用いたり、形状が異なるものもある"
+    },
+    {
+      "name": "ソフト煎餅・サラダ煎餅",
+      "type": "煎餅",
+      "description": "塩味で餅米を用いた揚げ煎餅をこう呼ぶことがある。「サラダ」とは焼いたあとに サラダ油 をからめている事から 。"
+    },
+    {
+      "name": "オランダせんべい",
+      "type": "煎餅",
+      "description": "山形県 酒田市"
+    },
+    {
+      "name": "おにぎりせんべい",
+      "type": "煎餅",
+      "description": "おにぎり のように三角形をした煎餅"
+    },
+    {
+      "name": "ソース煎餅",
+      "type": "煎餅",
+      "description": "小さいせんべいにソースで味付けをしたもの 駄菓子 の一つで、ソースやジャムなどを塗って食べるもの。露店で売られている事も多い。"
+    },
+    {
+      "name": "八百津せんべい",
+      "type": "甘味煎餅",
+      "description": "岐阜県 八百津町"
+    },
+    {
+      "name": "和歌浦煎餅",
+      "type": "甘味煎餅",
+      "description": ""
+    },
+    {
+      "name": "瓦せんべい （鶏卵煎餅）（ 香川県 高松市 ）",
+      "type": "甘味煎餅",
+      "description": "高松城 の瓦にあやかったとされている。"
+    },
+    {
+      "name": "巻煎餅（絹巻煎餅）- 有平糖 を薄い煎餅で巻物のように巻いた餅",
+      "type": "甘味煎餅",
+      "description": ""
+    },
+    {
+      "name": "炭酸せんべい （ 兵庫県 有馬温泉 ）",
+      "type": "甘味煎餅",
+      "description": "カルルス煎餅や磯部煎餅（ 群馬県 磯部温泉 ）、湯せんぺい（ 長崎県 雲仙温泉 ）ともいう"
+    },
+    {
+      "name": "八ツ橋",
+      "type": "甘味煎餅",
+      "description": ""
+    },
+    {
+      "name": "二◯加煎餅",
+      "type": "甘味煎餅",
+      "description": "福岡県 福岡市"
+    },
+    {
+      "name": "九十九島せんぺい",
+      "type": "甘味煎餅",
+      "description": "長崎県 佐世保市"
+    },
+    {
+      "name": "オランダせんべい",
+      "type": "甘味煎餅",
+      "description": "北海道 根室市"
+    },
+    {
+      "name": "鹿せんべい （ 奈良県 奈良市 ）",
+      "type": "甘味煎餅",
+      "description": "東大寺 周辺で 鹿 のエサとして作られている。"
+    },
+    {
+      "name": "福引煎餅",
+      "type": "甘味煎餅",
+      "description": "三重県 中部 で 節分 の際に食される。"
+    },
+    {
+      "name": "大垣せんべい（ 岐阜県 大垣市 ）",
+      "type": "甘味煎餅",
+      "description": "硬さが特徴。味付けに 味噌 を加えている。"
+    },
+    {
+      "name": "青梅せんべい（ 東京都 青梅市 ）",
+      "type": "甘味煎餅",
+      "description": "梅 の花をかたどった形状。"
+    },
+    {
+      "name": "海老煎餅",
+      "type": "澱粉煎餅",
+      "description": ""
+    },
+    {
+      "name": "海老満月",
+      "type": "澱粉煎餅",
+      "description": ""
+    },
+    {
+      "name": "かっぱえびせん",
+      "type": "澱粉煎餅",
+      "description": ""
+    },
+    {
+      "name": "蛸せんべい",
+      "type": "澱粉煎餅",
+      "description": ""
+    },
+    {
+      "name": "あさりせんべい",
+      "type": "澱粉煎餅",
+      "description": "愛知県 田原市 の菓子蔵せきなど"
+    }
+  ],
+  "meta": {
+    "title": "日本の主な煎餅の種類一覧 - Free Download",
+    "description": "日本の主な煎餅を、煎餅・甘味煎餅・澱粉煎餅の種類別にまとめた一覧。 Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の主な煎餅の種類一覧 | ListBase",
+    "seo_description": "Download 日本の主な煎餅の種類一覧 — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E7%85%8E%E9%A4%85"
+    ]
+  }
+}

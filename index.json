@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-20T02:25:38.435Z",
-  "total_datasets": 689,
-  "total_records": 479399,
+  "generated": "2026-12-20T02:25:51.412Z",
+  "total_datasets": 690,
+  "total_records": 479426,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3052,6 +3052,30 @@
         "xlsx": {
           "name": "ja-sakamai-seisanryo-juni-2022_JA.xlsx",
           "size": 7368
+        }
+      }
+    },
+    {
+      "id": "ja-senbei-shurui",
+      "name": "日本の主な煎餅の種類一覧",
+      "category": "food",
+      "record_count": 27,
+      "columns": [
+        "name",
+        "type",
+        "description"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E7%85%8E%E9%A4%85",
+      "updated": "2026-12",
+      "size": 5790,
+      "files": {
+        "csv": {
+          "name": "ja-senbei-shurui_JA.csv",
+          "size": 2679
+        },
+        "xlsx": {
+          "name": "ja-senbei-shurui_JA.xlsx",
+          "size": 8342
         }
       }
     },
