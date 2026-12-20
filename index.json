@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-20T02:25:23.782Z",
-  "total_datasets": 688,
-  "total_records": 479345,
+  "generated": "2026-12-20T02:25:38.435Z",
+  "total_datasets": 689,
+  "total_records": 479399,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -16906,6 +16906,33 @@
         "xlsx": {
           "name": "ja-nihon-kokusai-sho_JA.xlsx",
           "size": 12230
+        }
+      }
+    },
+    {
+      "id": "ja-nihon-no-inseki-ichiran",
+      "name": "日本で発見・落下した隕石一覧",
+      "category": "science",
+      "record_count": 54,
+      "columns": [
+        "name",
+        "found_date",
+        "fall_date",
+        "location",
+        "weight_kg",
+        "classification"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E9%9A%95%E7%9F%B3%E3%81%AE%E4%B8%80%E8%A6%A7",
+      "updated": "2026-12",
+      "size": 13846,
+      "files": {
+        "csv": {
+          "name": "ja-nihon-no-inseki-ichiran_JA.csv",
+          "size": 4879
+        },
+        "xlsx": {
+          "name": "ja-nihon-no-inseki-ichiran_JA.xlsx",
+          "size": 9957
         }
       }
     },

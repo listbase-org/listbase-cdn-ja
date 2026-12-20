@@ -1,0 +1,488 @@
+{
+  "id": "ja-nihon-no-inseki-ichiran",
+  "name": "日本で発見・落下した隕石一覧",
+  "title": "日本で発見・落下した隕石一覧",
+  "description": "日本国内で発見または落下が記録された隕石の一覧。名称、発見日、落下日、発見地、重量、分類を収録。",
+  "category": "science",
+  "source": "https://ja.wikipedia.org/wiki/%E9%9A%95%E7%9F%B3%E3%81%AE%E4%B8%80%E8%A6%A7",
+  "source_url": "https://ja.wikipedia.org/wiki/%E9%9A%95%E7%9F%B3%E3%81%AE%E4%B8%80%E8%A6%A7",
+  "updated": "2026-12",
+  "record_count": 54,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "found_date",
+      "label": "Found Date",
+      "type": "string"
+    },
+    {
+      "key": "fall_date",
+      "label": "Fall Date",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "weight_kg",
+      "label": "Weight Kg",
+      "type": "number"
+    },
+    {
+      "key": "classification",
+      "label": "Classification",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "直方隕石",
+      "found_date": "861年 5月20日 ?",
+      "fall_date": "861年 5月19日 ?",
+      "location": "福岡県 直方市",
+      "weight_kg": "0.472",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "南野隕石",
+      "found_date": "",
+      "fall_date": "1632年 9月27日",
+      "location": "愛知県 名古屋市",
+      "weight_kg": "1.04",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "笹ヶ瀬隕石",
+      "found_date": "",
+      "fall_date": "1704年 2月16日",
+      "location": "静岡県 浜松市",
+      "weight_kg": "0.695",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "小城隕石",
+      "found_date": "",
+      "fall_date": "1741年 6月8日",
+      "location": "佐賀県 小城市",
+      "weight_kg": "14.36（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "八王子隕石",
+      "found_date": "",
+      "fall_date": "1817年 12月29日",
+      "location": "東京都 八王子市",
+      "weight_kg": "不明",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "米納津隕石",
+      "found_date": "",
+      "fall_date": "1837年 7月13日",
+      "location": "新潟県 燕市",
+      "weight_kg": "31.65",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "福江隕石",
+      "found_date": "",
+      "fall_date": "1849年 1月?",
+      "location": "長崎県 福江市",
+      "weight_kg": "0.008",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "気仙隕石",
+      "found_date": "",
+      "fall_date": "1850年 6月13日",
+      "location": "岩手県 陸前高田市",
+      "weight_kg": "135",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "曽根隕石",
+      "found_date": "",
+      "fall_date": "1866年 6月7日",
+      "location": "京都府 船井郡 京丹波町",
+      "weight_kg": "17.1",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "大富隕石",
+      "found_date": "",
+      "fall_date": "1867年 5月24日",
+      "location": "山形県 東根市",
+      "weight_kg": "6.51",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "竹内隕石",
+      "found_date": "",
+      "fall_date": "1880年 2月18日",
+      "location": "兵庫県 朝来市",
+      "weight_kg": "0.72",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "福富隕石",
+      "found_date": "",
+      "fall_date": "1882年 3月19日",
+      "location": "佐賀県 杵島郡 白石町",
+      "weight_kg": "16.75（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "薩摩隕石",
+      "found_date": "",
+      "fall_date": "1886年 10月26日",
+      "location": "鹿児島県",
+      "weight_kg": "46.5（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "田上隕石",
+      "found_date": "1885年",
+      "fall_date": "不明",
+      "location": "滋賀県 大津市",
+      "weight_kg": "174",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "白萩隕石",
+      "found_date": "1890年",
+      "fall_date": "不明",
+      "location": "富山県 中新川郡 上市町",
+      "weight_kg": "33.61（合計）",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "仁保隕石",
+      "found_date": "",
+      "fall_date": "1897年 8月8日",
+      "location": "山口県 山口市",
+      "weight_kg": "0.467（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "東公園隕石",
+      "found_date": "",
+      "fall_date": "1897年 8月11日",
+      "location": "福岡県 福岡市",
+      "weight_kg": "0.75",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "在所隕石",
+      "found_date": "",
+      "fall_date": "1898年 2月1日",
+      "location": "高知県 香美市",
+      "weight_kg": "0.330",
+      "classification": "石鉄隕石"
+    },
+    {
+      "name": "仙北隕石",
+      "found_date": "1900年 ?",
+      "fall_date": "不明",
+      "location": "秋田県 大仙市",
+      "weight_kg": "0.866",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "越谷隕石",
+      "found_date": "",
+      "fall_date": "1902年 3月8日",
+      "location": "埼玉県 越谷市",
+      "weight_kg": "4.05",
+      "classification": "球粒隕石"
+    },
+    {
+      "name": "岡野隕石",
+      "found_date": "",
+      "fall_date": "1904年 4月7日",
+      "location": "兵庫県 丹波篠山市",
+      "weight_kg": "4.74",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "神崎隕石",
+      "found_date": "1905年 以前",
+      "fall_date": "不明",
+      "location": "佐賀県 神埼市",
+      "weight_kg": "0.124",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "木島隕石",
+      "found_date": "",
+      "fall_date": "1906年 6月15日",
+      "location": "長野県 飯山市",
+      "weight_kg": "0.331（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "美濃隕石",
+      "found_date": "",
+      "fall_date": "1909年 7月24日",
+      "location": "岐阜県",
+      "weight_kg": "14.29（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "天童隕石",
+      "found_date": "1910年",
+      "fall_date": "不明",
+      "location": "山形県 天童市",
+      "weight_kg": "10.1",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "羽島隕石",
+      "found_date": "",
+      "fall_date": "1910年頃",
+      "location": "岐阜県 羽島市",
+      "weight_kg": "1.11",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "坂内隕石",
+      "found_date": "1913年",
+      "fall_date": "不明",
+      "location": "岐阜県 揖斐郡 揖斐川町",
+      "weight_kg": "4.18",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "神大実隕石",
+      "found_date": "",
+      "fall_date": "1915年 頃",
+      "location": "茨城県 坂東市",
+      "weight_kg": "0.448",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "富田隕石",
+      "found_date": "",
+      "fall_date": "1916年 4月13日",
+      "location": "岡山県 倉敷市",
+      "weight_kg": "0.60",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "田根隕石",
+      "found_date": "",
+      "fall_date": "1918年 1月25日",
+      "location": "滋賀県",
+      "weight_kg": "0.906（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "白岩隕石",
+      "found_date": "1920年",
+      "fall_date": "不明",
+      "location": "秋田県 仙北市",
+      "weight_kg": "0.95",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "櫛池隕石",
+      "found_date": "",
+      "fall_date": "1920年 9月16日",
+      "location": "新潟県 上越市",
+      "weight_kg": "4.50",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "神岡隕石",
+      "found_date": "不明",
+      "fall_date": "1921年 - 1949年",
+      "location": "秋田県 大仙市",
+      "weight_kg": "0.03",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "長井隕石",
+      "found_date": "",
+      "fall_date": "1922年 5月30日",
+      "location": "山形県 長井市",
+      "weight_kg": "1.81",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "沼貝隕石",
+      "found_date": "",
+      "fall_date": "1925年 9月4日",
+      "location": "北海道 美唄市",
+      "weight_kg": "0.363",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "駒込隕石",
+      "found_date": "",
+      "fall_date": "1926年 4月18日",
+      "location": "東京都 文京区",
+      "weight_kg": "0.238",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "玖珂隕石",
+      "found_date": "1938年",
+      "fall_date": "不明",
+      "location": "山口県 岩国市",
+      "weight_kg": "5.6",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "笠松隕石",
+      "found_date": "",
+      "fall_date": "1938年 3月31日",
+      "location": "岐阜県 羽島郡 笠松町",
+      "weight_kg": "0.721",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "岡部隕石",
+      "found_date": "",
+      "fall_date": "1958年 11月26日",
+      "location": "埼玉県 深谷市",
+      "weight_kg": "0.194",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "芝山隕石",
+      "found_date": "1969年",
+      "fall_date": "不明",
+      "location": "千葉県 山武郡 芝山町",
+      "weight_kg": "0.235",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "青森隕石",
+      "found_date": "",
+      "fall_date": "1984年 6月30日",
+      "location": "青森県 青森市",
+      "weight_kg": "0.32",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "富谷隕石",
+      "found_date": "",
+      "fall_date": "1984年 8月22日",
+      "location": "宮城県 富谷市",
+      "weight_kg": "0.0275（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "狭山隕石",
+      "found_date": "",
+      "fall_date": "1986年 4月29日 頃",
+      "location": "埼玉県 狭山市",
+      "weight_kg": "0.43",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "国分寺隕石",
+      "found_date": "",
+      "fall_date": "1986年 7月29日",
+      "location": "香川県 高松市 、 坂出市",
+      "weight_kg": "11.51（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "田原隕石",
+      "found_date": "",
+      "fall_date": "1991年 3月26日",
+      "location": "愛知県 田原市",
+      "weight_kg": "10",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "美保関隕石",
+      "found_date": "",
+      "fall_date": "1992年 12月10日",
+      "location": "島根県 松江市",
+      "weight_kg": "6.38",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "根上隕石",
+      "found_date": "1995年 2月19日",
+      "fall_date": "1995年 2月18日",
+      "location": "石川県 能美市",
+      "weight_kg": "0.420（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "つくば隕石",
+      "found_date": "",
+      "fall_date": "1996年 1月7日",
+      "location": "茨城県 つくば市 ほか",
+      "weight_kg": "0.8（合計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "十和田隕石",
+      "found_date": "1997年 4月",
+      "fall_date": "1990年 以前",
+      "location": "青森県 十和田市",
+      "weight_kg": "0.053",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "神戸隕石",
+      "found_date": "",
+      "fall_date": "1999年 9月26日",
+      "location": "兵庫県 神戸市",
+      "weight_kg": "0.135",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "広島隕石",
+      "found_date": "2003年 2月4日",
+      "fall_date": "2003年 2月1日 - 3日",
+      "location": "広島県 広島市",
+      "weight_kg": "0.414",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "長良隕石",
+      "found_date": "2012年 10月",
+      "fall_date": "",
+      "location": "岐阜県 岐阜市",
+      "weight_kg": "6.5",
+      "classification": "鉄隕石"
+    },
+    {
+      "name": "小牧隕石",
+      "found_date": "2018年 9月27日",
+      "fall_date": "2018年 9月26日",
+      "location": "愛知県 小牧市",
+      "weight_kg": "0.550（最大）0.650（合計・推計）",
+      "classification": "石質隕石"
+    },
+    {
+      "name": "習志野隕石",
+      "found_date": "2020年 7月13日",
+      "fall_date": "2020年 7月2日",
+      "location": "千葉県 習志野市",
+      "weight_kg": "国立科学博物館 等調査中",
+      "classification": "同左"
+    }
+  ],
+  "meta": {
+    "title": "日本で発見・落下した隕石一覧 - Free Download",
+    "description": "日本国内で発見または落下が記録された隕石の一覧。名称、発見日、落下日、発見地、重量、分類を収録。 Contains 54 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本で発見・落下した隕石一覧 | ListBase",
+    "seo_description": "Download 日本で発見・落下した隕石一覧 — 54 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 54 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E9%9A%95%E7%9F%B3%E3%81%AE%E4%B8%80%E8%A6%A7"
+    ]
+  }
+}
