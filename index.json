@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-19T02:34:01.585Z",
-  "total_datasets": 687,
-  "total_records": 479063,
+  "generated": "2026-12-20T02:25:23.782Z",
+  "total_datasets": 688,
+  "total_records": 479345,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -8563,6 +8563,30 @@
         "xlsx": {
           "name": "ja-kotoshi-no-kanji_JA.xlsx",
           "size": 14762
+        }
+      }
+    },
+    {
+      "id": "ja-makurakotoba-ichiran",
+      "name": "枕詞一覧（読み・かかる句）",
+      "category": "language",
+      "record_count": 282,
+      "columns": [
+        "makurakotoba",
+        "reading",
+        "associated_words_note"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E6%9E%95%E8%A9%9E",
+      "updated": "2026-12",
+      "size": 43871,
+      "files": {
+        "csv": {
+          "name": "ja-makurakotoba-ichiran_JA.csv",
+          "size": 18467
+        },
+        "xlsx": {
+          "name": "ja-makurakotoba-ichiran_JA.xlsx",
+          "size": 18913
         }
       }
     },

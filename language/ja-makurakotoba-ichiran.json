@@ -1,0 +1,1451 @@
+{
+  "id": "ja-makurakotoba-ichiran",
+  "name": "枕詞一覧（読み・かかる句）",
+  "title": "枕詞一覧（読み・かかる句）",
+  "description": "和歌などで用いられる枕詞の一覧。枕詞、読み、かかる句・備考を収録。",
+  "category": "language",
+  "source": "https://ja.wikipedia.org/wiki/%E6%9E%95%E8%A9%9E",
+  "source_url": "https://ja.wikipedia.org/wiki/%E6%9E%95%E8%A9%9E",
+  "updated": "2026-12",
+  "record_count": 282,
+  "columns": [
+    {
+      "key": "makurakotoba",
+      "label": "Makurakotoba",
+      "type": "string"
+    },
+    {
+      "key": "reading",
+      "label": "Reading",
+      "type": "string"
+    },
+    {
+      "key": "associated_words_note",
+      "label": "Associated Words Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "makurakotoba": "茜さす",
+      "reading": "あかねさす",
+      "associated_words_note": "日、昼、照る 、紫 、君"
+    },
+    {
+      "makurakotoba": "明星の",
+      "reading": "あかぼしの",
+      "associated_words_note": "明く、飽く"
+    },
+    {
+      "makurakotoba": "赤ら引く",
+      "reading": "あからひく",
+      "associated_words_note": "日、朝 、色、肌"
+    },
+    {
+      "makurakotoba": "秋風の",
+      "reading": "あきかぜの",
+      "associated_words_note": "吹上、山吹、千江（ちえ）"
+    },
+    {
+      "makurakotoba": "秋草の",
+      "reading": "あきくさの",
+      "associated_words_note": "結ぶ"
+    },
+    {
+      "makurakotoba": "秋津島・蜻蛉島",
+      "reading": "あきつしま/あきづしま",
+      "associated_words_note": "大和、国"
+    },
+    {
+      "makurakotoba": "朝霞",
+      "reading": "あさがすみ",
+      "associated_words_note": "ほのか、八重、春日（はるひ）、鹿火（かひ）"
+    },
+    {
+      "makurakotoba": "朝顔の",
+      "reading": "あさがほの",
+      "associated_words_note": "穂（ほ）"
+    },
+    {
+      "makurakotoba": "朝霧の",
+      "reading": "あさぎりの",
+      "associated_words_note": "おほに、乱る、思ひまどふ 、八重、立つ"
+    },
+    {
+      "makurakotoba": "朝霜の",
+      "reading": "あさしもの",
+      "associated_words_note": "消（け）、消え"
+    },
+    {
+      "makurakotoba": "浅茅原",
+      "reading": "あさぢはら",
+      "associated_words_note": "小野（をの）、茅生（ちふ）、つばらつばら"
+    },
+    {
+      "makurakotoba": "浅茅生の",
+      "reading": "あさぢふの",
+      "associated_words_note": "小野（をの）"
+    },
+    {
+      "makurakotoba": "朝露の",
+      "reading": "あさつゆの",
+      "associated_words_note": "消（け）、消え、命、わが身 、おく"
+    },
+    {
+      "makurakotoba": "朝鳥の",
+      "reading": "あさとりの",
+      "associated_words_note": "朝立つ、通ふ"
+    },
+    {
+      "makurakotoba": "麻裳よし",
+      "reading": "あさもよし",
+      "associated_words_note": "紀（き、和歌山の「紀」に係る）、城上（きのへ"
+    },
+    {
+      "makurakotoba": "葦垣の",
+      "reading": "あしがきの",
+      "associated_words_note": "古る、乱る、間近し、外（ほか）、吉野（よしの）"
+    },
+    {
+      "makurakotoba": "葦が散る",
+      "reading": "あしがちる",
+      "associated_words_note": "難波"
+    },
+    {
+      "makurakotoba": "葦鴨の",
+      "reading": "あしがもの",
+      "associated_words_note": "うち群る"
+    },
+    {
+      "makurakotoba": "葦田鶴の",
+      "reading": "あしたづの",
+      "associated_words_note": "音（ね）に泣く"
+    },
+    {
+      "makurakotoba": "葦の根の",
+      "reading": "あしのねの",
+      "associated_words_note": "ねもころ、憂き、分く、短し"
+    },
+    {
+      "makurakotoba": "足引きの",
+      "reading": "あしびきの/あしひきの",
+      "associated_words_note": "山、峰、尾の上（をのへなど"
+    },
+    {
+      "makurakotoba": "飛鳥川",
+      "reading": "あすかがは",
+      "associated_words_note": "明日（あす）"
+    },
+    {
+      "makurakotoba": "あぢさはふ",
+      "reading": "",
+      "associated_words_note": "目、夜昼知らず"
+    },
+    {
+      "makurakotoba": "䳑群の",
+      "reading": "あぢむらの",
+      "associated_words_note": "さわく"
+    },
+    {
+      "makurakotoba": "梓弓",
+      "reading": "あづさゆみ",
+      "associated_words_note": "引く、張る（はる）、射る、音、本（もと）、末（すゑ）"
+    },
+    {
+      "makurakotoba": "天雲の",
+      "reading": "あまくもの",
+      "associated_words_note": "たゆたふ、別る"
+    },
+    {
+      "makurakotoba": "雨隠り",
+      "reading": "あまごもり",
+      "associated_words_note": "三笠"
+    },
+    {
+      "makurakotoba": "雨衣",
+      "reading": "あまごろも",
+      "associated_words_note": "田蓑"
+    },
+    {
+      "makurakotoba": "天離る",
+      "reading": "あまさかる/あまざかる",
+      "associated_words_note": "日、鄙（ひな）、向かふ"
+    },
+    {
+      "makurakotoba": "あまだむ",
+      "reading": "",
+      "associated_words_note": "軽（かる）"
+    },
+    {
+      "makurakotoba": "天伝ふ",
+      "reading": "あまづたふ",
+      "associated_words_note": "日"
+    },
+    {
+      "makurakotoba": "天飛ぶや",
+      "reading": "あまとぶや",
+      "associated_words_note": "雁（かり）、軽（かる）、領巾（ひれ）"
+    },
+    {
+      "makurakotoba": "天の原",
+      "reading": "あまのはら",
+      "associated_words_note": "ふりさけ見る、富士"
+    },
+    {
+      "makurakotoba": "天彦の",
+      "reading": "あまびこの",
+      "associated_words_note": "音（おと）"
+    },
+    {
+      "makurakotoba": "海人小舟",
+      "reading": "あまをぶね",
+      "associated_words_note": "泊瀬（はつせ）、初（はつ）"
+    },
+    {
+      "makurakotoba": "天降り付く",
+      "reading": "あもりつく",
+      "associated_words_note": "天の 香具山 （かぐやま）、神の香具山"
+    },
+    {
+      "makurakotoba": "荒金の",
+      "reading": "あらがねの",
+      "associated_words_note": "土（つち）"
+    },
+    {
+      "makurakotoba": "荒妙の",
+      "reading": "あらたへの",
+      "associated_words_note": "藤（ふぢ）"
+    },
+    {
+      "makurakotoba": "新玉の・荒玉の",
+      "reading": "あらたまの",
+      "associated_words_note": "年、月、日 など"
+    },
+    {
+      "makurakotoba": "洗ひ衣",
+      "reading": "あらひぎぬ",
+      "associated_words_note": "取替川、鳥養川（とりかひがは）"
+    },
+    {
+      "makurakotoba": "霰降り",
+      "reading": "あられふり",
+      "associated_words_note": "鹿島、杵島、きしみ、遠（とほ）"
+    },
+    {
+      "makurakotoba": "荒磯波",
+      "reading": "ありそなみ",
+      "associated_words_note": "有り、在り"
+    },
+    {
+      "makurakotoba": "青雲の",
+      "reading": "あをくもの",
+      "associated_words_note": "出づ（いづ）、白"
+    },
+    {
+      "makurakotoba": "青丹よし",
+      "reading": "あをによし",
+      "associated_words_note": "奈良、国内（くぬち）"
+    },
+    {
+      "makurakotoba": "青柳の",
+      "reading": "あをやぎの",
+      "associated_words_note": "糸、葛（かづら）"
+    },
+    {
+      "makurakotoba": "鯨魚取り・勇魚取り",
+      "reading": "いさなとり",
+      "associated_words_note": "海、浜、灘"
+    },
+    {
+      "makurakotoba": "石上",
+      "reading": "いそのかみ",
+      "associated_words_note": "布留 （ふる）、古る、降る"
+    },
+    {
+      "makurakotoba": "いなのめの",
+      "reading": "",
+      "associated_words_note": "明く"
+    },
+    {
+      "makurakotoba": "稲筵",
+      "reading": "いなむしろ",
+      "associated_words_note": "川"
+    },
+    {
+      "makurakotoba": "石橋の・岩橋の",
+      "reading": "いははしの",
+      "associated_words_note": "近し、遠し、間（ま）"
+    },
+    {
+      "makurakotoba": "石走る・岩走る",
+      "reading": "いはばしる",
+      "associated_words_note": "近江（あふみ）、垂水（たるみ）、滝、神奈備（かむなび）"
+    },
+    {
+      "makurakotoba": "射目立てて",
+      "reading": "いめたてて",
+      "associated_words_note": "跡見（とみ）"
+    },
+    {
+      "makurakotoba": "妹が着る",
+      "reading": "いもがきる",
+      "associated_words_note": "三笠"
+    },
+    {
+      "makurakotoba": "妹が袖",
+      "reading": "いもがそで",
+      "associated_words_note": "巻来（まきき）"
+    },
+    {
+      "makurakotoba": "妹に恋ひ",
+      "reading": "いもにこひ",
+      "associated_words_note": "あがの松原"
+    },
+    {
+      "makurakotoba": "射ゆ獣の",
+      "reading": "いゆししの",
+      "associated_words_note": "心を痛み、行き死ぬ"
+    },
+    {
+      "makurakotoba": "入り日なす",
+      "reading": "いりひなす",
+      "associated_words_note": "隠る（かくる）"
+    },
+    {
+      "makurakotoba": "打ち麻を",
+      "reading": "うちそを",
+      "associated_words_note": "麻続、麻績（をみ）"
+    },
+    {
+      "makurakotoba": "打ち靡く",
+      "reading": "うちなびく",
+      "associated_words_note": "春、草"
+    },
+    {
+      "makurakotoba": "うちひさす、うちひさつ",
+      "reading": "",
+      "associated_words_note": "宮、都（みやこ）、三宅（みやけ）"
+    },
+    {
+      "makurakotoba": "打ち寄する",
+      "reading": "うちよする",
+      "associated_words_note": "駿河"
+    },
+    {
+      "makurakotoba": "空蝉の",
+      "reading": "うつせみの",
+      "associated_words_note": "命、世、人、身、むなし、わびし など"
+    },
+    {
+      "makurakotoba": "鶉鳴く",
+      "reading": "うづらなく",
+      "associated_words_note": "古る"
+    },
+    {
+      "makurakotoba": "烏羽玉の",
+      "reading": "うばたまの",
+      "associated_words_note": "黒、闇、夜、夢。「ぬばたまの」に同じ。"
+    },
+    {
+      "makurakotoba": "味酒",
+      "reading": "うまさけ",
+      "associated_words_note": "三輪、三室、鈴鹿、神奈備（かむなび）。「味酒の」、「味酒を」という派生形もある。"
+    },
+    {
+      "makurakotoba": "埋もれ木の",
+      "reading": "うもれぎの",
+      "associated_words_note": "下（した）、人知れぬ"
+    },
+    {
+      "makurakotoba": "沖つ鳥",
+      "reading": "おきつとり",
+      "associated_words_note": "鴨（かも）、味経（あぢふ）、むなみる"
+    },
+    {
+      "makurakotoba": "沖つ波",
+      "reading": "おきつなみ",
+      "associated_words_note": "高し、撓む（とをむ）、立つ"
+    },
+    {
+      "makurakotoba": "沖つ藻の",
+      "reading": "おきつもの",
+      "associated_words_note": "名張、靡く"
+    },
+    {
+      "makurakotoba": "置く露の",
+      "reading": "おくつゆの",
+      "associated_words_note": "たま、かかる"
+    },
+    {
+      "makurakotoba": "奥山の",
+      "reading": "おくやまの",
+      "associated_words_note": "真木（まき）、立木（たつき）"
+    },
+    {
+      "makurakotoba": "押し照る",
+      "reading": "おしてる",
+      "associated_words_note": "難波。「押し照るや」とも。"
+    },
+    {
+      "makurakotoba": "大君の",
+      "reading": "おほきみの",
+      "associated_words_note": "三笠"
+    },
+    {
+      "makurakotoba": "大口の",
+      "reading": "おほくちの",
+      "associated_words_note": "真神（まかみ）"
+    },
+    {
+      "makurakotoba": "大伴の",
+      "reading": "おほともの",
+      "associated_words_note": "見つ"
+    },
+    {
+      "makurakotoba": "大鳥の",
+      "reading": "おほとりの",
+      "associated_words_note": "羽易（はがひ）"
+    },
+    {
+      "makurakotoba": "大船の",
+      "reading": "おほぶねの/おほふねの",
+      "associated_words_note": "頼み、たゆたふ、ゆくらゆくら、ゆた、津、渡り、香取"
+    },
+    {
+      "makurakotoba": "鏡なす",
+      "reading": "かがみなす",
+      "associated_words_note": "思ふ、見（み）"
+    },
+    {
+      "makurakotoba": "掻き数ふ",
+      "reading": "かきかぞふ",
+      "associated_words_note": "二（ふた）"
+    },
+    {
+      "makurakotoba": "杜若・燕子花",
+      "reading": "かきつばた",
+      "associated_words_note": "匂ふ、につらふ、さき"
+    },
+    {
+      "makurakotoba": "陽炎の",
+      "reading": "かぎろひの",
+      "associated_words_note": "春、燃ゆ"
+    },
+    {
+      "makurakotoba": "鹿児自物",
+      "reading": "かこじもの",
+      "associated_words_note": "一人、一人子"
+    },
+    {
+      "makurakotoba": "樫の実の",
+      "reading": "かしのみの",
+      "associated_words_note": "一人、一つ"
+    },
+    {
+      "makurakotoba": "片糸の",
+      "reading": "かたいとの",
+      "associated_words_note": "よる、あふ、くる、伏し"
+    },
+    {
+      "makurakotoba": "神垣の",
+      "reading": "かみがきの",
+      "associated_words_note": "三室（みむろ）"
+    },
+    {
+      "makurakotoba": "神風の",
+      "reading": "かみかぜの/かむかぜの",
+      "associated_words_note": "伊勢"
+    },
+    {
+      "makurakotoba": "神風や",
+      "reading": "かみかぜや",
+      "associated_words_note": "伊勢、 五十鈴川 、山田の原、玉串の葉"
+    },
+    {
+      "makurakotoba": "唐衣・韓衣",
+      "reading": "からころも",
+      "associated_words_note": "着る（きる）、裁つ（たつ）、はる、袖、裾、褄（つま）、紐（ひも）"
+    },
+    {
+      "makurakotoba": "唐錦",
+      "reading": "からにしき",
+      "associated_words_note": "裁つ（たつ）、織る（おる）"
+    },
+    {
+      "makurakotoba": "刈り菰の",
+      "reading": "かりこもの",
+      "associated_words_note": "乱る"
+    },
+    {
+      "makurakotoba": "刈る萱の",
+      "reading": "かるかやの",
+      "associated_words_note": "穂（ほ）、乱る"
+    },
+    {
+      "makurakotoba": "君が着る",
+      "reading": "きみがきる",
+      "associated_words_note": "三笠"
+    },
+    {
+      "makurakotoba": "肝向かふ",
+      "reading": "きもむかふ",
+      "associated_words_note": "心"
+    },
+    {
+      "makurakotoba": "草枕",
+      "reading": "くさまくら",
+      "associated_words_note": "旅、度、結ふ（ゆふ）、夕（ゆふ）、結ぶ、仮、露、多胡"
+    },
+    {
+      "makurakotoba": "釧着く",
+      "reading": "くしろつく",
+      "associated_words_note": "手節（たふし）"
+    },
+    {
+      "makurakotoba": "葛の葉の",
+      "reading": "くずのはの",
+      "associated_words_note": "うら、恨み"
+    },
+    {
+      "makurakotoba": "曇り夜の",
+      "reading": "くもりよの",
+      "associated_words_note": "たどきも知らず、惑ふ、あがしたばへ"
+    },
+    {
+      "makurakotoba": "雲居なす",
+      "reading": "くもゐなす",
+      "associated_words_note": "遠く、心"
+    },
+    {
+      "makurakotoba": "呉竹の",
+      "reading": "くれたけの",
+      "associated_words_note": "節（ふし）、よる、言の葉、むなし"
+    },
+    {
+      "makurakotoba": "紅の",
+      "reading": "くれなゐの",
+      "associated_words_note": "色、うつし、ふりいづ、あさ"
+    },
+    {
+      "makurakotoba": "呉織・呉服",
+      "reading": "くれはとり/くれはどり",
+      "associated_words_note": "綾（あや）"
+    },
+    {
+      "makurakotoba": "黒髪の",
+      "reading": "くろかみの",
+      "associated_words_note": "乱る、別る、長し"
+    },
+    {
+      "makurakotoba": "言喧く",
+      "reading": "ことさへく",
+      "associated_words_note": "唐、韓（から）、百済（くだら）。「ことさやぐ」とも。"
+    },
+    {
+      "makurakotoba": "木の暗の",
+      "reading": "このくれの",
+      "associated_words_note": "しげし"
+    },
+    {
+      "makurakotoba": "高麗剣",
+      "reading": "こまつるぎ",
+      "associated_words_note": "輪（わ）"
+    },
+    {
+      "makurakotoba": "高麗錦",
+      "reading": "こまにしき",
+      "associated_words_note": "紐"
+    },
+    {
+      "makurakotoba": "薦枕",
+      "reading": "こもまくら",
+      "associated_words_note": "たか、し"
+    },
+    {
+      "makurakotoba": "隠りくの",
+      "reading": "こもりくの",
+      "associated_words_note": "泊瀬（はつせ）"
+    },
+    {
+      "makurakotoba": "隠り沼の",
+      "reading": "こもりぬの",
+      "associated_words_note": "下"
+    },
+    {
+      "makurakotoba": "小余綾の",
+      "reading": "こゆるぎの/こよろぎの",
+      "associated_words_note": "磯（いそ）、急ぐ"
+    },
+    {
+      "makurakotoba": "児等が手を",
+      "reading": "こらがてを",
+      "associated_words_note": "巻向山"
+    },
+    {
+      "makurakotoba": "衣手の",
+      "reading": "ころもでの",
+      "associated_words_note": "た、ま、別る、かへる"
+    },
+    {
+      "makurakotoba": "坂鳥の",
+      "reading": "さかどりの",
+      "associated_words_note": "朝越ゆ"
+    },
+    {
+      "makurakotoba": "三枝の",
+      "reading": "さきくさの",
+      "associated_words_note": "なか、みつ"
+    },
+    {
+      "makurakotoba": "割き竹の",
+      "reading": "さきたけの",
+      "associated_words_note": "背向（そがひ）、とをを"
+    },
+    {
+      "makurakotoba": "桜麻の",
+      "reading": "さくらあさの",
+      "associated_words_note": "苧生（をふ）"
+    },
+    {
+      "makurakotoba": "狭衣の",
+      "reading": "さごろもの",
+      "associated_words_note": "小（を）"
+    },
+    {
+      "makurakotoba": "細蟹の",
+      "reading": "ささがにの",
+      "associated_words_note": "雲、曇る、糸、厭ふ（いとふ）、今、命"
+    },
+    {
+      "makurakotoba": "細波の",
+      "reading": "さざなみの",
+      "associated_words_note": "近江、大津、志賀、なみ、寄り（より）、夜 など。「さざなみや」とも。"
+    },
+    {
+      "makurakotoba": "細波",
+      "reading": "さざれなみ",
+      "associated_words_note": "立つ"
+    },
+    {
+      "makurakotoba": "刺す竹の",
+      "reading": "さすたけの/さすだけの",
+      "associated_words_note": "君、皇子（みこ）、大宮、舎人（とねり）"
+    },
+    {
+      "makurakotoba": "猟人の",
+      "reading": "さつひとの",
+      "associated_words_note": "弓月が岳（ゆつきがたけ）"
+    },
+    {
+      "makurakotoba": "真葛",
+      "reading": "さなかづら/さねかづら",
+      "associated_words_note": "のちもあふ"
+    },
+    {
+      "makurakotoba": "さ丹つらふ",
+      "reading": "さにつらふ",
+      "associated_words_note": "君、妹（いも）、黄葉（もみち）"
+    },
+    {
+      "makurakotoba": "さねさし",
+      "reading": "",
+      "associated_words_note": "相模"
+    },
+    {
+      "makurakotoba": "五月蠅なす",
+      "reading": "さばへなす",
+      "associated_words_note": "騒く、荒ぶる"
+    },
+    {
+      "makurakotoba": "囀らふ",
+      "reading": "さひづらふ",
+      "associated_words_note": "漢女（あやめ）"
+    },
+    {
+      "makurakotoba": "小百合花",
+      "reading": "さゆりばな",
+      "associated_words_note": "後（ゆり）"
+    },
+    {
+      "makurakotoba": "小牡鹿の",
+      "reading": "さをしかの",
+      "associated_words_note": "入野（いりの）"
+    },
+    {
+      "makurakotoba": "敷島の",
+      "reading": "しきしまの",
+      "associated_words_note": "大和（やまと）、日本、世"
+    },
+    {
+      "makurakotoba": "敷妙の",
+      "reading": "しきたへの",
+      "associated_words_note": "床（とこ）、枕、衣、袖、袂（たもと）、黒髪、家"
+    },
+    {
+      "makurakotoba": "倭文手纏",
+      "reading": "しづたまき",
+      "associated_words_note": "いやしき、数にもあらぬ"
+    },
+    {
+      "makurakotoba": "息長鳥",
+      "reading": "しながどり",
+      "associated_words_note": "猪名（ゐな）、安房（あは）"
+    },
+    {
+      "makurakotoba": "階離る",
+      "reading": "しなざかる",
+      "associated_words_note": "越 （こし）"
+    },
+    {
+      "makurakotoba": "級照るや",
+      "reading": "しなてるや",
+      "associated_words_note": "片岡山、片足羽川（かたしはがは）、 鳰の湖 （にほのうみ）。「しなてる/しなでる」とも。"
+    },
+    {
+      "makurakotoba": "潮舟の",
+      "reading": "しほぶねの",
+      "associated_words_note": "並ぶ、置く"
+    },
+    {
+      "makurakotoba": "島つ鳥",
+      "reading": "しまつとり",
+      "associated_words_note": "鵜"
+    },
+    {
+      "makurakotoba": "しもと結ふ",
+      "reading": "しもとゆふ",
+      "associated_words_note": "葛（かづら）"
+    },
+    {
+      "makurakotoba": "白雲の",
+      "reading": "しらくもの",
+      "associated_words_note": "たつ、絶ゆ"
+    },
+    {
+      "makurakotoba": "白菅の",
+      "reading": "しらすげの",
+      "associated_words_note": "真野"
+    },
+    {
+      "makurakotoba": "白玉の",
+      "reading": "しらたまの",
+      "associated_words_note": "緒絶の橋（をだえのばし）、 姨捨山 （をばすてやま）"
+    },
+    {
+      "makurakotoba": "白露の",
+      "reading": "しらつゆの",
+      "associated_words_note": "たま、おく"
+    },
+    {
+      "makurakotoba": "白鳥の",
+      "reading": "しらとりの",
+      "associated_words_note": "鷺（さぎ） 、飛ぶ"
+    },
+    {
+      "makurakotoba": "白波の",
+      "reading": "しらなみの",
+      "associated_words_note": "よる、いちしろし、かへる"
+    },
+    {
+      "makurakotoba": "白縫",
+      "reading": "しらぬひ",
+      "associated_words_note": "筑紫"
+    },
+    {
+      "makurakotoba": "白真弓・白檀弓",
+      "reading": "しらまゆみ",
+      "associated_words_note": "射る（いる）、張る（はる）、引く（ひく）、かへる"
+    },
+    {
+      "makurakotoba": "白妙の・白栲の",
+      "reading": "しろたへの",
+      "associated_words_note": "衣（ころも）、袖、袂、紐、領巾（ひれ）、雪、雲、波、浜、木綿（ゆう）、藤（ふぢ）、富士"
+    },
+    {
+      "makurakotoba": "菅の根の",
+      "reading": "すがのねの",
+      "associated_words_note": "長き、乱る、ねもころ、絶ゆ"
+    },
+    {
+      "makurakotoba": "墨染めの",
+      "reading": "すみぞめの",
+      "associated_words_note": "夕べ、たそがれ、くら"
+    },
+    {
+      "makurakotoba": "空数ふ",
+      "reading": "そらかぞふ",
+      "associated_words_note": "大（おほ）、大津、大坂"
+    },
+    {
+      "makurakotoba": "そらにみつ、そらみつ",
+      "reading": "",
+      "associated_words_note": "大和"
+    },
+    {
+      "makurakotoba": "高座の",
+      "reading": "たかくらの",
+      "associated_words_note": "三笠"
+    },
+    {
+      "makurakotoba": "高砂の",
+      "reading": "たかさごの",
+      "associated_words_note": "待つ （まつ）、尾の上（をのへ）"
+    },
+    {
+      "makurakotoba": "高知るや",
+      "reading": "たかしるや",
+      "associated_words_note": "天の御蔭（あめのみかげ）"
+    },
+    {
+      "makurakotoba": "高行くや",
+      "reading": "たかゆくや",
+      "associated_words_note": "はやぶさ"
+    },
+    {
+      "makurakotoba": "滝つ瀬の",
+      "reading": "たきつせの/たぎつせの",
+      "associated_words_note": "はやし"
+    },
+    {
+      "makurakotoba": "栲綱の",
+      "reading": "たくづのの",
+      "associated_words_note": "しら、しろ"
+    },
+    {
+      "makurakotoba": "栲縄の",
+      "reading": "たくなはの",
+      "associated_words_note": "長き、千尋（ちひろ）"
+    },
+    {
+      "makurakotoba": "栲領巾の",
+      "reading": "たくひれの",
+      "associated_words_note": "白、鷺（さぎ）、かけ"
+    },
+    {
+      "makurakotoba": "栲衾",
+      "reading": "たくぶすま",
+      "associated_words_note": "しら"
+    },
+    {
+      "makurakotoba": "たたなづく",
+      "reading": "",
+      "associated_words_note": "青垣、柔膚（にきはだ）"
+    },
+    {
+      "makurakotoba": "畳薦",
+      "reading": "たたみこも",
+      "associated_words_note": "平群（へぐり）"
+    },
+    {
+      "makurakotoba": "玉垣の",
+      "reading": "たまがきの",
+      "associated_words_note": "三津（みつ）、うち"
+    },
+    {
+      "makurakotoba": "玉かぎる",
+      "reading": "たまかぎる",
+      "associated_words_note": "磐垣淵、夕、ほのか、日"
+    },
+    {
+      "makurakotoba": "玉勝間",
+      "reading": "たまかつま",
+      "associated_words_note": "あふ、しま"
+    },
+    {
+      "makurakotoba": "玉葛",
+      "reading": "たまかづら",
+      "associated_words_note": "はふ、繰る、長し"
+    },
+    {
+      "makurakotoba": "魂極る",
+      "reading": "たまきはる",
+      "associated_words_note": "命、世、わ、うち"
+    },
+    {
+      "makurakotoba": "玉櫛笥",
+      "reading": "たまくしげ",
+      "associated_words_note": "ふた、身、みもろ、あく、ひらく、覆ふ、奥に思ふ など"
+    },
+    {
+      "makurakotoba": "玉釧",
+      "reading": "たまくしろ",
+      "associated_words_note": "巻く、手に取り持つ"
+    },
+    {
+      "makurakotoba": "玉襷",
+      "reading": "たまだすき",
+      "associated_words_note": "うね、かく、雲"
+    },
+    {
+      "makurakotoba": "玉垂れの",
+      "reading": "たまだれの",
+      "associated_words_note": "緒（を）、みす、透く（すく）、たれ"
+    },
+    {
+      "makurakotoba": "玉梓の",
+      "reading": "たまづさの",
+      "associated_words_note": "使ひ、妹"
+    },
+    {
+      "makurakotoba": "玉の緒の",
+      "reading": "たまのをの",
+      "associated_words_note": "長し、短し、絶ゆ、継ぐ、乱る、うつし、命 など"
+    },
+    {
+      "makurakotoba": "玉鉾の",
+      "reading": "たまぼこの/たまほこの",
+      "associated_words_note": "道、里、枕"
+    },
+    {
+      "makurakotoba": "玉藻刈る",
+      "reading": "たまもかる",
+      "associated_words_note": "沖、敏馬（みぬめ）、乙女（をとめ）、辛荷（からに）"
+    },
+    {
+      "makurakotoba": "玉藻なす",
+      "reading": "たまもなす",
+      "associated_words_note": "浮かぶ、寄る、なびく"
+    },
+    {
+      "makurakotoba": "玉藻よし",
+      "reading": "たまもよし",
+      "associated_words_note": "讃岐"
+    },
+    {
+      "makurakotoba": "垂乳根の",
+      "reading": "たらちねの",
+      "associated_words_note": "母、親"
+    },
+    {
+      "makurakotoba": "乳の実の",
+      "reading": "ちちのみの",
+      "associated_words_note": "父"
+    },
+    {
+      "makurakotoba": "千葉の",
+      "reading": "ちばの",
+      "associated_words_note": "葛（かづ）、葛野（かどの）"
+    },
+    {
+      "makurakotoba": "千早振る",
+      "reading": "ちはやぶる",
+      "associated_words_note": "神 、宇治（うぢ）"
+    },
+    {
+      "makurakotoba": "栂の木の",
+      "reading": "つがのきの",
+      "associated_words_note": "つぎつぎ"
+    },
+    {
+      "makurakotoba": "月草の",
+      "reading": "つきくさの",
+      "associated_words_note": "うつる、仮（かり）、消ぬ（けぬ）"
+    },
+    {
+      "makurakotoba": "つぎねふや",
+      "reading": "",
+      "associated_words_note": "山城（やましろ）"
+    },
+    {
+      "makurakotoba": "躑躅花",
+      "reading": "つつじばな",
+      "associated_words_note": "匂ふ（にほふ）"
+    },
+    {
+      "makurakotoba": "津の国 の",
+      "reading": "つのくにの",
+      "associated_words_note": "難波（なには）、ながす、こや、ながら、見つ、まろや"
+    },
+    {
+      "makurakotoba": "つのさはふ",
+      "reading": "",
+      "associated_words_note": "石（いは）"
+    },
+    {
+      "makurakotoba": "妻籠もる・夫籠もる",
+      "reading": "つまごもる",
+      "associated_words_note": "小佐保（をさほ）、屋上の山（やかみのやま）"
+    },
+    {
+      "makurakotoba": "露霜の",
+      "reading": "つゆじもの/つゆしもの",
+      "associated_words_note": "消（け）、置く、秋"
+    },
+    {
+      "makurakotoba": "剣太刀",
+      "reading": "つるぎたち",
+      "associated_words_note": "身に添ふ、とぐ、斎ふ（いはふ）、な"
+    },
+    {
+      "makurakotoba": "解き衣の",
+      "reading": "ときぎぬの",
+      "associated_words_note": "乱る"
+    },
+    {
+      "makurakotoba": "時つ風",
+      "reading": "ときつかぜ",
+      "associated_words_note": "吹飯（ふけひ）"
+    },
+    {
+      "makurakotoba": "飛ぶ鳥の",
+      "reading": "とぶとりの",
+      "associated_words_note": "明日香（あすか）、早く"
+    },
+    {
+      "makurakotoba": "遠つ人",
+      "reading": "とほつひと",
+      "associated_words_note": "松（まつ）、雁（かり）"
+    },
+    {
+      "makurakotoba": "灯火の",
+      "reading": "ともしびの",
+      "associated_words_note": "明石"
+    },
+    {
+      "makurakotoba": "鶏が鳴く",
+      "reading": "とりがなく",
+      "associated_words_note": "東（あづま）"
+    },
+    {
+      "makurakotoba": "投ぐる箭の",
+      "reading": "なぐるさの",
+      "associated_words_note": "遠ざかる"
+    },
+    {
+      "makurakotoba": "夏草の",
+      "reading": "なつくさの",
+      "associated_words_note": "野島、しげし、深し、かりそめ、思ひしなゆ など"
+    },
+    {
+      "makurakotoba": "夏衣",
+      "reading": "なつごろも",
+      "associated_words_note": "薄し（うすし）、一重（ひとへ）、裁つ（たつ）"
+    },
+    {
+      "makurakotoba": "夏麻引く",
+      "reading": "なつさびく",
+      "associated_words_note": "う、うな、命"
+    },
+    {
+      "makurakotoba": "生黄泉の",
+      "reading": "なまよみの",
+      "associated_words_note": "甲斐（かひ）"
+    },
+    {
+      "makurakotoba": "弱竹の",
+      "reading": "なよたけの",
+      "associated_words_note": "とをよる、よ、節（ふし）"
+    },
+    {
+      "makurakotoba": "鳴る神の",
+      "reading": "なるかみの",
+      "associated_words_note": "音羽（おとは）"
+    },
+    {
+      "makurakotoba": "行潦",
+      "reading": "にわたづみ",
+      "associated_words_note": "川、流る"
+    },
+    {
+      "makurakotoba": "庭つ鳥",
+      "reading": "にわつとり",
+      "associated_words_note": "鶏（かけ）"
+    },
+    {
+      "makurakotoba": "鳰鳥の",
+      "reading": "にほどりの",
+      "associated_words_note": "葛飾（かづしか）、なづさふ、並ぶ、息長（おきなが）"
+    },
+    {
+      "makurakotoba": "鵼鳥の",
+      "reading": "ぬえどりの",
+      "associated_words_note": "のどよふ、うらなげ、片恋"
+    },
+    {
+      "makurakotoba": "射干玉の",
+      "reading": "ぬばたまの/むばたまの",
+      "associated_words_note": "黒、髪、夜、夕べ、月、夢 など。「うばたまの」に同じ。"
+    },
+    {
+      "makurakotoba": "梯立ての",
+      "reading": "はしだての",
+      "associated_words_note": "くら、くま、嶮し（さがし）"
+    },
+    {
+      "makurakotoba": "旗薄",
+      "reading": "はたすすき",
+      "associated_words_note": "穂（ほ）、うら。「はだすすき」、「はなすすき」とも。"
+    },
+    {
+      "makurakotoba": "花細し",
+      "reading": "はなぐはし",
+      "associated_words_note": "桜、葦"
+    },
+    {
+      "makurakotoba": "唐棣色の",
+      "reading": "はねずいろの",
+      "associated_words_note": "移ろひやすし"
+    },
+    {
+      "makurakotoba": "柞葉の",
+      "reading": "ははそばの",
+      "associated_words_note": "母"
+    },
+    {
+      "makurakotoba": "這う葛の",
+      "reading": "はふくずの",
+      "associated_words_note": "遠長し、絶えず、のちもあふ"
+    },
+    {
+      "makurakotoba": "這う蔦の",
+      "reading": "はふつたの",
+      "associated_words_note": "己が向き向き、別る"
+    },
+    {
+      "makurakotoba": "春霞",
+      "reading": "はるがすみ",
+      "associated_words_note": "春日（かすが）、立つ、おぼ、井の上（ゐのへ）"
+    },
+    {
+      "makurakotoba": "春草の",
+      "reading": "はるくさの",
+      "associated_words_note": "しげし、めづらし"
+    },
+    {
+      "makurakotoba": "春花の",
+      "reading": "はるはなの",
+      "associated_words_note": "匂ふ（にほふ）、めづらし、貴し（たふとし）、うつろふ"
+    },
+    {
+      "makurakotoba": "春日",
+      "reading": "はるひ/はるび",
+      "associated_words_note": "春日（かすが）。「はるひの/はるびの」、「はるひを/はるびを」とも。"
+    },
+    {
+      "makurakotoba": "久方の",
+      "reading": "ひさかたの",
+      "associated_words_note": "天（あめ、あま）、雨、月、雲、空、光 など"
+    },
+    {
+      "makurakotoba": "ひな曇り",
+      "reading": "ひなくもり",
+      "associated_words_note": "碓氷（うすひ）"
+    },
+    {
+      "makurakotoba": "日の下の",
+      "reading": "ひのもとの",
+      "associated_words_note": "草香（くさか）"
+    },
+    {
+      "makurakotoba": "日の本の",
+      "reading": "ひのもとの",
+      "associated_words_note": "大和"
+    },
+    {
+      "makurakotoba": "深海松の",
+      "reading": "ふかみるの",
+      "associated_words_note": "深む、見る"
+    },
+    {
+      "makurakotoba": "藤波の",
+      "reading": "ふぢなみの",
+      "associated_words_note": "思ひもとほり、並、よる、たつ"
+    },
+    {
+      "makurakotoba": "冬籠り",
+      "reading": "ふゆごもり",
+      "associated_words_note": "春、張る"
+    },
+    {
+      "makurakotoba": "降る雪の",
+      "reading": "ふるゆきの",
+      "associated_words_note": "消（け）、白、いちしろし"
+    },
+    {
+      "makurakotoba": "時鳥・杜鵑",
+      "reading": "ほととぎす",
+      "associated_words_note": "飛ぶ、とば"
+    },
+    {
+      "makurakotoba": "真金吹く",
+      "reading": "まがねふく",
+      "associated_words_note": "吉備、丹生（にふ）"
+    },
+    {
+      "makurakotoba": "真木割く",
+      "reading": "まきさく",
+      "associated_words_note": "桧（ひ）"
+    },
+    {
+      "makurakotoba": "真木柱",
+      "reading": "まきばしら",
+      "associated_words_note": "太し"
+    },
+    {
+      "makurakotoba": "真菰刈る",
+      "reading": "まこもかる",
+      "associated_words_note": "大野川原、淀"
+    },
+    {
+      "makurakotoba": "益荒男の・丈夫の",
+      "reading": "ますらをの",
+      "associated_words_note": "手結が浦（たゆひがうら）"
+    },
+    {
+      "makurakotoba": "真澄鏡・真十鏡",
+      "reading": "まそかがみ",
+      "associated_words_note": "見る、懸く、床（とこ）、磨ぐ（とぐ）、清し、照る、面影、蓋（ふた）"
+    },
+    {
+      "makurakotoba": "松が根の",
+      "reading": "まつがねの",
+      "associated_words_note": "待つ、絶ゆる事なく"
+    },
+    {
+      "makurakotoba": "眉引きの",
+      "reading": "まよびきの",
+      "associated_words_note": "横山"
+    },
+    {
+      "makurakotoba": "御食向かふ",
+      "reading": "みけむかふ",
+      "associated_words_note": "淡路"
+    },
+    {
+      "makurakotoba": "御心を",
+      "reading": "みこころを",
+      "associated_words_note": "広田、長田、吉野"
+    },
+    {
+      "makurakotoba": "水薦刈る",
+      "reading": "みこもかる",
+      "associated_words_note": "信濃"
+    },
+    {
+      "makurakotoba": "瑞垣の",
+      "reading": "みづがきの",
+      "associated_words_note": "神、久し"
+    },
+    {
+      "makurakotoba": "水茎の",
+      "reading": "みづくきの",
+      "associated_words_note": "水城（みづき）、岡（をか）"
+    },
+    {
+      "makurakotoba": "三つ栗の",
+      "reading": "みつぐりの",
+      "associated_words_note": "中、那賀（なか）"
+    },
+    {
+      "makurakotoba": "水鳥の",
+      "reading": "みづとりの",
+      "associated_words_note": "浮き、立つ 、鴨、賀茂（かも） 、青（あを）"
+    },
+    {
+      "makurakotoba": "みつみつし",
+      "reading": "",
+      "associated_words_note": "久米（くめ）"
+    },
+    {
+      "makurakotoba": "水無瀬川",
+      "reading": "みなせがは",
+      "associated_words_note": "下"
+    },
+    {
+      "makurakotoba": "蜷の腸",
+      "reading": "みなのわた",
+      "associated_words_note": "か黒し"
+    },
+    {
+      "makurakotoba": "武蔵鐙",
+      "reading": "むさしあぶみ",
+      "associated_words_note": "さすが、ふみ、踏む（ふむ）"
+    },
+    {
+      "makurakotoba": "群肝の・村肝の",
+      "reading": "むらぎもの/むらきもの",
+      "associated_words_note": "心"
+    },
+    {
+      "makurakotoba": "群玉の",
+      "reading": "むらたまの",
+      "associated_words_note": "枢（くる）"
+    },
+    {
+      "makurakotoba": "群鳥の",
+      "reading": "むらどりの",
+      "associated_words_note": "立つ、むら立つ、朝立つ"
+    },
+    {
+      "makurakotoba": "望月の",
+      "reading": "もちづきの",
+      "associated_words_note": "満る、足れる、めづらし"
+    },
+    {
+      "makurakotoba": "黐鳥の",
+      "reading": "もちどりの",
+      "associated_words_note": "かからはし"
+    },
+    {
+      "makurakotoba": "武士の",
+      "reading": "もののふの",
+      "associated_words_note": "八十（やそ）、五十（い）、矢（や）、磐瀬（いはせ）"
+    },
+    {
+      "makurakotoba": "紅葉の・黄葉の",
+      "reading": "もみぢばの",
+      "associated_words_note": "移る、過ぐ、朱（あけ）"
+    },
+    {
+      "makurakotoba": "百敷の",
+      "reading": "ももしきの",
+      "associated_words_note": "大宮"
+    },
+    {
+      "makurakotoba": "百足らず",
+      "reading": "ももたらず",
+      "associated_words_note": "八十（やそ）、五十（い）"
+    },
+    {
+      "makurakotoba": "百伝ふ",
+      "reading": "ももづたふ",
+      "associated_words_note": "八十（やそ）、五十（い）、渡る、津、磐余（いはれ）"
+    },
+    {
+      "makurakotoba": "焼き太刀の",
+      "reading": "やきたちの",
+      "associated_words_note": "利（と）、へつかふ"
+    },
+    {
+      "makurakotoba": "八雲立つ",
+      "reading": "やくもたつ",
+      "associated_words_note": "出雲。「八雲さす」、「やつめさす」とも。"
+    },
+    {
+      "makurakotoba": "焼き太刀の",
+      "reading": "やきたちの",
+      "associated_words_note": "利（と）、へつかふ"
+    },
+    {
+      "makurakotoba": "八隅知し・安見知し",
+      "reading": "やすみしし",
+      "associated_words_note": "わが大君"
+    },
+    {
+      "makurakotoba": "八百丹よし",
+      "reading": "やほによし",
+      "associated_words_note": "築く"
+    },
+    {
+      "makurakotoba": "山川の",
+      "reading": "やまがはの",
+      "associated_words_note": "あさ、音（おと）、たぎつ、はやし、流る"
+    },
+    {
+      "makurakotoba": "山菅の",
+      "reading": "やますげの",
+      "associated_words_note": "実（み）、乱る、背向（そがひ）、止まず"
+    },
+    {
+      "makurakotoba": "山たづの",
+      "reading": "やまたづの",
+      "associated_words_note": "迎ふ"
+    },
+    {
+      "makurakotoba": "行く川の",
+      "reading": "ゆくかはの",
+      "associated_words_note": "過ぐ"
+    },
+    {
+      "makurakotoba": "行く鳥の",
+      "reading": "ゆくとりの",
+      "associated_words_note": "争ふ、群がる"
+    },
+    {
+      "makurakotoba": "行く水の",
+      "reading": "ゆくみづの",
+      "associated_words_note": "過ぐ、とどめかぬ"
+    },
+    {
+      "makurakotoba": "木綿襷",
+      "reading": "ゆふだすき",
+      "associated_words_note": "かく、結ぶ"
+    },
+    {
+      "makurakotoba": "木綿畳",
+      "reading": "ゆふだたみ",
+      "associated_words_note": "手向（たむけ）、た"
+    },
+    {
+      "makurakotoba": "木綿花の",
+      "reading": "ゆふはなの",
+      "associated_words_note": "栄ゆ（さかゆ）"
+    },
+    {
+      "makurakotoba": "夕月夜",
+      "reading": "ゆふづくよ",
+      "associated_words_note": "暁闇（あかときやみ）、小倉（をぐら）、入る（いる）、いり"
+    },
+    {
+      "makurakotoba": "長庚 の・夕星の",
+      "reading": "ゆふつづの",
+      "associated_words_note": "夕べ、か行きかく行き"
+    },
+    {
+      "makurakotoba": "若草の",
+      "reading": "わかくさの",
+      "associated_words_note": "夫、妻（つま）、新（にひ）、若、思ひつく"
+    },
+    {
+      "makurakotoba": "若菰を",
+      "reading": "わかごもを",
+      "associated_words_note": "刈る（かる）、かり"
+    },
+    {
+      "makurakotoba": "我が畳",
+      "reading": "わがたたみ",
+      "associated_words_note": "三重（みへ）"
+    },
+    {
+      "makurakotoba": "吾妹子に",
+      "reading": "わぎもこに",
+      "associated_words_note": "楝（あふち）、近江（あふみ）、 逢坂山 （あふさかやま）、淡路（あはぢ）"
+    },
+    {
+      "makurakotoba": "吾妹子を",
+      "reading": "わぎもこを",
+      "associated_words_note": "いざみの山、早み"
+    },
+    {
+      "makurakotoba": "海の底",
+      "reading": "わたのそこ",
+      "associated_words_note": "沖"
+    },
+    {
+      "makurakotoba": "居待ち月",
+      "reading": "ゐまちづき",
+      "associated_words_note": "明石"
+    },
+    {
+      "makurakotoba": "鴛鴦の",
+      "reading": "をしどりの",
+      "associated_words_note": "憂き"
+    },
+    {
+      "makurakotoba": "小楯",
+      "reading": "をだて",
+      "associated_words_note": "大和"
+    }
+  ],
+  "meta": {
+    "title": "枕詞一覧（読み・かかる句） - Free Download",
+    "description": "和歌などで用いられる枕詞の一覧。枕詞、読み、かかる句・備考を収録。 Contains 282 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "枕詞一覧（読み・かかる句） | ListBase",
+    "seo_description": "Download 枕詞一覧（読み・かかる句） — 282 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 282 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E6%9E%95%E8%A9%9E"
+    ]
+  }
+}
