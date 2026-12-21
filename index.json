@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-21T02:27:30.678Z",
-  "total_datasets": 692,
-  "total_records": 479908,
+  "generated": "2026-12-21T02:28:13.962Z",
+  "total_datasets": 693,
+  "total_records": 479961,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -17254,6 +17254,31 @@
         "xlsx": {
           "name": "ja-shitei-boryokudan_JA.xlsx",
           "size": 8199
+        }
+      }
+    },
+    {
+      "id": "ja-shonenin-ichiran",
+      "name": "少年院一覧",
+      "category": "society",
+      "record_count": 53,
+      "columns": [
+        "name",
+        "location",
+        "type",
+        "status"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10230,
+      "files": {
+        "csv": {
+          "name": "ja-shonenin-ichiran_JA.csv",
+          "size": 4833
+        },
+        "xlsx": {
+          "name": "ja-shonenin-ichiran_JA.xlsx",
+          "size": 9196
         }
       }
     },
