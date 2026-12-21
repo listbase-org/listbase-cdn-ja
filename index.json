@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-20T02:25:51.412Z",
-  "total_datasets": 690,
-  "total_records": 479426,
+  "generated": "2026-12-21T02:27:19.079Z",
+  "total_datasets": 691,
+  "total_records": 479848,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "transport",
@@ -18514,6 +18514,32 @@
         "xlsx": {
           "name": "ja-juyo-dentoteki-kenzobutsugun_JA.xlsx",
           "size": 13681
+        }
+      }
+    },
+    {
+      "id": "ja-kankochi-ichiran",
+      "name": "日本の観光地一覧",
+      "category": "tourism",
+      "record_count": 422,
+      "columns": [
+        "region",
+        "prefecture",
+        "place",
+        "type",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 107657,
+      "files": {
+        "csv": {
+          "name": "ja-kankochi-ichiran_JA.csv",
+          "size": 62754
+        },
+        "xlsx": {
+          "name": "ja-kankochi-ichiran_JA.xlsx",
+          "size": 35600
         }
       }
     },

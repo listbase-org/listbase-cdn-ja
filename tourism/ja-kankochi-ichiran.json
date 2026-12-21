@@ -1,0 +1,3005 @@
+{
+  "id": "ja-kankochi-ichiran",
+  "name": "日本の観光地一覧",
+  "title": "日本の観光地一覧",
+  "description": "日本の観光地を地方・都道府県ごとにまとめた一覧。市町村名、観光の種類、主な観光スポットを掲載。",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 422,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "prefecture",
+      "label": "Prefecture",
+      "type": "string"
+    },
+    {
+      "key": "place",
+      "label": "Place",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "函館",
+      "type": "文化・グルメ",
+      "description": "五稜郭、重要伝統的建造物群保存地区「元町」、函館山の風景など。イカが有名。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "松前",
+      "type": "歴史遺産",
+      "description": "松前城と寺町。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "七飯",
+      "type": "自然・保養",
+      "description": "大沼・小沼などの大沼国定公園。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "小樽",
+      "type": "町並・グルメ",
+      "description": "小樽運河、北のウォール街、手宮線、北一硝子など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "倶知安・ニセコ",
+      "type": "保養地・自然",
+      "description": "国際的なスキーリゾート。羊蹄山・ニセコアンヌプリなどの山岳、ニセコ温泉郷。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "積丹",
+      "type": "自然・文化",
+      "description": "神威岬、積丹岬・島武意海岸、積丹温泉、ソーラン節関係など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "登別",
+      "type": "保養地",
+      "description": "登別温泉、カルルス温泉など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "洞爺湖・壮瞥",
+      "type": "自然・保養地",
+      "description": "洞爺湖、有珠山、昭和新山、洞爺湖温泉など温泉。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "札幌",
+      "type": "文化・グルメ",
+      "description": "時計台、大通公園、北大、グルメなど。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "旭川",
+      "type": "文化・グルメ",
+      "description": "旭山動物園、北海道ガーデン街道、カムイスキーリンクスなどのスキー場、グルメ、アイヌ文化、など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "富良野・上富良野・中富良野",
+      "type": "農村風景・文化・スポーツ",
+      "description": "ラベンダー畑などの農村風景、ドラマのロケ地、富良野スキー場などのスキー場。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "上川",
+      "type": "自然・保養",
+      "description": "大雪山、層雲峡、層雲峡温泉・大雪高原温泉など温泉。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "東川",
+      "type": "自然・農村風景",
+      "description": "大雪山国立公園の玄関口。旭岳温泉・天人峡温泉など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "美瑛",
+      "type": "農村風景",
+      "description": "青い池、四季彩の丘など丘陵地帯の景観。白金温泉など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "占冠",
+      "type": "保養地",
+      "description": "星野リゾート トマムの大規模リゾート（スキー場など）。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "稚内",
+      "type": "自然",
+      "description": "最北端の町、宗谷岬、野寒布岬など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "豊富・幌延",
+      "type": "自然・保養",
+      "description": "サロベツ原野、豊富温泉。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "礼文",
+      "type": "自然",
+      "description": "高山植物（レブンウスユキソウ）自生地など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "利尻町・利尻富士町の利尻島",
+      "type": "自然",
+      "description": "利尻山（利尻富士）、仙法志崎など海岸。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "網走",
+      "type": "自然・歴史遺産・文化",
+      "description": "冬季の流氷、網走五湖、網走刑務所・監獄関係、ジャッカドフニなど少数民族関係。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "紋別",
+      "type": "自然",
+      "description": "流氷など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "斜里・羅臼",
+      "type": "自然・保養",
+      "description": "羅臼岳・知床五湖などの世界遺産知床、ウトロ温泉などの温泉。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "釧路",
+      "type": "自然",
+      "description": "釧路湿原・阿寒湖・幣舞橋・釧路和商市場。阿寒湖畔温泉などの温泉、阿寒湖畔のアイヌコタンなど。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "厚岸",
+      "type": "自然・グルメ",
+      "description": "厚岸霧多布昆布森国定公園、別寒辺牛湿原、厚岸湖、厚岸かぐら、道の駅厚岸グルメパークなど。全国屈指の牡蠣の生産地として、5月と10月の年2回、牡蠣まつりが開催されている。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "弟子屈",
+      "type": "自然・保養地",
+      "description": "摩周湖・屈斜路湖、摩周温泉・川湯温泉。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "根室",
+      "type": "自然",
+      "description": "納沙布岬、風蓮湖など。"
+    },
+    {
+      "region": "北海道地方",
+      "prefecture": "",
+      "place": "別海",
+      "type": "自然",
+      "description": "トドワラ・ナラワラなどの野付半島。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "青森県",
+      "place": "青森",
+      "type": "文化・自然・保養",
+      "description": "ねぶた、浅虫温泉、三内丸山遺跡、八甲田連峰など"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "青森県",
+      "place": "むつ市・大間・東通など下北半島",
+      "type": "自然・文化・保養",
+      "description": "恐山、仏ヶ浦、大間崎、尻屋崎、薬研温泉など。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "青森県",
+      "place": "弘前",
+      "type": "文化・町並・自然",
+      "description": "弘前城（国史跡）、重伝建地区、神社・寺院、洋風建築、弘前ねぷた、岩木山など"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "青森県",
+      "place": "青森県十和田市・秋田県小坂",
+      "type": "自然・保養",
+      "description": "十和田湖、奥入瀬渓流、十和田湖畔温泉。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "青森県",
+      "place": "秋田県八峰・青森県西目屋・深浦・鯵ヶ沢",
+      "type": "自然・保養",
+      "description": "赤石渓流やブナ原生林など白神山地、十二湖、日本キャニオン。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "秋田県",
+      "place": "男鹿",
+      "type": "自然・文化",
+      "description": "入道崎・一ノ目潟・二ノ目潟・寒風山・なまはげ"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "秋田県",
+      "place": "横手",
+      "type": "自然・歴史・文化",
+      "description": "かまくら、横手公園、秋田ふるさと村、増田の町並み、まんが美術館など。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "秋田県",
+      "place": "大仙市",
+      "type": "文化",
+      "description": "大曲の花火"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "秋田県",
+      "place": "北部を除く仙北市",
+      "type": "歴史遺産・町並・自然・保養",
+      "description": "角館の武家屋敷通り、田沢湖、乳頭温泉郷などの温泉。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "秋田県",
+      "place": "岩手県八幡平市・秋田県鹿角・仙北市北部などの八幡平周辺",
+      "type": "自然・保養",
+      "description": "安比高原などの高原、スキー場、八幡平温泉郷・玉川温泉など温泉。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "盛岡",
+      "type": "文化・保養",
+      "description": "盛岡城跡公園、石川啄木関係、岩手銀行赤レンガ館、旧南部氏別邸庭園や南昌荘を始めとする保護庭園群"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "葛巻",
+      "type": "自然・保養",
+      "description": "平庭高原などの高原。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "花巻",
+      "type": "文化・保養",
+      "description": "花巻温泉郷、宮沢賢治関係、高村光太郎関係など。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "遠野",
+      "type": "文化・農村風景",
+      "description": "柳田國男『遠野物語』にまつわる民俗関係、民話関係、南部曲り家など。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "奥州",
+      "type": "歴史遺産・文化・自然",
+      "description": "えさし藤原の郷、水沢三偉人（高野長英・後藤新平・斉藤実）関係、正法寺、胆沢ダム、焼石岳、種山ヶ原、日高火防祭、南部鉄器、岩谷堂箪笥、秀衡塗、前沢牛、江刺りんごなど。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "平泉",
+      "type": "歴史遺産・文化",
+      "description": "世界遺産である「平泉―仏国土（浄土）を表す建築・庭園及び考古学的遺跡群―」、柳之御所遺跡、達谷窟、高館義経堂、秀衡塗、藤原まつりなど。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "一関",
+      "type": "自然・保養",
+      "description": "一関温泉郷、厳美渓、猊鼻渓、幽玄洞など。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "宮古・田野畑・釜石など三陸海岸",
+      "type": "自然・保養",
+      "description": "北山崎、鵜ノ巣断崖、浄土ヶ浜、碁石海岸、高田松原など"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "岩手県",
+      "place": "岩泉",
+      "type": "自然",
+      "description": "竜泉洞、早坂高原。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "宮城県",
+      "place": "仙台",
+      "type": "歴史遺産・文化・保養",
+      "description": "仙台城、グルメ（牛タン焼きなど）、秋保温泉。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "宮城県",
+      "place": "松島・塩竈・東松島市",
+      "type": "自然・歴史遺産",
+      "description": "日本三景の松島、塩竈神社。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "宮城県",
+      "place": "大崎市鳴子地区",
+      "type": "自然・温泉",
+      "description": "鳴子温泉郷。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "宮城県",
+      "place": "山形市南東部・上山市東部・宮城県蔵王町・川崎町の蔵王連峰周辺",
+      "type": "自然・保養",
+      "description": "御釜などの湖沼、蔵王温泉・遠刈田温泉などの温泉、スキー場、高山植物（コマクサなど）自生地、樹氷。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "山形県",
+      "place": "南東部を除く山形",
+      "type": "歴史・文化",
+      "description": "立石寺（山寺）、芋煮、花笠踊り"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "山形県",
+      "place": "東部を除く上山",
+      "type": "保養・文化",
+      "description": "上山温泉、斎藤茂吉関係。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "山形県",
+      "place": "鶴岡・庄内町・西川",
+      "type": "文化・歴史遺産・自然・温泉",
+      "description": "出羽三山（羽黒山、月山、湯殿山）、朝日連峰。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "福島県",
+      "place": "会津若松",
+      "type": "歴史遺産",
+      "description": "若松城（鶴ヶ城）。白虎隊関係。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "福島県",
+      "place": "喜多方",
+      "type": "町並・文化",
+      "description": "土蔵の街、喜多方ラーメン"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "福島県",
+      "place": "猪苗代町・北塩原・磐梯町",
+      "type": "自然・保養",
+      "description": "裏磐梯、五色沼、猪苗代湖、磐梯山、スキー場、温泉。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "福島県",
+      "place": "いわき市小名浜地区・常磐地区",
+      "type": "保養",
+      "description": "いわき小名浜みなとオアシス、海岸、いわき湯本温泉、スパリゾート・ハワイアンズなど。"
+    },
+    {
+      "region": "東北地方",
+      "prefecture": "福島県",
+      "place": "福島県檜枝岐・群馬県片品・新潟県魚沼",
+      "type": "自然・文化・保養",
+      "description": "尾瀬、檜枝岐歌舞伎、スキー場、温泉。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "水戸",
+      "type": "歴史遺産",
+      "description": "偕楽園、水戸黄門祭など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "つくば",
+      "type": "自然",
+      "description": "筑波山など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "大洗",
+      "type": "自然・保養",
+      "description": "アクアワールド・大洗、大洗サンビーチなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "大子",
+      "type": "保養・自然",
+      "description": "大子温泉、袋田温泉、袋田の滝。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "牛久",
+      "type": "建造物",
+      "description": "牛久大仏"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "土浦",
+      "type": "建造物",
+      "description": "土浦城跡、街並み"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "鹿嶋",
+      "type": "歴史遺産・町並・文化",
+      "description": "鹿島神宮と鳥居前町、下津海水浴場など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "茨城県",
+      "place": "潮来",
+      "type": "歴史遺産・町並・文化",
+      "description": "潮来祇園祭禮、十二橋めぐり、前川あやめ園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "宇都宮",
+      "type": "歴史遺産・自然",
+      "description": "大谷資料館、大谷寺、大谷平和観音、ろまんちっく村"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "足利",
+      "type": "歴史遺産・自然・町並",
+      "description": "関東の小京都と称される町並、足利学校、鑁阿寺、あしかがフラワーパーク、足利花火大会など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "栃木",
+      "type": "歴史遺産・自然・町並",
+      "description": "小江戸と称される町並、太平山、など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "佐野",
+      "type": "歴史遺産・自然",
+      "description": "惣宗寺（佐野厄除け大師）、唐沢山神社、田中正造旧宅など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "鹿沼",
+      "type": "歴史遺産・自然",
+      "description": "古峯神社、加蘇山神社など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "真岡",
+      "type": "自然",
+      "description": "真岡鐵道のSL、真岡観光リス村など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "大田原",
+      "type": "自然・保養",
+      "description": "大田原温泉、栃木県なかがわ水遊園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "那須塩原市・那須町",
+      "type": "自然・温泉・保養",
+      "description": "那須温泉郷、塩原温泉郷、殺生石、もみじ谷大吊橋など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "日光",
+      "type": "歴史遺産・自然・温泉",
+      "description": "日光の社寺/二社一寺（日光東照宮・日光二荒山神社・輪王寺）、華厳滝、日光湯元温泉、鬼怒川温泉、川治温泉、戦場ヶ原、鬼怒沼、奥鬼怒温泉郷、男体山、中禅寺湖、いろは坂、日光杉並木など。国際観光文化都市。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "栃木県",
+      "place": "足尾",
+      "type": "歴史遺産・自然",
+      "description": "足尾銅山の精錬所・古河橋・足尾迎賓館などの産業遺産、銅親水公園、足尾温泉など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "群馬県",
+      "place": "桐生・大間々",
+      "type": "歴史遺産・自然・文化",
+      "description": "織都と称される町並、桐生天満宮、桐生八木節まつり、桐生からくり人形、鋸屋根の織物工場群・絹撚記念館などの近代化遺産、桐生川源流林、高津戸峡、わたらせ渓谷鐵道、水沼温泉センター、富弘美術館など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "群馬県",
+      "place": "館林",
+      "type": "自然",
+      "description": "つつじが岡公園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "群馬県",
+      "place": "草津",
+      "type": "保養地",
+      "description": "草津温泉、草津白根山の湯釜。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "群馬県",
+      "place": "渋川",
+      "type": "保養・自然",
+      "description": "赤城山、榛名山、伊香保温泉。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "群馬県",
+      "place": "水上",
+      "type": "保養・自然",
+      "description": "水上温泉郷・猿ヶ京温泉などの温泉、谷川岳、スキー場。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "群馬県",
+      "place": "嬬恋・長野原",
+      "type": "自然・保養",
+      "description": "浅間山、鬼押出し、北軽井沢、鹿沢温泉・万座温泉などの温泉。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "大宮",
+      "type": "歴史遺産・文化",
+      "description": "氷川神社、鉄道博物館など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "川越",
+      "type": "歴史遺産・町並・文化",
+      "description": "小江戸と称される蔵造りの町並み、喜多院、川越まつり、サツマイモ料理など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "所沢",
+      "type": "文化・自然",
+      "description": "西武ドーム、所沢航空記念公園、ところざわまつり、狭山丘陵とトトロの森など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "日高",
+      "type": "自然",
+      "description": "巾着田曼珠沙華"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "秩父・長瀞",
+      "type": "文化・歴史遺産・自然",
+      "description": "秩父夜祭り、奥秩父山塊、秩父湖、中津川渓谷、長瀞渓谷、秩父三十四箇所、羊山公園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "東松山",
+      "type": "文化",
+      "description": "埼玉県こども動物自然公園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "蓮田",
+      "type": "文化・歴史遺産・自然",
+      "description": "黒浜貝塚、黒浜沼、蓑虫美術館など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "埼玉県",
+      "place": "宮代",
+      "type": "文化",
+      "description": "東武動物公園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "千葉",
+      "type": "",
+      "description": "（自然・文化・建造物）稲毛海浜公園、千葉ポートタワーなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "香取佐原",
+      "type": "歴史遺産・町並・文化",
+      "description": "香取神宮、小江戸と称される佐原の町並み、佐原の大祭、十二橋めぐり、水郷佐原あやめパークなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "船橋",
+      "type": "自然・文化",
+      "description": "ふなばしアンデルセン公園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "市川",
+      "type": "自然",
+      "description": "市川市動植物園、里見公園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "浦安",
+      "type": "文化",
+      "description": "東京ディズニーリゾート、イクスピアリなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "成田",
+      "type": "歴史遺産",
+      "description": "成田山新勝寺と門前町など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "木更津",
+      "type": "文化",
+      "description": "海ほたるパーキングエリアなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "富津",
+      "type": "自然・文化",
+      "description": "マザー牧場など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "袖ケ浦",
+      "type": "自然・文化",
+      "description": "東京ドイツ村など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "市原",
+      "type": "自然・文化",
+      "description": "市原ぞうの国など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "銚子",
+      "type": "自然・建造物",
+      "description": "犬吠埼灯台、海水浴場、初日の出など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "山武",
+      "type": "自然・文化",
+      "description": "蓮沼海浜公園、航空科学博物館など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "勝浦",
+      "type": "自然・文化",
+      "description": "勝浦海中公園、海水浴場、温泉保養施設、朝市、かつうらビッグひな祭りなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "安房鴨川",
+      "type": "自然・保養地",
+      "description": "鴨川シーワールド、海水浴場、サーフィン、お花畑、鯛の浦など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "館山・南房総市",
+      "type": "自然・保養地",
+      "description": "お花畑、海水浴場、臨海学校など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "千葉県",
+      "place": "大多喜",
+      "type": "自然・保養地",
+      "description": "養老渓谷など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "池袋",
+      "type": "文化",
+      "description": "サンシャインシティ、サンシャイン水族館、乙女ロードなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "新宿",
+      "type": "建造物・文化",
+      "description": "新宿御苑・ゴールデン街、都庁展望台など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "渋谷",
+      "type": "建造物",
+      "description": "ハチ公像・スクランブル交差点など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "浅草",
+      "type": "町並・文化",
+      "description": "下町の風情を残した町並、浅草寺、浅草神社、雷門、浅草花やしき、合羽橋道具街など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "墨田",
+      "type": "建造物・保養",
+      "description": "東京スカイツリー、ソラマチ、両国国技館、東京都江戸東京博物館など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "上野",
+      "type": "文化",
+      "description": "上野恩賜公園・寛永寺と周辺の文化施設、アメヤ横丁など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "秋葉原",
+      "type": "文化",
+      "description": "電気街など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "丸の内・八重洲・銀座・築地",
+      "type": "建造物",
+      "description": "皇居、日比谷公園、歌舞伎座、築地市場、東京駅など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "後楽・水道橋",
+      "type": "建造物",
+      "description": "東京ドーム、東京ドームシティ、小石川後楽園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "九段下",
+      "type": "建造物",
+      "description": "靖国神社、日本武道館など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "原宿",
+      "type": "建造物・文化",
+      "description": "明治神宮、代々木公園、竹下通りなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "下北沢",
+      "type": "文化",
+      "description": "本多劇場、下北沢ザ・スズナリなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "芝公園",
+      "type": "建造物",
+      "description": "東京タワー・増上寺など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "浜松町",
+      "type": "建造物",
+      "description": "浜離宮恩賜庭園・旧芝離宮恩賜庭園など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "神楽坂",
+      "type": "建造物",
+      "description": "東京大神宮・街並みなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "羽田",
+      "type": "建造物",
+      "description": "東京国際空港・HANEDA INNOVATION CITY・羽田エアポートガーデン・穴守稲荷神社など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "八王子",
+      "type": "自然・保養",
+      "description": "高尾山、金剛の滝など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "東京都",
+      "place": "奥多摩・檜原",
+      "type": "自然・保養",
+      "description": "雲取山、払沢の滝、日の出山など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "川崎",
+      "type": "文化・建造物",
+      "description": "川崎大師、金山神社、京浜工業地帯など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "横浜",
+      "type": "文化・町並",
+      "description": "横浜中華街、山下公園、横浜みなとみらい21、三渓園、アソビルなど。ご当地ソングの数は日本最多。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "鎌倉",
+      "type": "歴史遺産・自然",
+      "description": "鎌倉大仏、鶴岡八幡宮、鎌倉五山、由比ヶ浜、七里ヶ浜など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "逗子・葉山",
+      "type": "文化・保養",
+      "description": "逗子マリーナ、逗子海岸、長者ヶ崎、湘南国際村など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "横須賀",
+      "type": "文化・町並",
+      "description": "三笠公園、どぶ板通り、猿島、観音崎など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "三崎",
+      "type": "自然・建造物",
+      "description": "三浦海岸、城ヶ島、剱埼灯台など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "藤沢・茅ヶ崎",
+      "type": "文化・保養",
+      "description": "江の島、湘南海岸、片瀬西浜・鵠沼海水浴場、片瀬東浜海水浴場、サザンビーチちがさき、東洋のマイアミビーチ。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "海老名市",
+      "type": "文化",
+      "description": "秋葉山古墳群、相模国分寺跡"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "座間",
+      "type": "自然",
+      "description": "谷戸山公園、ひまわり畑"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "伊勢原・秦野",
+      "type": "自然・建造物",
+      "description": "大山、大山阿夫利神社、鶴巻温泉など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "相模湖",
+      "type": "自然・建造物",
+      "description": "相模湖、さがみ湖MORI MORIなど。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "小田原",
+      "type": "自然・建造物",
+      "description": "小田原城など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "大磯",
+      "type": "文化・保養",
+      "description": "海水浴場など"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "湯河原",
+      "type": "保養",
+      "description": "湯河原温泉、海水浴場など。"
+    },
+    {
+      "region": "関東地方",
+      "prefecture": "神奈川県",
+      "place": "箱根",
+      "type": "保養",
+      "description": "箱根温泉、芦ノ湖、箱根神社、箱根関所、大涌谷、仙石原、箱根駅伝。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "新潟県",
+      "place": "十日町・津南",
+      "type": "自然・温泉・レジャー",
+      "description": "大地の芸術祭 越後妻有アートトリエンナーレ、松之山温泉、美人林、越後松代棚田群。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "新潟県",
+      "place": "妙高赤倉",
+      "type": "保養地",
+      "description": "スキー場、赤倉温泉・関温泉などの温泉。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "新潟県",
+      "place": "越後湯沢",
+      "type": "保養地",
+      "description": "温泉、スキー。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "新潟県",
+      "place": "佐渡",
+      "type": "自然・文化・歴史遺産など",
+      "description": "外海府海岸、小木海岸、佐渡おけさ、史跡佐渡金山"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "新潟県",
+      "place": "村上",
+      "type": "自然・温泉",
+      "description": "瀬波温泉、笹川流れ"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "新潟県",
+      "place": "弥彦村",
+      "type": "歴史遺産•文化",
+      "description": "弥彦神社、弥彦温泉"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "山梨県",
+      "place": "富士吉田",
+      "type": "",
+      "description": "富士急ハイランド、富士登山基地。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "山梨県",
+      "place": "河口湖・山中湖",
+      "type": "保養・自然",
+      "description": "避暑地、別荘地、富士五湖の観光。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "山梨県",
+      "place": "北杜市",
+      "type": "保養・自然・文化",
+      "description": "清里（避暑地、別荘地）、八ヶ岳、甲斐駒ヶ岳、各種美術館。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "山梨県",
+      "place": "甲府市",
+      "type": "保養・自然・文化",
+      "description": "昇仙峡や信玄の湯 湯村温泉、武田神社や甲府城址などの遺構や山梨県立美術館や山梨県立文学館などの文化施設。信玄公祭りなどの各種イベント。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "山梨県",
+      "place": "笛吹市",
+      "type": "保養・文化",
+      "description": "石和温泉をはじめとする温泉街や山梨県立博物館、ブドウやモモなどのフルーツ狩り場が多くある。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "山梨県",
+      "place": "身延",
+      "type": "保養・文化",
+      "description": "身延山久遠寺（日蓮宗総本山で宿坊や門前町がある）、下部温泉、ゆばや身延饅頭、西嶋和紙などの民芸品が多くある。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "野辺山",
+      "type": "自然・保養",
+      "description": "野辺山高原の避暑地。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "小諸",
+      "type": "歴史遺産・文化",
+      "description": "小諸城（懐古園）、島崎藤村関係。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "長野",
+      "type": "歴史遺産・文化・自然・保養地",
+      "description": "善光寺と門前町、戸隠神社、飯縄高原、松代城址、戸隠スキー場"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "小布施",
+      "type": "町並・文化",
+      "description": "葛飾北斎関係、栗菓子。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "山ノ内",
+      "type": "自然・レジャー・保養地",
+      "description": "湯田中温泉、志賀高原。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "飯山・木島平・野沢温泉",
+      "type": "町並・文化・農村風景・自然・保養地",
+      "description": "雁木のある町並と寺院群、棚田などの農村風景、映画のロケ地、斑尾高原などのスキー場と避暑地。野沢温泉などの温泉。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "信濃町",
+      "type": "自然・保養・文化",
+      "description": "野尻湖、黒姫高原、小林一茶関係。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "千曲市",
+      "type": "文化・自然・保養",
+      "description": "姨捨山（歌枕、景勝地、棚田）、あんずの里（森のあんず）、戸倉上山田温泉（小石の湯）。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "上田",
+      "type": "文化・歴史遺産・自然",
+      "description": "菅平高原、上田城、塩田平の社寺、別所温泉、丸子温泉郷（鹿教湯温泉・霊泉寺温泉・大塩温泉）など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "安曇・奈川・梓川・四賀地区を除く松本",
+      "type": "歴史遺産・自然・保養地・文化",
+      "description": "松本城（国宝天守・国史跡）、旧開智学校、セイジ・オザワ 松本フェスティバル、中町、浅間温泉、美ヶ原温泉、美ヶ原、ドラマのロケ地。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "松本市安曇地区",
+      "type": "自然・保養",
+      "description": "穂高岳・焼岳など北アルプス、上高地（大正池、明神池など）、白骨温泉などの温泉、乗鞍高原（スキー場、のりくら温泉郷）。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "安曇野市・松川村・池田町・松本市梓川の安曇野地区",
+      "type": "文化・農村風景",
+      "description": "安曇野ちひろ美術館などの各種の美術館、大王わさび農場などの安曇野わさび田湧水群や、水田・そば畑の田園風景、田園風景の中の道祖神。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "白馬・小谷",
+      "type": "保養地",
+      "description": "避暑地、スキー場、温泉。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "軽井沢",
+      "type": "保養地",
+      "description": "避暑地、別荘地。国際観光文化都市。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "駒ヶ根・宮田",
+      "type": "自然",
+      "description": "木曽駒ヶ岳（千畳敷カール）"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "飯田",
+      "type": "自然・保養",
+      "description": "天竜峡（天竜舟下り）、天竜峡温泉。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "阿智",
+      "type": "保養",
+      "description": "昼神温泉、ヘブンスそのはらなど園原地区の観光施設、治部坂高原などのスキー場。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "木曽町・王滝・木祖",
+      "type": "自然・保養",
+      "description": "御嶽山、開田高原、スキー場。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "塩尻市楢川地区",
+      "type": "町並・歴史遺産・文化",
+      "description": "中山道奈良井宿、木曽漆器関係。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "上松",
+      "type": "自然・保養",
+      "description": "寝覚の床、赤沢自然休養林。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "長野県南木曽・岐阜県中津川市山口地区",
+      "type": "歴史遺産・町並",
+      "description": "妻籠宿・馬籠宿の中山道宿場。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "茅野・立科",
+      "type": "自然・保養地",
+      "description": "蓼科高原、車山高原、白樺湖、池の平温泉など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "長野県",
+      "place": "上諏訪・下諏訪",
+      "type": "歴史遺産・自然",
+      "description": "上諏訪温泉、下諏訪温泉、諏訪大社、高島城、諏訪湖、霧ヶ峰など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "富山県",
+      "place": "黒部",
+      "type": "自然・温泉",
+      "description": "宇奈月温泉などの温泉、黒部峡谷。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "富山県",
+      "place": "立山",
+      "type": "自然",
+      "description": "黒部ダム、立山黒部アルペンルート、立山など立山連峰。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "富山県",
+      "place": "高岡",
+      "type": "歴史遺産・自然",
+      "description": "国宝瑞龍寺、勝興寺、高岡古城公園（高岡城跡）、高岡大仏、雨晴海岸"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "石川県",
+      "place": "金沢",
+      "type": "歴史遺産・町並・文化",
+      "description": "兼六園、茶屋町（主計町、東山、にし茶屋街）、金沢21世紀美術館、加賀料理・和菓子など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "石川県",
+      "place": "七尾",
+      "type": "自然・保養",
+      "description": "和倉温泉など温泉、能登島。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "石川県",
+      "place": "輪島・珠洲・能登町・穴水の奥能登",
+      "type": "自然・歴史遺産・農村風景・文化",
+      "description": "輪島の朝市、上時国家・下時国家、舳倉島、輪島塗、白米千枚田、見附島（軍艦島）。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "石川県",
+      "place": "羽咋・志賀・宝達志水",
+      "type": "自然・歴史遺産",
+      "description": "能登金剛、巌門、千里浜なぎさドライブウェイ、気多大社。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "石川県",
+      "place": "加賀市",
+      "type": "保養",
+      "description": "山代温泉・片山津温泉・山中温泉の加賀温泉郷。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "芦原",
+      "type": "保養",
+      "description": "芦原温泉。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "福井",
+      "type": "歴史遺産",
+      "description": "特別史跡・特別名勝の一乗谷朝倉氏遺跡 、福井城跡、名勝養浩館庭園などの歴史遺産や博物館施設、越前そばの味覚"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "永平寺町",
+      "type": "文化遺産",
+      "description": "永平寺、手繰ヶ城山古墳など"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "坂井市",
+      "type": "自然・歴史文化",
+      "description": "東尋坊、丸岡城（国史跡）、瀧谷寺、 雄島、越前松島、味覚（越前ガニ）など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "越前町",
+      "type": "自然・産業",
+      "description": "越前海岸、越前岬、越前水仙、越前ガニなど。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "敦賀",
+      "type": "自然・歴史遺産",
+      "description": "気比松原、氣比神宮、敦賀港など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "美浜・若狭町",
+      "type": "自然・歴史遺産・町並",
+      "description": "名勝三方五湖と周辺のリアス式海岸、海水浴場、重伝建「熊川宿」、瓜割の滝（名水百選）など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "福井県",
+      "place": "小浜",
+      "type": "歴史遺産・自然",
+      "description": "名勝蘇洞門、国宝明通寺、重伝建「小浜西組」、遠敷の里、小浜城跡など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "熱海",
+      "type": "保養地・文化",
+      "description": "温泉地、数多くの映画・文学の舞台・ロケ地。国際観光文化都市。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "三島",
+      "type": "歴史遺産",
+      "description": "三島大社"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "沼津",
+      "type": "自然・レジャー",
+      "description": "沼津港・沼津港深海水族館"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "伊豆市",
+      "type": "保養地・文化",
+      "description": "温泉地、恋人岬、修善寺、浄蓮の滝数多くの映画・文学の舞台・ロケ地。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "伊東",
+      "type": "保養地",
+      "description": "温泉地。国際観光文化都市。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "掛川",
+      "type": "レジャー",
+      "description": "掛川花鳥園"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "静岡",
+      "type": "歴史遺産",
+      "description": "登呂遺跡、駿府城跡、三保松原、日本平など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "富士宮",
+      "type": "自然・歴史遺産・一部避暑地",
+      "description": "富士山の自然・文化遺産を多数所有、また富士山の登山口がある。朝霧高原・白糸の滝など。特別天然記念物を2つ有する。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "静岡県",
+      "place": "浜松",
+      "type": "自然・歴史遺産",
+      "description": "浜名湖・浜松城、浜松餃子"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "岐阜県",
+      "place": "高根地区・奥飛騨温泉郷などを除く飛騨高山",
+      "type": "町並・文化",
+      "description": "高山祭、小京都の街並み、高山陣屋。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "岐阜県",
+      "place": "高山市高根・上宝・奥飛騨温泉郷地区",
+      "type": "自然・保養",
+      "description": "平湯温泉など奥飛騨温泉郷、スキー場、乗鞍スカイライン、乗鞍岳など北アルプス。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "岐阜県",
+      "place": "下呂",
+      "type": "保養・自然",
+      "description": "下呂温泉、小坂温泉郷（濁河温泉・湯屋温泉・下島温泉）、飛騨川の渓流など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "岐阜県",
+      "place": "郡上",
+      "type": "郡上おどり・スキー場・レジャー・歴史遺産",
+      "description": "郡上八幡、郡上八幡城、大日ヶ岳、白山信仰、白鳥おどり、長良川源流、鮎釣り、古い町並み、西日本最大級のスキー場など。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "岐阜県",
+      "place": "岐阜県大野郡白川村及び富山県南砺市平・上平地区",
+      "type": "歴史遺産",
+      "description": "世界遺産である白川郷・五箇山の合掌造り集落、御母衣ダムなど。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "名古屋",
+      "type": "歴史遺産・文化・産業・レジャー",
+      "description": "名古屋城、熱田神宮、徳川美術館、トヨタ産業技術記念館、レゴランド・ジャパン、ノリタケの森、リニア・鉄道館。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "瀬戸",
+      "type": "歴史遺産・文化・産業",
+      "description": "定光寺、愛知県陶磁資料館、瀬戸蔵、赤津焼会館、窯垣の小径、瀬戸市新世紀工芸館、招き猫ミュージアム。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "常滑",
+      "type": "歴史遺産・文化・産業",
+      "description": "やきもの散歩道、INAXライブミュージアム、めんたいパーク、盛田味の館、斉年寺。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "半田",
+      "type": "歴史遺産・文化・産業",
+      "description": "博物館「酢の里」、新美南吉記念館、半田赤レンガ建物、矢勝川、常楽寺。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "南知多",
+      "type": "自然・保養",
+      "description": "羽豆岬、篠島、日間賀島、南知多温泉郷、南知多ビーチランド、観光農園花ひろば。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "豊川",
+      "type": "歴史遺産",
+      "description": "豊川稲荷、砥鹿神社、御油の松並木、財賀寺、三明寺。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "岡崎",
+      "type": "歴史遺産・産業",
+      "description": "岡崎城、大樹寺、滝山寺、伊賀八幡宮、八丁味噌の郷。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "蒲郡",
+      "type": "保養",
+      "description": "形原温泉・西浦温泉・三谷温泉、竹島、ラグーナ蒲郡。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "犬山",
+      "type": "文化・歴史遺産・保養",
+      "description": "犬山城（国宝・国史跡）、如庵、博物館明治村、リトルワールド、日本モンキーパーク、日本ライン下り、鵜飼い、犬山温泉。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "豊田",
+      "type": "歴史遺産・自然・文化",
+      "description": "足助の香嵐渓、松平郷、中馬のおひなさん、たんころりんなど。"
+    },
+    {
+      "region": "中部地方",
+      "prefecture": "愛知県",
+      "place": "田原",
+      "type": "自然",
+      "description": "伊良湖岬、恋路ヶ浜、赤羽根海岸、蔵王山。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "桑名",
+      "type": "保養・歴史遺産・自然",
+      "description": "長島温泉（ナガシマスパーランド）、多度大社、六華苑、桑名宿、国営木曽三川公園など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "四日市",
+      "type": "産業・夜景",
+      "description": "四日市港、四日市コンビナートなど。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "鈴鹿・亀山",
+      "type": "レジャー・歴史遺産・町並",
+      "description": "鈴鹿サーキット、関宿など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "伊賀上野・名張",
+      "type": "歴史遺産・文化・町並・自然",
+      "description": "伊賀上野城、松尾芭蕉関連史跡（芭蕉翁生家など）、忍者関連施設（伊賀流忍者博物館など）、上野城下の町並み、島ヶ原宿、伊賀牛、伊賀焼、青山高原、赤目四十八滝、香落渓など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "松阪",
+      "type": "歴史遺産・文化",
+      "description": "松坂城・本居宣長記念館、御城番屋敷、宝塚古墳など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "伊勢",
+      "type": "歴史遺産・文化・町並・自然",
+      "description": "伊勢神宮、おかげ横丁、朝熊山、河崎、二見浦など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "鳥羽",
+      "type": "自然・文化",
+      "description": "鳥羽水族館・ミキモト真珠島・鳥羽湾・神島・答志島など。国際観光文化都市。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "志摩",
+      "type": "自然・文化",
+      "description": "志摩スペイン村、英虞湾、安乗埼灯台、大王崎、賢島、NEMU RESORT、御座白浜海水浴場など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "三重県",
+      "place": "尾鷲・熊野市",
+      "type": "歴史遺産",
+      "description": "熊野古道など"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "滋賀県",
+      "place": "長浜",
+      "type": "歴史文化遺産・町並",
+      "description": "竹生島、黒壁スクエア、長浜鉄道スクエア、国友、慶雲館、長浜城跡。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "滋賀県",
+      "place": "彦根",
+      "type": "歴史遺産・町並・レジャー",
+      "description": "彦根城（国宝天守・特別史跡）と城下町、玄宮園、楽々園、埋木舎など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "滋賀県",
+      "place": "近江八幡",
+      "type": "歴史遺産・町並",
+      "description": "重伝建「八幡」、重要文化的景観第1号の水郷、ヴォーリズの建築遺産。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "滋賀県",
+      "place": "甲賀",
+      "type": "文化・歴史遺産",
+      "description": "水口城跡、忍者に関する施設、紫香楽宮跡、信楽焼。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "滋賀県",
+      "place": "大津",
+      "type": "歴史遺産",
+      "description": "比叡山延暦寺（世界遺産「古都京都の文化財」の一つ）、日吉大社と重伝建「坂本」、園城寺（三井寺）、石山寺。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "舞鶴",
+      "type": "歴史遺産・文化・自然",
+      "description": "赤レンガ倉庫群・海軍記念館等の近代化遺産、田辺城跡と松尾寺・円隆寺等の古刹、舞鶴湾、「岸壁の母」の舞台"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "京丹後",
+      "type": "自然・保養",
+      "description": "経ヶ岬、琴引浜、海水浴、温泉、カニ料理。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "宮津",
+      "type": "自然・文化遺産",
+      "description": "日本三景の一つ天橋立、宮津城跡。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "伊根",
+      "type": "町並・自然",
+      "description": "伊根の舟屋（重要伝統的建造物群保存地区）、伊根祭（無形民俗文化財）、鮮魚。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "京都",
+      "type": "歴史遺産・文化・町並",
+      "description": "世界遺産を始めとする社寺群、嵐山・鞍馬・高雄・大原などの景勝地、祇園祭・葵祭・時代祭などの祭事、京料理・和菓子、西陣織や清水焼など。日本最大の国際観光文化都市。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "宇治",
+      "type": "歴史遺産・特産",
+      "description": "平等院鳳凰堂・宇治上神社（世界遺産「古都京都の文化財」の一つ）、宇治茶など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "八幡",
+      "type": "社寺",
+      "description": "石清水八幡宮、松花堂"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "京都府",
+      "place": "亀岡",
+      "type": "自然・文化・保養",
+      "description": "保津峡、穴太寺、湯の花温泉、丹波松茸など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "大阪府",
+      "place": "大阪",
+      "type": "文化・町並・グルメ・歴史遺産・レジャー、歴史",
+      "description": "ATC、USJ、天保山ハーバービレッジ、OBP、梅田、御堂筋、中之島、難波、道頓堀、大阪城、四天王寺、通天閣、あべのハルカス、住吉大社、高級ホテル、心斎橋、天神祭などの祭事、吉兆などの日本料理、食い倒れ、上方文化など。西日本の中心地。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "大阪府",
+      "place": "高槻",
+      "type": "自然・歴史遺産",
+      "description": "摂津峡、神峯山寺、普門寺庭園、今城塚古墳を初めとする大型古墳群"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "大阪府",
+      "place": "箕面",
+      "type": "自然・歴史遺産",
+      "description": "箕面公園、箕面大滝"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "大阪府",
+      "place": "吹田",
+      "type": "文化",
+      "description": "万博記念公園（日本庭園、エキスポシティ、国立民族学博物館、吹田サッカースタジアム）"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "大阪府",
+      "place": "堺",
+      "type": "文化・歴史遺産",
+      "description": "大仙陵古墳、旧堺燈台、南宗寺、妙国寺等の社寺など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "大阪府",
+      "place": "河内長野・千早赤坂の奥河内",
+      "type": "自然・歴史遺産",
+      "description": "金剛山・岩湧山、国史跡観心寺・金剛寺、高野街道、国史跡千早城址・下赤坂城址など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "奈良",
+      "type": "歴史遺産・町並・文化",
+      "description": "世界遺産を始めとする社寺群、奈良公園、平城宮跡、ならまち。国際観光文化都市。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "斑鳩",
+      "type": "歴史遺産",
+      "description": "世界遺産である法隆寺と法起寺、中宮寺、藤ノ木古墳など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "橿原",
+      "type": "歴史遺産",
+      "description": "橿原神宮、藤原京跡、重伝建「今井町」、大和三山。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "天理",
+      "type": "歴史遺産・文化",
+      "description": "山辺の道にある石上神宮、長岳寺、黒塚古墳、櫛山古墳等の歴史遺産。天理教本部と天理大学附属天理参考館。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "桜井",
+      "type": "歴史遺産",
+      "description": "三輪山、大神神社、談山神社、長谷寺、山辺の道、箸墓古墳。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "明日香",
+      "type": "歴史遺産",
+      "description": "高松塚古墳、石舞台古墳、キトラ古墳、万葉文化館、飛鳥寺。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "宇陀市",
+      "type": "歴史遺産",
+      "description": "室生寺、重伝建「松山」、国史跡宇陀松山城跡など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "葛城",
+      "type": "歴史遺産、自然",
+      "description": "當麻寺、二上山、葛城山、竹内街道。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "奈良県",
+      "place": "吉野",
+      "type": "自然景観・歴史遺産",
+      "description": "世界遺産である金峯山寺、千本桜の吉野山、修験道の大峰山、大台ケ原など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "高野",
+      "type": "歴史遺産・味覚",
+      "description": "世界遺産『紀伊山地の霊場と参詣道』の指定遺産である金剛峯寺・奥の院・徳川家霊台・高野山町石道など高野山、精進料理。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "和歌山",
+      "type": "歴史遺産・レジャー",
+      "description": "和歌山城、紀三井寺、加太、和歌浦、養翠園や番所庭園の日本庭園、和歌山マリーナシティ。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "海南",
+      "type": "歴史遺産",
+      "description": "黒江の町並み、長保寺や善福院の国宝建造物、温山荘園や長久邸の日本庭園。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "新宮",
+      "type": "自然、歴史遺産",
+      "description": "世界遺産である「熊野速玉大社」、神倉神社と御燈祭、新宮城、瀞八丁、西村記念館など。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "紀伊田辺",
+      "type": "自然・歴史遺産・保養",
+      "description": "熊野古道、「熊野本宮大社」、川湯温泉、湯の峰温泉、渡瀬温泉、龍神温泉。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "那智勝浦",
+      "type": "自然景観・歴史遺産・保養地",
+      "description": "世界遺産の大門坂・那智滝・熊野古道・熊野那智大社、紀の松島、南紀勝浦温泉。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "南紀白浜",
+      "type": "温泉・レジャー・自然",
+      "description": "南紀白浜温泉、白良浜、三段壁、千畳敷、円月島、南紀白浜アドベンチャーワールド。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "串本",
+      "type": "自然・味覚・文化施設など",
+      "description": "橋杭岩・潮岬（望楼の芝生）・串本海中公園・海金剛・スキューバダイビングなど"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "紀の川市",
+      "type": "歴史遺産",
+      "description": "粉河寺、青洲の里、旧名手宿本陣、紀伊国分寺跡"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "和歌山県",
+      "place": "岩出",
+      "type": "歴史遺産",
+      "description": "根来寺、西国分塔跡、大庄屋屋敷の増田家住宅・桃井家住宅"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "神戸",
+      "type": "歴史遺産・保養地",
+      "description": "六甲山、神戸港、旧居留地、重伝建「北野町山本通」、有馬温泉郷、須磨浦。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "姫路",
+      "type": "歴史遺産",
+      "description": "世界遺産である姫路城（国宝天守・特別史跡）、好古園、書寫山圓教寺。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "龍野",
+      "type": "歴史・町並",
+      "description": "童謡「赤とんぼ」の舞台である城下町龍野と龍野城址、港町室津"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "赤穂",
+      "type": "自然・歴史遺産",
+      "description": "忠臣蔵の舞台である赤穂城址、港町の坂越、御崎と赤穂御崎温泉。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "佐用",
+      "type": "歴史遺産・科学施設",
+      "description": "平福宿・利神城・上月城等の歴史遺産、SPring-8・なゆた望遠鏡の世界的科学施設"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "丹波篠山",
+      "type": "歴史遺産・町並",
+      "description": "国史跡篠山城跡と城下町（重伝建「篠山」）、国史跡八上城跡。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "朝来",
+      "type": "自然・芸術・歴史遺産",
+      "description": "国史跡竹田城跡、国史跡生野銀山と口銀谷、ムーセ旧居、あさご芸術の森。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "豊岡",
+      "type": "自然・保養地・歴史・味覚",
+      "description": "城崎温泉、出石城跡と城下町（重伝建「出石」）、神鍋高原、竹野浜、阿瀬渓谷、玄武洞。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "養父",
+      "type": "自然",
+      "description": "氷ノ山、ハチ高原（鉢伏山）、天滝（天滝渓谷）"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "香美",
+      "type": "自然",
+      "description": "瀞川平（兵庫県観光百選第1位）、瀞川渓谷、兎和野高原、香住海岸、猿尾滝。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "新温泉",
+      "type": "自然・保養地",
+      "description": "但馬御火浦、湯村温泉、上山高原、霧ヶ滝渓谷、赤滝渓谷。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "志筑",
+      "type": "自然・保養地・歴史",
+      "description": "淡路夢舞台、国営明石海峡公園、松帆崎、伊弉諾神宮。"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "福良",
+      "type": "自然",
+      "description": "慶野松原、鳴門海峡（鳴門の渦潮）、灘黒岩水仙郷、沼島"
+    },
+    {
+      "region": "近畿地方",
+      "prefecture": "兵庫県",
+      "place": "洲本",
+      "type": "自然・保養地",
+      "description": "洲本城跡、洲本温泉、洲本市の綿産業関連遺産、立川水仙郷、成ヶ島。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "鳥取",
+      "type": "自然・歴史遺産",
+      "description": "鳥取砂丘、鳥取城跡と仁風閣、城下町鹿野、三滝渓など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "智頭",
+      "type": "自然・歴史遺産",
+      "description": "智頭宿、芦津渓谷、那岐山、智頭枕田遺跡。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "若桜",
+      "type": "自然・歴史遺産",
+      "description": "氷ノ山西麓の山岳スキーリゾート、不動院岩屋堂や鬼ヶ城等の歴史、若桜駅の鉄道遺産。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "三朝",
+      "type": "保養地・自然・歴史遺産",
+      "description": "三朝温泉、三徳山、国宝投入堂、小鹿渓など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "湯梨浜",
+      "type": "保養地・自然・歴史遺産",
+      "description": "はわい温泉、東郷温泉、東郷湖、燕趙園など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "倉吉市",
+      "type": "歴史遺産・文化",
+      "description": "重伝建「打吹玉川」、関金温泉、倉吉パークスクエアなど。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "米子",
+      "type": "保養・歴史遺産",
+      "description": "皆生温泉、米子城跡と城下町"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "鳥取県",
+      "place": "大山",
+      "type": "自然・保養・歴史遺産",
+      "description": "スキー場、史跡（妻木晩田遺跡など）、大山寺、鏡ヶ成高原など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "島根県",
+      "place": "松江",
+      "type": "自然・歴史遺産",
+      "description": "松江城（国宝）と塩見縄手、宍道湖、玉造温泉、松江しんじ湖温泉など。国際観光文化都市。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "島根県",
+      "place": "出雲市",
+      "type": "自然・歴史遺産",
+      "description": "出雲大社、日御碕、立久恵峡など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "島根県",
+      "place": "大田",
+      "type": "歴史遺産・保養",
+      "description": "世界遺産である石見銀山、重伝建の大森銀山と温泉津、三瓶山など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "島根県",
+      "place": "益田",
+      "type": "自然・歴史遺産",
+      "description": "匹見峡・雪舟築庭の庭園など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "島根県",
+      "place": "津和野",
+      "type": "町並・歴史遺産",
+      "description": "津和野城跡、小京都の街並み。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "島根県",
+      "place": "隠岐の島町・西ノ島町・知夫村の隠岐",
+      "type": "自然・文化",
+      "description": "国賀海岸、闘牛、白島海岸、布施海岸など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "岡山県",
+      "place": "美作市",
+      "type": "歴史遺産・保養",
+      "description": "因幡街道の武蔵の里、大原宿、湯郷温泉など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "岡山県",
+      "place": "岡山",
+      "type": "歴史遺産",
+      "description": "後楽園、岡山城・吉備丘陵など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "岡山県",
+      "place": "倉敷",
+      "type": "町並・自然・文化",
+      "description": "重伝建「倉敷川畔（美観地区）」、大原美術館、鷲羽山、金田一耕助の小径など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "岡山県",
+      "place": "高梁",
+      "type": "歴史遺産",
+      "description": "重伝建「吹屋」と笹畝坑道、備中松山城（国史跡）など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "岡山県",
+      "place": "備前市",
+      "type": "文化・自然・特産",
+      "description": "伊部地区（備前焼の窯元）、旧閑谷学校など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "岡山県",
+      "place": "真庭市",
+      "type": "自然・レジャー",
+      "description": "蒜山高原、湯原温泉、勝山の町並み、など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "広島県",
+      "place": "福山",
+      "type": "自然・歴史遺産",
+      "description": "港町の鞆の浦、福山城など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "広島県",
+      "place": "尾道",
+      "type": "自然・歴史遺産・町並",
+      "description": "港町、寺院、ドラマ・映画のロケ。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "広島県",
+      "place": "広島",
+      "type": "歴史遺産・文化",
+      "description": "原爆ドーム（世界遺産）・平和記念公園など原爆関連史跡、広島城、お好み焼き関係など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "広島県",
+      "place": "廿日市市宮島",
+      "type": "歴史遺産",
+      "description": "世界遺産である厳島神社。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "広島県",
+      "place": "竹原",
+      "type": "歴史遺産・町並み",
+      "description": "重伝建「竹原」"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "広島県",
+      "place": "呉",
+      "type": "歴史遺産・町並み",
+      "description": "重伝建「御手洗」、大和ミュージアム"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "山口県",
+      "place": "下関",
+      "type": "歴史遺産・町並み・自然",
+      "description": "城下町長府、赤間神宮、唐戸市場、海響館、川棚温泉、国宝功山寺・住吉神社本殿、角島など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "山口県",
+      "place": "萩",
+      "type": "歴史遺産・町並・自然",
+      "description": "萩城跡と城下の町並み（重伝建「堀内地区」・「平安古地区」・ 「浜崎」） 、笠山、見島、須佐ホルンフェルス、長門峡など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "山口県",
+      "place": "長門市",
+      "type": "自然・保養・文化",
+      "description": "青海島、長門湯本温泉・俵山温泉など温泉。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "山口県",
+      "place": "山口",
+      "type": "町並・歴史遺産・保養地",
+      "description": "瑠璃光寺、常栄寺、湯田温泉など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "山口県",
+      "place": "防府",
+      "type": "歴史遺産",
+      "description": "防府天満宮など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "山口県",
+      "place": "岩国",
+      "type": "歴史遺産",
+      "description": "錦帯橋など。"
+    },
+    {
+      "region": "中国地方",
+      "prefecture": "山口県",
+      "place": "美祢",
+      "type": "自然",
+      "description": "秋吉台・秋芳洞など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "徳島県",
+      "place": "徳島",
+      "type": "文化",
+      "description": "阿波踊り、眉山、徳島城、阿波十郎兵衛屋敷などの人形浄瑠璃関係、文化の森総合公園など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "徳島県",
+      "place": "鳴門",
+      "type": "保養地",
+      "description": "鳴門海峡の渦潮、大鳴門橋、大塚国際美術館、鳴門市ドイツ館など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "徳島県",
+      "place": "脇町",
+      "type": "町並・自然",
+      "description": "重伝建「脇町南町」のうだつの町並み、穴吹川。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "徳島県",
+      "place": "阿波池田",
+      "type": "自然遺産・歴史遺産・保養地",
+      "description": "大歩危・小歩危、祖谷渓、かずら橋、新祖谷温泉など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "香川県",
+      "place": "三本松",
+      "type": "自然、歴史遺産、文化",
+      "description": "絹島・丸亀島・鹿浦越の自然、引田の街並み、白鳥神社、與田寺、とらまる公園など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "香川県",
+      "place": "小豆島（小豆島町・土庄町）",
+      "type": "自然・文化",
+      "description": "寒霞渓、銚子渓、二十四の瞳映画村、小豆島オリーブ公園、エンジェルロード、醤の郷など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "香川県",
+      "place": "直島町",
+      "type": "保養地・自然・文化",
+      "description": "ベネッセアートサイト直島（ベネッセハウス）、地中美術館、喜兵衛島製塩遺跡など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "香川県",
+      "place": "高松",
+      "type": "歴史遺産",
+      "description": "栗林公園、高松城、高松港、屋島、四国村など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "香川県",
+      "place": "丸亀",
+      "type": "歴史遺産、文化",
+      "description": "重伝建「笠島」、塩飽勤番所、中津万象園、丸亀城（国史跡）、ニューレオマワールド、讃岐うどん。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "香川県",
+      "place": "琴平",
+      "type": "保養地・歴史遺産",
+      "description": "温泉地、金刀比羅宮、旧金毘羅大芝居。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "愛媛県",
+      "place": "松山",
+      "type": "保養・文化・歴史遺産",
+      "description": "道後温泉、夏目漱石・正岡子規など文学関係、松山城（国史跡）など。国際観光文化都市。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "愛媛県",
+      "place": "今治",
+      "type": "保養・歴史遺産",
+      "description": "大山祇神社、湯ノ浦温泉、今治城など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "愛媛県",
+      "place": "新居浜",
+      "type": "文化・歴史遺産",
+      "description": "別子銅山記念館、広瀬歴史記念館、マイントピア別子、新居浜マリーナ（マリンパーク新居浜）、新居浜太鼓祭りなど。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "愛媛県",
+      "place": "伊予西条・久万高原",
+      "type": "自然",
+      "description": "石鎚山・面河渓"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "愛媛県",
+      "place": "内子",
+      "type": "町並・歴史遺産",
+      "description": "内子座、護国の町並みなど。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "愛媛県",
+      "place": "大洲",
+      "type": "町並・歴史遺産",
+      "description": "おはなはん通り、大洲城、鵜飼など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "愛媛県",
+      "place": "宇和島",
+      "type": "文化・歴史遺産・自然",
+      "description": "宇和島闘牛、宇和島城（国史跡）、天赦園、リアス式海岸の多島海景観、滑床渓谷など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "高知県",
+      "place": "高知",
+      "type": "文化・歴史遺産・祭礼・自然",
+      "description": "高知城（国史跡）、土佐神社、竹林寺等の古社寺、五台山、桂浜、よさこい祭り、日曜市など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "高知県",
+      "place": "中村",
+      "type": "町並・自然",
+      "description": "「土佐の小京都」中村、四万十川。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "高知県",
+      "place": "土佐清水",
+      "type": "自然",
+      "description": "足摺岬、竜串など。"
+    },
+    {
+      "region": "四国地方",
+      "prefecture": "高知県",
+      "place": "香美市",
+      "type": "自然",
+      "description": "龍河洞など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "福岡",
+      "type": "町並み・社寺・味覚・自然・祭礼・娯楽・レジャー",
+      "description": "福岡ドーム、海の中道、福岡タワー、シーサイドももち、天神、福岡城跡、大濠公園、博多ラーメン、香椎宮、筥崎宮、愛宕神社、東長寺、中洲、天神地下街、博多どんたく、博多の旧市街地巡り、キャナルシティ博多、水炊き、もつ鍋、博多駅、油山、能古島、志賀島など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "宗像",
+      "type": "社寺",
+      "description": "宗像大社。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "太宰府",
+      "type": "歴史遺産",
+      "description": "太宰府天満宮、大宰府政庁跡。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "北九州市",
+      "type": "町並み・歴史遺産・レジャー・自然・祭礼・娯楽",
+      "description": "門司港レトロ、小倉城、アドベンチャープール、平尾台、小倉祇園太鼓、皿倉山、小倉競馬など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "飯塚",
+      "type": "祭礼・娯楽・保養・レジャー",
+      "description": "嘉穂劇場、飯塚オート、飯塚山笠、勝盛公園、筑豊緑地、伊川温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "田川",
+      "type": "歴史遺産・文化・自然・祭礼",
+      "description": "石炭記念公園、田川市美術館、丸山公園（桜の名所）、炭坑節、岩屋鍾乳洞、ロマンスヶ丘、川渡り神幸祭。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "香春",
+      "type": "自然・味覚・保養",
+      "description": "香春岳、筑豊ラーメン本店・発祥地、柿下温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "添田",
+      "type": "歴史遺産・自然・レジャー・保養",
+      "description": "英彦山、英彦山神宮、岩石城（添田公園）、歓遊舎ひこさん、ひこさん温泉しゃくなげ荘、油木ダムなど。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "赤村",
+      "type": "レジャー・保養",
+      "description": "レジャー、温泉などが一体となった施設「源じいの森」がある。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "筑前",
+      "type": "レジャー・保養",
+      "description": "夜須高原記念の森、安の里公園などのレジャー施設。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "朝倉",
+      "type": "歴史遺産・保養",
+      "description": "秋月城、原鶴温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "筑後",
+      "type": "保養",
+      "description": "船小屋温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "柳川",
+      "type": "町並み・歴史遺産・文化",
+      "description": "掘割のある城下町、柳川下り、御花（華族邸宅）、北原白秋関係、有明海産魚介類による郷土料理。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "福岡県",
+      "place": "大牟田",
+      "type": "歴史遺産・娯楽・レジャー・祭礼",
+      "description": "三井三池炭鉱関連施設（宮原坑跡・三池港など）、石炭産業科学館、大牟田市動物園・延命公園、諏訪公園、大蛇山。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "佐賀",
+      "type": "味覚・保養",
+      "description": "佐賀牛、シシリアンライス、熊の川温泉"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "唐津",
+      "type": "歴史遺産・祭礼・特産・味覚・自然",
+      "description": "唐津城、唐津くんち、呼子大綱引き、浜崎祇園祭、唐津焼、呼子イカ、七ツ釜、いろは島、観音の滝、虹の松原、鏡山、波戸岬、名護屋城跡、見帰りの滝、唐津の城下町めぐり、呼子朝市。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "伊万里",
+      "type": "特産・味覚",
+      "description": "伊万里焼、梨狩り、伊万里牛。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "有田町",
+      "type": "特産",
+      "description": "有田焼"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "鹿島",
+      "type": "社寺",
+      "description": "祐徳稲荷神社。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "神埼・吉野ヶ里",
+      "type": "歴史遺産",
+      "description": "吉野ヶ里遺跡。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "武雄",
+      "type": "保養・レジャー",
+      "description": "武雄温泉、メルヘン村。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "嬉野",
+      "type": "保養・レジャー",
+      "description": "嬉野温泉、肥前夢街道。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "佐賀県",
+      "place": "小城市",
+      "type": "社寺",
+      "description": "清水の滝"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "長崎",
+      "type": "歴史遺産・町並・文化",
+      "description": "日本三大夜景、グラバー園、重伝建「東山手南山手」、平和公園など原爆関連史跡、菓子・卓袱料理、長崎くんち（祭事）。国際観光文化都市。世界文化遺産。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "島原",
+      "type": "歴史遺産・町並・保養",
+      "description": "侍屋敷、島原温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "雲仙",
+      "type": "自然、歴史遺産・町並",
+      "description": "雲仙岳、雲仙温泉、重伝建「神代小路」。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "佐世保",
+      "type": "文化・自然",
+      "description": "ハウステンボス、九十九島、佐世保バーガーなど。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "諫早",
+      "type": "自然・歴史遺産・文化財・レジャー",
+      "description": "諫早陣屋、諫早公園、眼鏡橋、山茶花高原ピクニックパーク、諫早ゆうゆうランド干拓の里。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "平戸",
+      "type": "歴史遺産・町並・文化",
+      "description": "平戸城、重伝建「大島村神浦」、「寺院と教会の見える風景」、オランダ塀、キリシタン関係。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "五島",
+      "type": "保養・歴史遺産・レジャー・自然",
+      "description": "荒川温泉、堂崎天主堂、福江城、マリンスポーツ、サンゴ礁。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "長崎県",
+      "place": "壱岐",
+      "type": "歴史遺産・町並・保養・文化・自然・社寺",
+      "description": "原の辻遺跡、勝本城跡、古墳群、勝本浦町並、湯ノ本温泉、松永記念館、猿岩、辰の島、鬼の足跡、各種海水浴場、壱岐神楽、各種神社"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "熊本",
+      "type": "歴史遺産・味覚・温泉",
+      "description": "熊本城、水前寺成趣園、宮本武蔵旧跡(雲巌禅寺、島田美術館、武蔵塚公園など)、フードパル熊本、熊本ラーメン、馬刺、太平燕、植木温泉など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "阿蘇・南阿蘇の阿蘇地区",
+      "type": "自然・保養・レジャー",
+      "description": "阿蘇山（カルデラ）、阿蘇温泉郷、白川水源、池山水源、やまなみハイウェイ。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "南小国・小国",
+      "type": "自然・保養・文化",
+      "description": "黒川温泉など南小国温泉郷、杖立温泉などその他の温泉、瀬の本高原、北里柴三郎関係。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "玉名",
+      "type": "温泉・味覚",
+      "description": "玉名温泉、玉名ラーメン。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "菊池",
+      "type": "温泉・自然",
+      "description": "菊池温泉、菊池渓谷、矢谷渓谷。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "山鹿",
+      "type": "温泉・文化",
+      "description": "山鹿温泉、八千代座、山鹿灯籠まつり、鞠智城。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "荒尾",
+      "type": "レジャー・文化",
+      "description": "グリーンランド・三井三池炭鉱（万田坑跡）。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "八代",
+      "type": "自然・文化",
+      "description": "五家荘、日奈久温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "上天草・天草市の天草諸島",
+      "type": "自然・文化・保養",
+      "description": "天草五橋、大江天主堂・崎津天主堂、天草松島、ドルフィンウォッチング、海水浴場、温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "熊本県",
+      "place": "人吉・球磨村",
+      "type": "町並・自然・保養・文化",
+      "description": "人吉の旧城下町町並、 球磨川下り、球泉洞、人吉温泉、球磨焼酎関係。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "中津",
+      "type": "歴史遺産・文化・自然",
+      "description": "侍屋敷など旧城下町、医家資料館、福澤諭吉関係、耶馬渓。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "豊後高田・国東・杵築の国東半島",
+      "type": "歴史遺産・町並",
+      "description": "富貴寺などの寺院や熊野磨崖仏など六郷満山文化の遺産、豊後高田の昭和の町、侍屋敷などの城下町杵築。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "別府",
+      "type": "保養地・自然・文化・レジャー",
+      "description": "別府温泉（別府八湯）、地獄めぐり、鶴見岳、湯の花製造技術、アルゲリッチ音楽祭、竹細工、オンパク、別府八湯温泉道、別府タワー、城島高原パーク、ラクテンチ、アフリカンサファリなど。国際観光文化都市。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "大分",
+      "type": "味覚・自然・レジャー",
+      "description": "関あじ、関さば、高崎山、うみたまご、府内城など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "臼杵",
+      "type": "歴史遺産・町並み・味覚",
+      "description": "臼杵石仏、臼杵ふぐなど。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "宇佐",
+      "type": "社寺",
+      "description": "宇佐神宮、双葉山神社など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "日田",
+      "type": "歴史遺産・町並・保養地",
+      "description": "豆田町と隈町。天ヶ瀬温泉、日田温泉など温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "由布市湯布院地区",
+      "type": "保養地・自然",
+      "description": "由布院温泉などの温泉、由布岳。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "玖珠",
+      "type": "自然・歴史遺産",
+      "description": "西椎屋の滝、角牟礼城跡、万年山、伐株山、下園妙見様湧水（平成の名水百選）。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "九重",
+      "type": "自然・保養",
+      "description": "九重山、飯田高原、九重九湯の温泉、やまなみハイウェイ。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "竹田",
+      "type": "歴史遺産・文化・自然・保養",
+      "description": "岡城址など城下町と荒城の月関係、久住高原、長湯温泉などの温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "大分県",
+      "place": "佐伯",
+      "type": "味覚・自然・歴史遺産・保養",
+      "description": "豊後水道の海鮮料理、日豊海岸、佩楯山、道の駅やよい（温泉）、トトロの森など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "高千穂",
+      "type": "歴史遺産・文化・自然",
+      "description": "高千穂神社とその夜神楽、五ヶ瀬渓谷（高千穂峡）、国見ヶ丘の雲海。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "日之影",
+      "type": "自然・保養",
+      "description": "東洋一のアーチ橋「青雲橋」からの景色と道の駅青雲橋、日之影温泉駅など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "五ヶ瀬",
+      "type": "レジャー・保養",
+      "description": "五ヶ瀬ハイランドスキー場（日本最南端のスキー場）、五ヶ瀬温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "椎葉",
+      "type": "歴史遺産・文化・自然",
+      "description": "平家落人伝説、鶴富屋敷、上椎葉ダム。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "延岡",
+      "type": "自然・町並・保養・味覚",
+      "description": "南北浦海岸、愛宕山からの夜景、祝子川温泉、須美江家族旅行村、チキン南蛮など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "日向市",
+      "type": "文化・町並・自然・味覚",
+      "description": "ひょっとこ、はまぐり、美々津、馬ヶ背、願いが叶うクルスの海、日向サンパーク温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "都農",
+      "type": "自然・文化・レジャー",
+      "description": "尾鈴山、矢研の滝、都農ワインまつり、ふれあい釣り大会。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "高鍋",
+      "type": "自然・歴史遺産・文化・味覚",
+      "description": "高鍋湿原、舞鶴公園、高鍋町美術館、カキ料理。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "木城",
+      "type": "自然・保養・歴史遺産",
+      "description": "祇園滝、木城温泉館 湯らら、日向新しき村。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "西都",
+      "type": "歴史遺産・レジャー",
+      "description": "西都原古墳群、都於郡城跡、杉安川仲島公園。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "新富",
+      "type": "祭礼",
+      "description": "新田原基地航空祭。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "綾",
+      "type": "自然・歴史遺産・保養",
+      "description": "照葉大吊橋（九州中央山地国定公園）、綾城、綾温泉、Jリーグキャンプ。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "宮崎",
+      "type": "保養・自然・味覚・文化",
+      "description": "シーガイア、青島など日南海岸、青島温泉、こどもの国、宮崎神宮、堀切峠、地鶏、チキン南蛮、宮崎牛、プロ野球キャンプなど。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "加久藤",
+      "type": "自然・保養",
+      "description": "えびの高原、矢岳高原、京町温泉。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "都城",
+      "type": "自然・レジャー・味覚・歴史遺産・保養",
+      "description": "関之尾滝、高千穂牧場、霧島酒造、青井岳温泉、都城島津邸。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "日南",
+      "type": "歴史遺産・町並・自然・保養",
+      "description": "城下町飫肥と飫肥城、鵜戸神宮、日南海岸、北郷温泉、道の駅なんごう、プロ野球キャンプ。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "宮崎県",
+      "place": "串間",
+      "type": "自然・保養・レジャー",
+      "description": "都井岬、串間温泉、志布志湾大黒イルカランド。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "鹿児島",
+      "type": "歴史遺産・自然",
+      "description": "桜島、磯庭園、城山など。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "指宿",
+      "type": "保養・自然",
+      "description": "指宿温泉、開聞岳、池田湖、長崎鼻。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "南九州市の知覧",
+      "type": "歴史遺産・町並",
+      "description": "侍屋敷、特攻隊関係の文化施設。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "霧島市",
+      "type": "自然・保養",
+      "description": "霧島温泉郷、霧島神宮、霧島連峰。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "出水市",
+      "type": "自然・歴史遺産",
+      "description": "出水ツル渡来地、感応寺、紫尾神社、出水麓。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "鹿屋",
+      "type": "文化・自然・レジャー・歴史遺産",
+      "description": "鹿屋航空基地資料館、霧島ヶ丘公園、吾平山上陵、輝北天球館。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "肝付",
+      "type": "文化・歴史遺産・社寺",
+      "description": "内之浦宇宙空間観測所、高山城、塚崎古墳群、二階堂家住宅、四十九所神社（やぶさめ祭り）、やぶさめの里総合公園。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "南大隅町",
+      "type": "自然・歴史遺産",
+      "description": "佐多岬（日本本土最南端）、佐多旧薬園、ソテツ自生地（特別天然記念物）。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "屋久島町の屋久島",
+      "type": "自然・温泉",
+      "description": "世界遺産である屋久杉などの原生林と高山植物地帯。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "西之表市など種子島",
+      "type": "文化・保養",
+      "description": "種子島宇宙センター、鉄砲伝来の地、サーフィン。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "奄美市など奄美大島",
+      "type": "自然・保養",
+      "description": "アマミノクロウサギなど天然記念物の生息地でもある原生林、マングローブ、マリンリゾート。"
+    },
+    {
+      "region": "九州地方",
+      "prefecture": "鹿児島県",
+      "place": "いちき串木野市",
+      "type": "",
+      "description": "冠岳、冠嶽など霊山"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "那覇",
+      "type": "歴史遺産・町並み",
+      "description": "世界遺産である首里城跡・玉陵・識名園・園比屋武御嶽石門、国際通りなど。"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "恩納",
+      "type": "保養地・自然",
+      "description": "ビーチリゾート、万座毛。"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "中城",
+      "type": "歴史遺産",
+      "description": "世界遺産である中城城跡。"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "うるま市",
+      "type": "歴史遺産",
+      "description": "勝連城/あまわりパーク"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "読谷",
+      "type": "歴史遺産",
+      "description": "世界遺産である座喜味城跡。"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "今帰仁",
+      "type": "歴史遺産",
+      "description": "世界遺産である今帰仁城跡。"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "南城市知念地区",
+      "type": "歴史遺産",
+      "description": "世界遺産である斎場御嶽。"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "糸満市",
+      "type": "歴史遺産",
+      "description": "沖縄平和祈念公園、ひめゆりの塔・ひめゆり平和祈念資料館"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "石垣島である石垣",
+      "type": "自然・歴史遺産",
+      "description": "川平湾、宮良殿内など。"
+    },
+    {
+      "region": "沖縄地方",
+      "prefecture": "",
+      "place": "竹富町",
+      "type": "自然・町並",
+      "description": "西表島（浦内川・仲間川両岸のマングローブ、ダイビング）、竹富島（赤瓦の町並、星砂の浜）など。"
+    }
+  ],
+  "meta": {
+    "title": "日本の観光地一覧 - Free Download",
+    "description": "日本の観光地を地方・都道府県ごとにまとめた一覧。市町村名、観光の種類、主な観光スポットを掲載。 Contains 422 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の観光地一覧 | ListBase",
+    "seo_description": "Download 日本の観光地一覧 — 422 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 422 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
