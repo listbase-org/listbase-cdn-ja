@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-21T02:27:19.079Z",
-  "total_datasets": 691,
-  "total_records": 479848,
+  "generated": "2026-12-21T02:27:30.678Z",
+  "total_datasets": 692,
+  "total_records": 479908,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -17729,6 +17729,31 @@
         "xlsx": {
           "name": "ja-senbatsu-21seiki-waku-shutsujoko_JA.xlsx",
           "size": 15431
+        }
+      }
+    },
+    {
+      "id": "ja-sports-kyogi-dantai",
+      "name": "日本スポーツ協会 加盟競技団体一覧",
+      "category": "sports",
+      "record_count": 60,
+      "columns": [
+        "name",
+        "legal_form",
+        "status",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10512,
+      "files": {
+        "csv": {
+          "name": "ja-sports-kyogi-dantai_JA.csv",
+          "size": 4275
+        },
+        "xlsx": {
+          "name": "ja-sports-kyogi-dantai_JA.xlsx",
+          "size": 8538
         }
       }
     },
