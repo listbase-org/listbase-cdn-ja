@@ -1,0 +1,531 @@
+{
+  "id": "ja-seimitsu-kiki-kigyo",
+  "name": "日本の精密機器メーカー・企業一覧",
+  "title": "日本の精密機器メーカー・企業一覧",
+  "description": "日本の精密機器分野の企業一覧（五十音順）。上場市場と証券コードが分かる場合は併記。",
+  "category": "tech",
+  "source": "https://ja.wikipedia.org/wiki/日本の企業一覧_(精密機器)",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の企業一覧_(精密機器)",
+  "updated": "2026-12",
+  "record_count": 98,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "listing",
+      "label": "Listing",
+      "type": "string"
+    },
+    {
+      "key": "kana_group",
+      "label": "Kana Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "IMV",
+      "listing": "東証スタンダード・7760",
+      "kana_group": "ア"
+    },
+    {
+      "company": "愛知時計電機",
+      "listing": "東証プライム・7723",
+      "kana_group": "ア"
+    },
+    {
+      "company": "朝日インテック",
+      "listing": "東証プライム・7747",
+      "kana_group": "ア"
+    },
+    {
+      "company": "アズビル金門",
+      "listing": "",
+      "kana_group": "ア"
+    },
+    {
+      "company": "イシダ",
+      "listing": "",
+      "kana_group": "ア"
+    },
+    {
+      "company": "インターアクション",
+      "listing": "東証プライム・7725",
+      "kana_group": "ア"
+    },
+    {
+      "company": "A&Dホロンホールディングス",
+      "listing": "東証プライム・7745",
+      "kana_group": "ア"
+    },
+    {
+      "company": "エー・アンド・デイ",
+      "listing": "",
+      "kana_group": "ア"
+    },
+    {
+      "company": "ホロン",
+      "listing": "JASDAQ・7748",
+      "kana_group": "ア"
+    },
+    {
+      "company": "エルモ社 （JASDAQ・7773） → テクノホライゾン",
+      "listing": "",
+      "kana_group": "ア"
+    },
+    {
+      "company": "岡本硝子",
+      "listing": "東証スタンダード・7746",
+      "kana_group": "ア"
+    },
+    {
+      "company": "オーバル",
+      "listing": "東証スタンダード・7727",
+      "kana_group": "ア"
+    },
+    {
+      "company": "オリエント時計",
+      "listing": "",
+      "kana_group": "ア"
+    },
+    {
+      "company": "オリンパス",
+      "listing": "東証プライム・7733",
+      "kana_group": "ア"
+    },
+    {
+      "company": "川澄化学工業",
+      "listing": "東証2・7703",
+      "kana_group": "カ"
+    },
+    {
+      "company": "北里コーポレーション",
+      "listing": "東証プライム・368A",
+      "kana_group": "カ"
+    },
+    {
+      "company": "クボテック",
+      "listing": "東証スタンダード・7709",
+      "kana_group": "カ"
+    },
+    {
+      "company": "クリエートメディック",
+      "listing": "東証スタンダード・5187",
+      "kana_group": "カ"
+    },
+    {
+      "company": "国際計測器",
+      "listing": "東証スタンダード・7722",
+      "kana_group": "カ"
+    },
+    {
+      "company": "コシナ",
+      "listing": "",
+      "kana_group": "カ"
+    },
+    {
+      "company": "小林製作所",
+      "listing": "",
+      "kana_group": "カ"
+    },
+    {
+      "company": "サイバーダイン",
+      "listing": "東証グロース・7779",
+      "kana_group": "サ"
+    },
+    {
+      "company": "ジャパン・ティッシュエンジニアリング",
+      "listing": "東証グロース・7774",
+      "kana_group": "サ"
+    },
+    {
+      "company": "ジーエルテクノホールディングス",
+      "listing": "東証スタンダード・255A",
+      "kana_group": "サ"
+    },
+    {
+      "company": "ジーエルサイエンス",
+      "listing": "東証スタンダード・7705",
+      "kana_group": "サ"
+    },
+    {
+      "company": "シード (レンズメーカー)",
+      "listing": "東証スタンダード・7743",
+      "kana_group": "サ"
+    },
+    {
+      "company": "ジェイ・エム・エス",
+      "listing": "東証スタンダード・7702",
+      "kana_group": "サ"
+    },
+    {
+      "company": "ジェコー",
+      "listing": "東証2・7768",
+      "kana_group": "サ"
+    },
+    {
+      "company": "シグマ光機",
+      "listing": "東証スタンダード・7713",
+      "kana_group": "サ"
+    },
+    {
+      "company": "シチズン時計",
+      "listing": "東証プライム・7762）（旧：シチズンホールディングス / シチズン時計",
+      "kana_group": "サ"
+    },
+    {
+      "company": "シチズンファインデバイス",
+      "listing": "旧：シチズンファインテックミヨタ",
+      "kana_group": "サ"
+    },
+    {
+      "company": "ショットモリテックス → モリテックス",
+      "listing": "",
+      "kana_group": "サ"
+    },
+    {
+      "company": "柴田科学",
+      "listing": "",
+      "kana_group": "サ"
+    },
+    {
+      "company": "島津製作所",
+      "listing": "東証プライム・7701",
+      "kana_group": "サ"
+    },
+    {
+      "company": "松風 (京都府)",
+      "listing": "東証プライム・7979",
+      "kana_group": "サ"
+    },
+    {
+      "company": "シンシア (医療機器メーカー)",
+      "listing": "東証スタンダード・7782",
+      "kana_group": "サ"
+    },
+    {
+      "company": "助川電気工業",
+      "listing": "東証スタンダード・7711",
+      "kana_group": "サ"
+    },
+    {
+      "company": "住田光学ガラス",
+      "listing": "",
+      "kana_group": "サ"
+    },
+    {
+      "company": "スリー・ディー・マトリックス",
+      "listing": "東証グロース・7777",
+      "kana_group": "サ"
+    },
+    {
+      "company": "セイコーグループ",
+      "listing": "東証プライム・8050）（旧：セイコーホールディングス ← セイコー ← 服部セイコー ← 服部時計店",
+      "kana_group": "サ"
+    },
+    {
+      "company": "セイコーウオッチ",
+      "listing": "",
+      "kana_group": "サ"
+    },
+    {
+      "company": "セイコータイムクリエーション",
+      "listing": "旧：セイコークロック",
+      "kana_group": "サ"
+    },
+    {
+      "company": "セイコーインスツル",
+      "listing": "旧：セイコーインスツルメンツ ← セイコー電子工業 ← 第二精工舎",
+      "kana_group": "サ"
+    },
+    {
+      "company": "セコニック",
+      "listing": "",
+      "kana_group": "サ"
+    },
+    {
+      "company": "セルシード",
+      "listing": "東証グロース・7776",
+      "kana_group": "サ"
+    },
+    {
+      "company": "泉工医科工業",
+      "listing": "",
+      "kana_group": "サ"
+    },
+    {
+      "company": "セントラルユニ",
+      "listing": "JASDAQ・7706",
+      "kana_group": "サ"
+    },
+    {
+      "company": "ソキア・トプコン",
+      "listing": "東証1・7720） （旧：ソキア",
+      "kana_group": "サ"
+    },
+    {
+      "company": "大研医器",
+      "listing": "東証スタンダード・7775",
+      "kana_group": "タ"
+    },
+    {
+      "company": "太陽技研 (群馬県)",
+      "listing": "",
+      "kana_group": "タ"
+    },
+    {
+      "company": "太陽技研 (東京都)",
+      "listing": "",
+      "kana_group": "タ"
+    },
+    {
+      "company": "タムロン",
+      "listing": "東証プライム・7740",
+      "kana_group": "タ"
+    },
+    {
+      "company": "チノン",
+      "listing": "",
+      "kana_group": "タ"
+    },
+    {
+      "company": "Terra Drone",
+      "listing": "東証グロース・278A",
+      "kana_group": "タ"
+    },
+    {
+      "company": "テルモ",
+      "listing": "東証プライム・4543",
+      "kana_group": "タ"
+    },
+    {
+      "company": "東京計器",
+      "listing": "東証プライム・7721",
+      "kana_group": "タ"
+    },
+    {
+      "company": "東京衡機",
+      "listing": "東証スタンダード・7719）（旧：テークスグループ ← 東京衡機製造所",
+      "kana_group": "タ"
+    },
+    {
+      "company": "東京精密",
+      "listing": "東証プライム・7729",
+      "kana_group": "タ"
+    },
+    {
+      "company": "トキメック → 東京計器",
+      "listing": "",
+      "kana_group": "タ"
+    },
+    {
+      "company": "トプコン",
+      "listing": "東証プライム・7732",
+      "kana_group": "タ"
+    },
+    {
+      "company": "ナカニシ",
+      "listing": "東証スタンダード・7716",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "長野計器",
+      "listing": "東証プライム・7715",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "ナノテックス",
+      "listing": "札証アンビシャス・7772",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "並木精密宝石",
+      "listing": "",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "ニコン",
+      "listing": "東証プライム・7731",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "日機装",
+      "listing": "東証プライム・6376",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "ニプロ",
+      "listing": "東証プライム・8086",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "日本エム・ディ・エム",
+      "listing": "東証プライム・7600",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "日本精密",
+      "listing": "東証スタンダード・7771",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "日本電産コパル",
+      "listing": "東証1・7756",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "ノーリツ鋼機",
+      "listing": "東証プライム・7744",
+      "kana_group": "ナ"
+    },
+    {
+      "company": "パトライト",
+      "listing": "",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "平山ホールディングス",
+      "listing": "東証スタンダード・7781",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "ブイ・テクノロジー",
+      "listing": "東証プライム・7717",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "フォトニクス→ゲートウェイ",
+      "listing": "",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "フジキン",
+      "listing": "",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "プレシジョン・システム・サイエンス",
+      "listing": "東証グロース・7707",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "ペンタックス （東証1・7750） →HOYA",
+      "listing": "",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "HOYA",
+      "listing": "東証プライム・7741",
+      "kana_group": "ハ"
+    },
+    {
+      "company": "マニー",
+      "listing": "東証プライム・7730",
+      "kana_group": "マ"
+    },
+    {
+      "company": "ミニター",
+      "listing": "",
+      "kana_group": "マ"
+    },
+    {
+      "company": "ミヨタ → シチズンファインテックミヨタ → シチズンファインデバイス",
+      "listing": "",
+      "kana_group": "マ"
+    },
+    {
+      "company": "明和eテック",
+      "listing": "",
+      "kana_group": "マ"
+    },
+    {
+      "company": "メディキット",
+      "listing": "東証スタンダード・7749",
+      "kana_group": "マ"
+    },
+    {
+      "company": "メニコン",
+      "listing": "東証プライム・7780",
+      "kana_group": "マ"
+    },
+    {
+      "company": "モリテックス",
+      "listing": "東証1・7714",
+      "kana_group": "マ"
+    },
+    {
+      "company": "矢崎計器",
+      "listing": "",
+      "kana_group": "ヤ"
+    },
+    {
+      "company": "矢崎総業",
+      "listing": "",
+      "kana_group": "ヤ"
+    },
+    {
+      "company": "ユニオンホールディングス",
+      "listing": "東証2・7736",
+      "kana_group": "ヤ"
+    },
+    {
+      "company": "ユニオン光学",
+      "listing": "傘下会社",
+      "kana_group": "ヤ"
+    },
+    {
+      "company": "吉川アールエフシステム",
+      "listing": "",
+      "kana_group": "ヤ"
+    },
+    {
+      "company": "吉川工業アールエフセミコン",
+      "listing": "",
+      "kana_group": "ヤ"
+    },
+    {
+      "company": "理学電機工業",
+      "listing": "",
+      "kana_group": "ラ"
+    },
+    {
+      "company": "リガク・ホールディングス",
+      "listing": "東証プライム・268A",
+      "kana_group": "ラ"
+    },
+    {
+      "company": "理研計器",
+      "listing": "東証プライム・7734",
+      "kana_group": "ラ"
+    },
+    {
+      "company": "リコーエレメックス",
+      "listing": "東証2・7765",
+      "kana_group": "ラ"
+    },
+    {
+      "company": "リズム (時計)",
+      "listing": "東証プライム・7769）（旧：リズム時計工業",
+      "kana_group": "ラ"
+    },
+    {
+      "company": "Liberaware",
+      "listing": "東証グロース・218A",
+      "kana_group": "ラ"
+    }
+  ],
+  "meta": {
+    "title": "日本の精密機器メーカー・企業一覧 - Free Download",
+    "description": "日本の精密機器分野の企業一覧（五十音順）。上場市場と証券コードが分かる場合は併記。 Contains 98 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の精密機器メーカー・企業一覧 | ListBase",
+    "seo_description": "Download 日本の精密機器メーカー・企業一覧 — 98 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 98 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の企業一覧_(精密機器)"
+    ]
+  }
+}

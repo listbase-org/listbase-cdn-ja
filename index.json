@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-22T02:18:17.173Z",
-  "total_datasets": 694,
-  "total_records": 480065,
+  "generated": "2026-12-22T02:18:22.174Z",
+  "total_datasets": 695,
+  "total_records": 480163,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "time",
@@ -18124,6 +18124,30 @@
         "xlsx": {
           "name": "ja-rekidai-yusei-daijin_JA.xlsx",
           "size": 10433
+        }
+      }
+    },
+    {
+      "id": "ja-seimitsu-kiki-kigyo",
+      "name": "日本の精密機器メーカー・企業一覧",
+      "category": "tech",
+      "record_count": 98,
+      "columns": [
+        "company",
+        "listing",
+        "kana_group"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の企業一覧_(精密機器)",
+      "updated": "2026-12",
+      "size": 13787,
+      "files": {
+        "csv": {
+          "name": "ja-seimitsu-kiki-kigyo_JA.csv",
+          "size": 5469
+        },
+        "xlsx": {
+          "name": "ja-seimitsu-kiki-kigyo_JA.xlsx",
+          "size": 9917
         }
       }
     },
