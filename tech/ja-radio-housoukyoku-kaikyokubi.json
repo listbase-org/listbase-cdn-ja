@@ -1,0 +1,779 @@
+{
+  "id": "ja-radio-housoukyoku-kaikyokubi",
+  "name": "日本のラジオ放送局 開局日一覧",
+  "title": "日本のラジオ放送局 開局日一覧",
+  "description": "日本の民間ラジオ放送局（AM・FM）を開局日順に並べた一覧。開局時の局名、開局日、コールサイン、改称などの備考を収録。",
+  "category": "tech",
+  "source": "https://ja.wikipedia.org/wiki/日本のラジオ放送局の一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/日本のラジオ放送局の一覧",
+  "updated": "2026-12",
+  "record_count": 104,
+  "columns": [
+    {
+      "key": "order",
+      "label": "Order",
+      "type": "number"
+    },
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "opening_date",
+      "label": "Opening Date",
+      "type": "string"
+    },
+    {
+      "key": "call_sign",
+      "label": "Call Sign",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "order": 1,
+      "station": "中部日本放送",
+      "opening_date": "1951年9月1日",
+      "call_sign": "JOAR",
+      "notes": "（ 日本初の民放ラジオ局 。 2013年 4月1日 に「 CBCラジオ 」に免許を承継）"
+    },
+    {
+      "order": 2,
+      "station": "新日本放送",
+      "opening_date": "1951年9月1日",
+      "call_sign": "JOOR",
+      "notes": "（中部日本放送から5時間半遅れでの同日開局、 1958年 6月1日 に「 毎日放送 」となった。 2021年 4月1日 に「 MBSラジオ 」に免許を承継）"
+    },
+    {
+      "order": 3,
+      "station": "朝日放送",
+      "opening_date": "1951年11月11日",
+      "call_sign": "JONR",
+      "notes": "（ 2018年 4月1日 に「 朝日放送ラジオ 」に免許を承継）"
+    },
+    {
+      "order": 4,
+      "station": "ラジオ九州",
+      "opening_date": "1951年12月1日",
+      "call_sign": "JOFR",
+      "notes": "（1958年 8月1日 に「 RKB毎日放送 」となった）"
+    },
+    {
+      "order": 5,
+      "station": "京都放送",
+      "opening_date": "1951年12月24日",
+      "call_sign": "JOBR",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "station": "ラジオ東京",
+      "opening_date": "1951年12月25日",
+      "call_sign": "JOKR",
+      "notes": "（ 1960年 11月29日 に「 東京放送 」、 2001年 10月1日 に「TBSラジオ&コミュニケーションズ」、 2016年 4月1日 に「 TBSラジオ 」となった）"
+    },
+    {
+      "order": 7,
+      "station": "北海道放送",
+      "opening_date": "1952年3月10日",
+      "call_sign": "JOHR",
+      "notes": "（JOHE JOTL JOHS JOTS JOHO JOFM JOFN JOQF JOTN JOHW JOQM JOQN JOQL JOQS）"
+    },
+    {
+      "order": 8,
+      "station": "信越放送",
+      "opening_date": "1952年3月25日",
+      "call_sign": "JOSR",
+      "notes": "（JOSO JOSL JOSW JOSE）"
+    },
+    {
+      "order": 9,
+      "station": "文化放送",
+      "opening_date": "1952年3月31日",
+      "call_sign": "JOQR",
+      "notes": ""
+    },
+    {
+      "order": 10,
+      "station": "ラジオ関西",
+      "opening_date": "1952年4月1日",
+      "call_sign": "JOCR",
+      "notes": ""
+    },
+    {
+      "order": 11,
+      "station": "東北放送",
+      "opening_date": "1952年5月1日",
+      "call_sign": "JOIR",
+      "notes": ""
+    },
+    {
+      "order": 12,
+      "station": "北陸放送",
+      "opening_date": "1952年5月10日",
+      "call_sign": "JOMR",
+      "notes": ""
+    },
+    {
+      "order": 13,
+      "station": "四国放送",
+      "opening_date": "1952年7月1日",
+      "call_sign": "JOJR",
+      "notes": ""
+    },
+    {
+      "order": 14,
+      "station": "北日本放送",
+      "opening_date": "1952年7月1日",
+      "call_sign": "JOLR",
+      "notes": ""
+    },
+    {
+      "order": 15,
+      "station": "福井放送",
+      "opening_date": "1952年7月20日",
+      "call_sign": "JOPR",
+      "notes": ""
+    },
+    {
+      "order": 16,
+      "station": "中国放送",
+      "opening_date": "1952年10月1日",
+      "call_sign": "JOER",
+      "notes": "（JOEO）"
+    },
+    {
+      "order": 17,
+      "station": "静岡放送",
+      "opening_date": "1952年11月1日",
+      "call_sign": "JOVR",
+      "notes": "（JOVE JOVO）"
+    },
+    {
+      "order": 18,
+      "station": "新潟放送",
+      "opening_date": "1952年12月24日",
+      "call_sign": "JODR",
+      "notes": "（JODE JODO）"
+    },
+    {
+      "order": 19,
+      "station": "長崎放送",
+      "opening_date": "1953年3月1日",
+      "call_sign": "JOUR",
+      "notes": "（JOMF JOUE JOUO）"
+    },
+    {
+      "order": 20,
+      "station": "高知放送",
+      "opening_date": "1953年9月1日",
+      "call_sign": "JOZR",
+      "notes": ""
+    },
+    {
+      "order": 21,
+      "station": "熊本放送",
+      "opening_date": "1953年10月1日",
+      "call_sign": "JOBF",
+      "notes": ""
+    },
+    {
+      "order": 22,
+      "station": "大分放送",
+      "opening_date": "1953年10月1日",
+      "call_sign": "JOGF",
+      "notes": ""
+    },
+    {
+      "order": 23,
+      "station": "RSK山陽放送",
+      "opening_date": "1953年10月1日",
+      "call_sign": "JOYR",
+      "notes": ""
+    },
+    {
+      "order": 24,
+      "station": "西日本放送",
+      "opening_date": "1953年10月1日",
+      "call_sign": "JOKF",
+      "notes": "（JOKL）"
+    },
+    {
+      "order": 25,
+      "station": "南海放送",
+      "opening_date": "1953年10月1日",
+      "call_sign": "JOAF",
+      "notes": "（JOAL JOAM JOAN JOAS）"
+    },
+    {
+      "order": 26,
+      "station": "南日本放送",
+      "opening_date": "1953年10月10日",
+      "call_sign": "JOCF",
+      "notes": ""
+    },
+    {
+      "order": 27,
+      "station": "青森放送",
+      "opening_date": "1953年10月12日",
+      "call_sign": "JOGR",
+      "notes": "（JOGO JOGE）"
+    },
+    {
+      "order": 28,
+      "station": "山形放送",
+      "opening_date": "1953年10月15日",
+      "call_sign": "JOEF",
+      "notes": ""
+    },
+    {
+      "order": 29,
+      "station": "秋田放送",
+      "opening_date": "1953年11月1日",
+      "call_sign": "JOTR",
+      "notes": "（JOTO JOTE）"
+    },
+    {
+      "order": 30,
+      "station": "ラジオ福島",
+      "opening_date": "1953年12月1日",
+      "call_sign": "JOWR",
+      "notes": "（JOFL JOWO JOWE JOWW）"
+    },
+    {
+      "order": 31,
+      "station": "IBC岩手放送",
+      "opening_date": "1953年12月25日",
+      "call_sign": "JODF",
+      "notes": "（JODM JODL JODN）"
+    },
+    {
+      "order": 32,
+      "station": "九州朝日放送",
+      "opening_date": "1954年1月1日",
+      "call_sign": "JOIF",
+      "notes": "（JOIL JOIM）"
+    },
+    {
+      "order": 33,
+      "station": "山陰放送",
+      "opening_date": "1954年3月1日",
+      "call_sign": "JOHF",
+      "notes": "（JOHL JOHM JOHN）"
+    },
+    {
+      "order": 34,
+      "station": "宮崎放送",
+      "opening_date": "1954年7月1日",
+      "call_sign": "JONF",
+      "notes": ""
+    },
+    {
+      "order": 35,
+      "station": "山梨放送",
+      "opening_date": "1954年7月1日",
+      "call_sign": "JOJF",
+      "notes": ""
+    },
+    {
+      "order": 36,
+      "station": "ニッポン放送",
+      "opening_date": "1954年7月15日",
+      "call_sign": "JOLF",
+      "notes": ""
+    },
+    {
+      "order": 37,
+      "station": "日本短波放送",
+      "opening_date": "1954年8月27日",
+      "call_sign": "JOZ",
+      "notes": "（JOZ2 JOZ3 JOZ5 JOZ6 JOZ7）（ 2003年 10月1日より 日経ラジオ社 となった。 日本最初にして最後の、また世界で唯一の民間短波放送局 ）"
+    },
+    {
+      "order": 38,
+      "station": "琉球放送",
+      "opening_date": "1954年10月1日",
+      "call_sign": "JORR",
+      "notes": ""
+    },
+    {
+      "order": 39,
+      "station": "山口放送",
+      "opening_date": "1956年4月1日",
+      "call_sign": "JOPF",
+      "notes": "（JOPL JOPM JOPN JOPO）"
+    },
+    {
+      "order": 40,
+      "station": "大阪放送",
+      "opening_date": "1958年7月1日",
+      "call_sign": "JOUF",
+      "notes": "（ 2025年 1月1日より「 ラジオ大阪 」となった）"
+    },
+    {
+      "order": 41,
+      "station": "NBCラジオ佐賀",
+      "opening_date": "1958年8月1日",
+      "call_sign": "JOUO",
+      "notes": "（ 2021年 10月からは独自編成から長崎放送と同編成となった）"
+    },
+    {
+      "order": 42,
+      "station": "ラジオ関東",
+      "opening_date": "1958年12月24日",
+      "call_sign": "JORF",
+      "notes": "（JORL）（ 1981年 10月1日より「 アール・エフ・ラジオ日本 」となった）"
+    },
+    {
+      "order": 43,
+      "station": "和歌山放送",
+      "opening_date": "1959年4月1日",
+      "call_sign": "JOVF",
+      "notes": "（JOVL JOVM）"
+    },
+    {
+      "order": 44,
+      "station": "東海ラジオ放送",
+      "opening_date": "1960年4月1日",
+      "call_sign": "JOSF",
+      "notes": "（JOSN JOTM JOSM）"
+    },
+    {
+      "order": 45,
+      "station": "FM東海",
+      "opening_date": "1960年5月2日",
+      "call_sign": "JS2",
+      "notes": "H（ 日本初の超短波放送（FM放送） 。 1970年 4月26日より「 エフエム東京 JOAU-FM」となった）"
+    },
+    {
+      "order": 46,
+      "station": "KBS滋賀",
+      "opening_date": "1960年5月25日",
+      "call_sign": "JOBW",
+      "notes": ""
+    },
+    {
+      "order": 47,
+      "station": "ラジオ沖縄",
+      "opening_date": "1960年7月1日",
+      "call_sign": "JOXR",
+      "notes": ""
+    },
+    {
+      "order": 48,
+      "station": "札幌テレビ放送",
+      "opening_date": "1962年12月15日",
+      "call_sign": "JOWF",
+      "notes": "（JOWF JOWL JOWN JOWM JOVX JOYS JOWS JOXS）（2005年10月1日に「 STVラジオ 」に免許を承継）"
+    },
+    {
+      "order": 49,
+      "station": "岐阜放送",
+      "opening_date": "1962年12月24日",
+      "call_sign": "JOZF",
+      "notes": ""
+    },
+    {
+      "order": 50,
+      "station": "茨城放送",
+      "opening_date": "1963年4月1日",
+      "call_sign": "JOYF",
+      "notes": "（JOYL）（ 2024年 2月1日 より LuckyFM茨城放送 となった）"
+    },
+    {
+      "order": 51,
+      "station": "ラジオ栃木",
+      "opening_date": "1963年4月1日",
+      "call_sign": "JOXF",
+      "notes": "（JOXM JOXN）（ 1969年 6月1日 より 栃木放送 となった）"
+    },
+    {
+      "order": 52,
+      "station": "エフエム愛知",
+      "opening_date": "1969年12月24日",
+      "call_sign": "JOCU-FM",
+      "notes": ""
+    },
+    {
+      "order": 53,
+      "station": "エフエム大阪",
+      "opening_date": "1970年4月1日",
+      "call_sign": "JOBU-FM",
+      "notes": ""
+    },
+    {
+      "order": 54,
+      "station": "エフエム福岡",
+      "opening_date": "1970年7月15日",
+      "call_sign": "JODU-FM",
+      "notes": ""
+    },
+    {
+      "order": 55,
+      "station": "エフエム愛媛",
+      "opening_date": "1982年2月1日",
+      "call_sign": "JOEU-FM",
+      "notes": ""
+    },
+    {
+      "order": 56,
+      "station": "エフエム北海道",
+      "opening_date": "1982年9月15日",
+      "call_sign": "JOFU-FM",
+      "notes": ""
+    },
+    {
+      "order": 57,
+      "station": "エフエム長崎",
+      "opening_date": "1982年10月1日",
+      "call_sign": "JOHU-FM",
+      "notes": ""
+    },
+    {
+      "order": 58,
+      "station": "エフエム仙台",
+      "opening_date": "1982年12月1日",
+      "call_sign": "JOJU-FM",
+      "notes": ""
+    },
+    {
+      "order": 59,
+      "station": "広島エフエム放送",
+      "opening_date": "1982年12月5日",
+      "call_sign": "JOGU-FM",
+      "notes": ""
+    },
+    {
+      "order": 60,
+      "station": "静岡エフエム放送",
+      "opening_date": "1983年4月1日",
+      "call_sign": "JOKU-FM",
+      "notes": ""
+    },
+    {
+      "order": 61,
+      "station": "エフエム沖縄",
+      "opening_date": "1984年9月1日",
+      "call_sign": "JOIU-FM",
+      "notes": ""
+    },
+    {
+      "order": 62,
+      "station": "エフエム宮崎",
+      "opening_date": "1984年12月1日",
+      "call_sign": "JOMU-FM",
+      "notes": ""
+    },
+    {
+      "order": 63,
+      "station": "福井エフエム放送",
+      "opening_date": "1984年12月18日",
+      "call_sign": "JOLU-FM",
+      "notes": ""
+    },
+    {
+      "order": 64,
+      "station": "エフエム秋田",
+      "opening_date": "1985年4月1日",
+      "call_sign": "JOPU-FM",
+      "notes": ""
+    },
+    {
+      "order": 65,
+      "station": "富山エフエム放送",
+      "opening_date": "1985年4月1日",
+      "call_sign": "JOOU-FM",
+      "notes": ""
+    },
+    {
+      "order": 66,
+      "station": "三重エフエム放送",
+      "opening_date": "1985年6月1日",
+      "call_sign": "JONU-FM",
+      "notes": ""
+    },
+    {
+      "order": 67,
+      "station": "エフエム岩手",
+      "opening_date": "1985年10月1日",
+      "call_sign": "JOQU-FM",
+      "notes": ""
+    },
+    {
+      "order": 68,
+      "station": "エフエム群馬",
+      "opening_date": "1985年10月1日",
+      "call_sign": "JORU-FM",
+      "notes": ""
+    },
+    {
+      "order": 69,
+      "station": "エフエム熊本",
+      "opening_date": "1985年11月1日",
+      "call_sign": "JOSU-FM",
+      "notes": ""
+    },
+    {
+      "order": 70,
+      "station": "エフエム山口",
+      "opening_date": "1985年12月1日",
+      "call_sign": "JOUU-FM",
+      "notes": ""
+    },
+    {
+      "order": 71,
+      "station": "横浜エフエム放送",
+      "opening_date": "1985年12月20日",
+      "call_sign": "JOTU-FM",
+      "notes": "（民放FM初の 独立局 かつ非JFN局）"
+    },
+    {
+      "order": 72,
+      "station": "エフエム山陰",
+      "opening_date": "1986年10月1日",
+      "call_sign": "JOVU-FM",
+      "notes": ""
+    },
+    {
+      "order": 73,
+      "station": "エフエム青森",
+      "opening_date": "1987年4月1日",
+      "call_sign": "JOWU-FM",
+      "notes": ""
+    },
+    {
+      "order": 74,
+      "station": "エフエムラジオ新潟",
+      "opening_date": "1987年10月1日",
+      "call_sign": "JOXU-FM",
+      "notes": ""
+    },
+    {
+      "order": 75,
+      "station": "エフエム香川",
+      "opening_date": "1988年4月1日",
+      "call_sign": "JOYU-FM",
+      "notes": ""
+    },
+    {
+      "order": 76,
+      "station": "エフエム富士",
+      "opening_date": "1988年8月8日",
+      "call_sign": "JOCV-FM",
+      "notes": ""
+    },
+    {
+      "order": 77,
+      "station": "長野エフエム放送",
+      "opening_date": "1988年10月1日",
+      "call_sign": "JOZU-FM",
+      "notes": ""
+    },
+    {
+      "order": 78,
+      "station": "J-WAVE",
+      "opening_date": "1988年10月1日",
+      "call_sign": "JOAV-FM",
+      "notes": ""
+    },
+    {
+      "order": 79,
+      "station": "エフエムナックファイブ",
+      "opening_date": "1988年10月31日",
+      "call_sign": "JODV-FM",
+      "notes": ""
+    },
+    {
+      "order": 80,
+      "station": "エフエム山形",
+      "opening_date": "1989年4月1日",
+      "call_sign": "JOEV-FM",
+      "notes": ""
+    },
+    {
+      "order": 81,
+      "station": "FM802",
+      "opening_date": "1989年6月1日",
+      "call_sign": "JOFV-FM",
+      "notes": ""
+    },
+    {
+      "order": 82,
+      "station": "ベイエフエム",
+      "opening_date": "1989年10月1日",
+      "call_sign": "JOGV-FM",
+      "notes": ""
+    },
+    {
+      "order": 83,
+      "station": "エフエム石川",
+      "opening_date": "1990年4月1日",
+      "call_sign": "JOHV-FM",
+      "notes": ""
+    },
+    {
+      "order": 84,
+      "station": "兵庫エフエム放送",
+      "opening_date": "1990年10月1日",
+      "call_sign": "JOIV-FM",
+      "notes": "（2010年10月1日より現法人に事業継承）"
+    },
+    {
+      "order": 85,
+      "station": "エフエム大分",
+      "opening_date": "1990年10月1日",
+      "call_sign": "JOJV-FM",
+      "notes": ""
+    },
+    {
+      "order": 86,
+      "station": "エフエム京都",
+      "opening_date": "1991年7月1日",
+      "call_sign": "JOKV-FM",
+      "notes": ""
+    },
+    {
+      "order": 87,
+      "station": "エフエム徳島",
+      "opening_date": "1992年4月1日",
+      "call_sign": "JOMV-FM",
+      "notes": ""
+    },
+    {
+      "order": 88,
+      "station": "エフエム高知",
+      "opening_date": "1992年4月1日",
+      "call_sign": "JOLV-FM",
+      "notes": ""
+    },
+    {
+      "order": 89,
+      "station": "エフエム佐賀",
+      "opening_date": "1992年4月1日",
+      "call_sign": "JONV-FM",
+      "notes": ""
+    },
+    {
+      "order": 90,
+      "station": "エフエム鹿児島",
+      "opening_date": "1992年10月1日",
+      "call_sign": "JOOV-FM",
+      "notes": ""
+    },
+    {
+      "order": 91,
+      "station": "FM NORTH WAVE",
+      "opening_date": "1993年8月1日",
+      "call_sign": "JOPV-FM",
+      "notes": ""
+    },
+    {
+      "order": 92,
+      "station": "CROSS FM",
+      "opening_date": "1993年9月1日",
+      "call_sign": "JORV-FM",
+      "notes": "（2008年7月1日より現法人に事業継承）"
+    },
+    {
+      "order": 93,
+      "station": "ZIP-FM",
+      "opening_date": "1993年10月1日",
+      "call_sign": "JOQV-FM",
+      "notes": ""
+    },
+    {
+      "order": 94,
+      "station": "エフエム栃木",
+      "opening_date": "1994年4月1日",
+      "call_sign": "JOSV-FM",
+      "notes": ""
+    },
+    {
+      "order": 95,
+      "station": "エフエム福島",
+      "opening_date": "1995年10月1日",
+      "call_sign": "JOTV-FM",
+      "notes": ""
+    },
+    {
+      "order": 96,
+      "station": "FM COCOLO",
+      "opening_date": "1995年10月16日",
+      "call_sign": "JOAW-FM",
+      "notes": "（2010年4月より放送免許をFM802が継承し 1局2波 体制で放送）"
+    },
+    {
+      "order": 97,
+      "station": "InterFM",
+      "opening_date": "1996年4月1日",
+      "call_sign": "JODW-FM",
+      "notes": ""
+    },
+    {
+      "order": 98,
+      "station": "エフエム滋賀",
+      "opening_date": "1996年12月1日",
+      "call_sign": "JOUV-FM",
+      "notes": ""
+    },
+    {
+      "order": 99,
+      "station": "ラブエフエム国際放送",
+      "opening_date": "1997年4月1日",
+      "call_sign": "JOFW-FM",
+      "notes": "（2011年1月1日より現法人に事業継承）"
+    },
+    {
+      "order": 100,
+      "station": "岡山エフエム放送",
+      "opening_date": "1999年4月1日",
+      "call_sign": "JOVV-FM",
+      "notes": ""
+    },
+    {
+      "order": 101,
+      "station": "愛知国際放送",
+      "opening_date": "2000年4月1日",
+      "call_sign": "JOGW-FM",
+      "notes": "（2010年 9月30日 で放送終了、閉局。社の方向はInterFM NAGOYAに引き継がれる）"
+    },
+    {
+      "order": 102,
+      "station": "新潟県民エフエム放送",
+      "opening_date": "2000年12月20日",
+      "call_sign": "JOWV-FM",
+      "notes": "（ 2020年 6月30日 で放送終了、閉局）"
+    },
+    {
+      "order": 103,
+      "station": "エフエム岐阜",
+      "opening_date": "2001年4月1日",
+      "call_sign": "JOXV-FM",
+      "notes": "（ 2014年 3月1日より現法人に事業継承）"
+    },
+    {
+      "order": 104,
+      "station": "InterFM NAGOYA→ Radio NEO",
+      "opening_date": "2014年4月1日",
+      "call_sign": "JOCW-FM",
+      "notes": "（ 2013年 11月1日事業免許・2020年6月30日で放送終了、正午に停波、閉局）"
+    }
+  ],
+  "meta": {
+    "title": "日本のラジオ放送局 開局日一覧 - Free Download",
+    "description": "日本の民間ラジオ放送局（AM・FM）を開局日順に並べた一覧。開局時の局名、開局日、コールサイン、改称などの備考を収録。 Contains 104 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本のラジオ放送局 開局日一覧 | ListBase",
+    "seo_description": "Download 日本のラジオ放送局 開局日一覧 — 104 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 104 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本のラジオ放送局の一覧"
+    ]
+  }
+}

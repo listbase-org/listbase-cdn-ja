@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-21T02:28:13.962Z",
-  "total_datasets": 693,
-  "total_records": 479961,
+  "generated": "2026-12-22T02:18:17.173Z",
+  "total_datasets": 694,
+  "total_records": 480065,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "time",
@@ -18045,6 +18045,32 @@
         "xlsx": {
           "name": "ja-nintendo-hardware-nenpyo_JA.xlsx",
           "size": 7606
+        }
+      }
+    },
+    {
+      "id": "ja-radio-housoukyoku-kaikyokubi",
+      "name": "日本のラジオ放送局 開局日一覧",
+      "category": "tech",
+      "record_count": 104,
+      "columns": [
+        "order",
+        "station",
+        "opening_date",
+        "call_sign",
+        "notes"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本のラジオ放送局の一覧",
+      "updated": "2026-12",
+      "size": 20556,
+      "files": {
+        "csv": {
+          "name": "ja-radio-housoukyoku-kaikyokubi_JA.csv",
+          "size": 8056
+        },
+        "xlsx": {
+          "name": "ja-radio-housoukyoku-kaikyokubi_JA.xlsx",
+          "size": 11836
         }
       }
     },
