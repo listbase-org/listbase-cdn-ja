@@ -1,12 +1,12 @@
 {
   "lang": "ja",
-  "generated": "2026-12-23T02:42:56.363Z",
-  "total_datasets": 696,
-  "total_records": 480211,
+  "generated": "2026-12-23T02:43:09.369Z",
+  "total_datasets": 697,
+  "total_records": 480232,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -284,6 +284,30 @@
         "xlsx": {
           "name": "ja-kyo-yasai_JA.xlsx",
           "size": 12558
+        }
+      }
+    },
+    {
+      "id": "ja-naniwa-yasai",
+      "name": "なにわ野菜（なにわの伝統野菜）一覧",
+      "category": "agriculture",
+      "record_count": 21,
+      "columns": [
+        "品目",
+        "主な産地",
+        "説明"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6477,
+      "files": {
+        "csv": {
+          "name": "ja-naniwa-yasai_JA.csv",
+          "size": 3700
+        },
+        "xlsx": {
+          "name": "ja-naniwa-yasai_JA.xlsx",
+          "size": 8466
         }
       }
     },
