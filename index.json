@@ -1,12 +1,12 @@
 {
   "lang": "ja",
-  "generated": "2026-12-23T02:43:09.369Z",
-  "total_datasets": 697,
-  "total_records": 480232,
+  "generated": "2026-12-23T02:43:21.486Z",
+  "total_datasets": 698,
+  "total_records": 480274,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "culture",
@@ -413,6 +413,33 @@
         "xlsx": {
           "name": "ja-nogyo-shikaku_JA.xlsx",
           "size": 8431
+        }
+      }
+    },
+    {
+      "id": "ja-pride-fish",
+      "name": "プライドフィッシュ一覧（都道府県別・季節別）",
+      "category": "agriculture",
+      "record_count": 42,
+      "columns": [
+        "番号",
+        "都道府県",
+        "春",
+        "夏",
+        "秋",
+        "冬"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15325,
+      "files": {
+        "csv": {
+          "name": "ja-pride-fish_JA.csv",
+          "size": 9105
+        },
+        "xlsx": {
+          "name": "ja-pride-fish_JA.xlsx",
+          "size": 11652
         }
       }
     },
