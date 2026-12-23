@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-22T02:18:22.174Z",
-  "total_datasets": 695,
-  "total_records": 480163,
+  "generated": "2026-12-23T02:42:56.363Z",
+  "total_datasets": 696,
+  "total_records": 480211,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tourism",
@@ -18281,6 +18281,32 @@
         "xlsx": {
           "name": "ja-gosekku_JA.xlsx",
           "size": 7238
+        }
+      }
+    },
+    {
+      "id": "ja-jiko-no-aisatsu",
+      "name": "時候の挨拶一覧（月別・上中下旬別）",
+      "category": "time",
+      "record_count": 48,
+      "columns": [
+        "月",
+        "時期",
+        "漢語調",
+        "口語調",
+        "備考"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 15831,
+      "files": {
+        "csv": {
+          "name": "ja-jiko-no-aisatsu_JA.csv",
+          "size": 9416
+        },
+        "xlsx": {
+          "name": "ja-jiko-no-aisatsu_JA.xlsx",
+          "size": 10794
         }
       }
     },
