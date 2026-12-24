@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-24T02:24:27.889Z",
-  "total_datasets": 699,
-  "total_records": 480496,
+  "generated": "2026-12-24T02:24:39.927Z",
+  "total_datasets": 700,
+  "total_records": 480927,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "entertainment",
@@ -1600,6 +1600,31 @@
         "xlsx": {
           "name": "ja-rekidai-monbu-daijin_JA.xlsx",
           "size": 16907
+        }
+      }
+    },
+    {
+      "id": "ja-ryori-gakko-ichiran",
+      "name": "日本の料理学校一覧",
+      "category": "education",
+      "record_count": 431,
+      "columns": [
+        "学校名",
+        "都道府県",
+        "地方",
+        "備考"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の料理学校一覧",
+      "updated": "2026-12",
+      "size": 97089,
+      "files": {
+        "csv": {
+          "name": "ja-ryori-gakko-ichiran_JA.csv",
+          "size": 57291
+        },
+        "xlsx": {
+          "name": "ja-ryori-gakko-ichiran_JA.xlsx",
+          "size": 21633
         }
       }
     },
