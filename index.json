@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-24T02:24:39.927Z",
-  "total_datasets": 700,
-  "total_records": 480927,
+  "generated": "2026-12-24T02:24:50.732Z",
+  "total_datasets": 701,
+  "total_records": 481277,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "environment",
@@ -1728,6 +1728,30 @@
         "xlsx": {
           "name": "ja-akutagawa-sho_JA.xlsx",
           "size": 16414
+        }
+      }
+    },
+    {
+      "id": "ja-bungaku-sho-ichiran",
+      "name": "日本の文学賞一覧",
+      "category": "entertainment",
+      "record_count": 350,
+      "columns": [
+        "文学賞",
+        "分野",
+        "説明"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/文学賞の一覧",
+      "updated": "2026-12",
+      "size": 67088,
+      "files": {
+        "csv": {
+          "name": "ja-bungaku-sho-ichiran_JA.csv",
+          "size": 42376
+        },
+        "xlsx": {
+          "name": "ja-bungaku-sho-ichiran_JA.xlsx",
+          "size": 19993
         }
       }
     },
