@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-23T02:43:21.486Z",
-  "total_datasets": 698,
-  "total_records": 480274,
+  "generated": "2026-12-24T02:24:27.889Z",
+  "total_datasets": 699,
+  "total_records": 480496,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -1028,6 +1028,31 @@
         "xlsx": {
           "name": "ja-hatsuden-jigyosha-shutsuryoku_JA.xlsx",
           "size": 7796
+        }
+      }
+    },
+    {
+      "id": "ja-keizai-gakusha-ichiran",
+      "name": "日本の経済学者一覧",
+      "category": "economy",
+      "record_count": 222,
+      "columns": [
+        "氏名",
+        "備考",
+        "五十音",
+        "記事名"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の経済学者の一覧",
+      "updated": "2026-12",
+      "size": 29327,
+      "files": {
+        "csv": {
+          "name": "ja-keizai-gakusha-ichiran_JA.csv",
+          "size": 8729
+        },
+        "xlsx": {
+          "name": "ja-keizai-gakusha-ichiran_JA.xlsx",
+          "size": 12847
         }
       }
     },
