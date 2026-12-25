@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-24T02:24:50.732Z",
-  "total_datasets": 701,
-  "total_records": 481277,
+  "generated": "2026-12-25T02:11:06.805Z",
+  "total_datasets": 702,
+  "total_records": 481301,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "society",
@@ -16825,6 +16825,33 @@
         "xlsx": {
           "name": "ja-chishitsu-kobutsu-tennen-kinenbutsu_JA.xlsx",
           "size": 18371
+        }
+      }
+    },
+    {
+      "id": "ja-denpa-boenkyo-ichiran",
+      "name": "日本の電波望遠鏡一覧",
+      "category": "science",
+      "record_count": 24,
+      "columns": [
+        "name",
+        "location",
+        "organization",
+        "aperture",
+        "observation_frequency",
+        "notes"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の電波望遠鏡一覧",
+      "updated": "2026-12",
+      "size": 7578,
+      "files": {
+        "csv": {
+          "name": "ja-denpa-boenkyo-ichiran_JA.csv",
+          "size": 2584
+        },
+        "xlsx": {
+          "name": "ja-denpa-boenkyo-ichiran_JA.xlsx",
+          "size": 8410
         }
       }
     },
