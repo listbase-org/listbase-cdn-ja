@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-25T02:11:06.805Z",
-  "total_datasets": 702,
-  "total_records": 481301,
+  "generated": "2026-12-25T02:11:18.819Z",
+  "total_datasets": 703,
+  "total_records": 481374,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "geography",
@@ -2961,6 +2961,30 @@
         "xlsx": {
           "name": "ja-biru-meka-ichiran_JA.xlsx",
           "size": 36372
+        }
+      }
+    },
+    {
+      "id": "ja-chinmi-ichiran",
+      "name": "日本の珍味一覧",
+      "category": "food",
+      "record_count": 73,
+      "columns": [
+        "name",
+        "region",
+        "details"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の珍味一覧",
+      "updated": "2026-12",
+      "size": 18121,
+      "files": {
+        "csv": {
+          "name": "ja-chinmi-ichiran_JA.csv",
+          "size": 12087
+        },
+        "xlsx": {
+          "name": "ja-chinmi-ichiran_JA.xlsx",
+          "size": 12694
         }
       }
     },
