@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-25T02:11:18.819Z",
-  "total_datasets": 703,
-  "total_records": 481374,
+  "generated": "2026-12-25T02:11:30.643Z",
+  "total_datasets": 704,
+  "total_records": 481442,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tourism",
@@ -18705,6 +18705,30 @@
         "xlsx": {
           "name": "ja-shichijuni-ko_JA.xlsx",
           "size": 12744
+        }
+      }
+    },
+    {
+      "id": "ja-shukan-ichiran",
+      "name": "日本の週間（啓発週間・強調週間）一覧",
+      "category": "time",
+      "record_count": 68,
+      "columns": [
+        "month",
+        "period",
+        "name"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/日本の週間一覧",
+      "updated": "2026-12",
+      "size": 9186,
+      "files": {
+        "csv": {
+          "name": "ja-shukan-ichiran_JA.csv",
+          "size": 3519
+        },
+        "xlsx": {
+          "name": "ja-shukan-ichiran_JA.xlsx",
+          "size": 8936
         }
       }
     },

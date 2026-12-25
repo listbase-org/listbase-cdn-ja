@@ -1,0 +1,381 @@
+{
+  "id": "ja-shukan-ichiran",
+  "name": "日本の週間（啓発週間・強調週間）一覧",
+  "title": "日本の週間（啓発週間・強調週間）一覧",
+  "description": "日本で実施される週間（啓発週間・強調週間・運動など）を月別にまとめた一覧。実施月、期間、週間名を収録。",
+  "category": "time",
+  "source": "https://ja.wikipedia.org/wiki/日本の週間一覧",
+  "source_url": "https://ja.wikipedia.org/wiki/日本の週間一覧",
+  "updated": "2026-12",
+  "record_count": 68,
+  "columns": [
+    {
+      "key": "month",
+      "label": "Month",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "month": "1月",
+      "period": "15日～21日",
+      "name": "防災とボランティア週間"
+    },
+    {
+      "month": "1月",
+      "period": "24日～30日",
+      "name": "全国学校給食週間"
+    },
+    {
+      "month": "2月",
+      "period": "17日～23日",
+      "name": "アレルギー週間"
+    },
+    {
+      "month": "3月",
+      "period": "1日～7日",
+      "name": "子ども予防接種週間"
+    },
+    {
+      "month": "3月",
+      "period": "1日～7日",
+      "name": "春季全国火災予防運動"
+    },
+    {
+      "month": "3月",
+      "period": "1日～7日",
+      "name": "全国山火事予防運動"
+    },
+    {
+      "month": "3月",
+      "period": "1日～7日",
+      "name": "車両火災予防運動"
+    },
+    {
+      "month": "3月",
+      "period": "1日～8日",
+      "name": "女性の健康週間"
+    },
+    {
+      "month": "4月",
+      "period": "6日～15日",
+      "name": "春の全国交通安全運動"
+    },
+    {
+      "month": "4月",
+      "period": "12日～24日",
+      "name": "科学技術週間"
+    },
+    {
+      "month": "4月",
+      "period": "20日～26日",
+      "name": "切手趣味週間"
+    },
+    {
+      "month": "4月",
+      "period": "23日～5月12日",
+      "name": "こどもの読書週間"
+    },
+    {
+      "month": "4月",
+      "period": "29日～5月5日",
+      "name": "ゴールデンウィーク"
+    },
+    {
+      "month": "5月",
+      "period": "1日～7日",
+      "name": "憲法週間"
+    },
+    {
+      "month": "5月",
+      "period": "5日～11日",
+      "name": "児童福祉週間"
+    },
+    {
+      "month": "5月",
+      "period": "7日～13日",
+      "name": "看護週間"
+    },
+    {
+      "month": "5月",
+      "period": "10日～16日",
+      "name": "愛鳥週間"
+    },
+    {
+      "month": "5月",
+      "period": "30日～6月5日",
+      "name": "全国ごみ不法投棄監視ウィーク"
+    },
+    {
+      "month": "5月",
+      "period": "31日～6月6日",
+      "name": "禁煙週間"
+    },
+    {
+      "month": "6月",
+      "period": "1日～7日",
+      "name": "水道週間"
+    },
+    {
+      "month": "6月",
+      "period": "1日～7日",
+      "name": "がけ崩れ防災週間"
+    },
+    {
+      "month": "6月",
+      "period": "4日～10日",
+      "name": "歯と口の健康週間"
+    },
+    {
+      "month": "6月",
+      "period": "5日～11日",
+      "name": "海洋環境保全推進週間（6月期）"
+    },
+    {
+      "month": "6月",
+      "period": "第2週",
+      "name": "危険物安全週間"
+    },
+    {
+      "month": "6月",
+      "period": "19日～25日",
+      "name": "ハンセン病を正しく理解する週間"
+    },
+    {
+      "month": "6月",
+      "period": "23日～29日",
+      "name": "男女共同参画週間"
+    },
+    {
+      "month": "7月",
+      "period": "1日～7日",
+      "name": "全国安全週間"
+    },
+    {
+      "month": "7月",
+      "period": "16日～31日（16日間）",
+      "name": "全国海難防止強調運動"
+    },
+    {
+      "month": "8月",
+      "period": "1日～7日",
+      "name": "観光週間（2009年6月廃止）"
+    },
+    {
+      "month": "8月",
+      "period": "1日～7日",
+      "name": "スター・ウィーク～星空に親しむ週間～"
+    },
+    {
+      "month": "8月",
+      "period": "1日～7日",
+      "name": "水の週間"
+    },
+    {
+      "month": "8月",
+      "period": "15日～9月1日（17日間）",
+      "name": "在日朝鮮人歴史・人権週間後期"
+    },
+    {
+      "month": "8月",
+      "period": "25日～31日",
+      "name": "道路防災週間"
+    },
+    {
+      "month": "8月",
+      "period": "30日～9月5日",
+      "name": "防災週間"
+    },
+    {
+      "month": "8月",
+      "period": "30日～9月5日",
+      "name": "建築物防災週間"
+    },
+    {
+      "month": "9月",
+      "period": "4日～10日",
+      "name": "救急医療週間"
+    },
+    {
+      "month": "9月",
+      "period": "10日～17日",
+      "name": "自殺予防週間"
+    },
+    {
+      "month": "9月",
+      "period": "15日～21日",
+      "name": "老人週間"
+    },
+    {
+      "month": "9月",
+      "period": "20日～26日",
+      "name": "動物愛護週間"
+    },
+    {
+      "month": "9月",
+      "period": "24日～30日",
+      "name": "結核予防週間"
+    },
+    {
+      "month": "9月",
+      "period": "24日～10月1日",
+      "name": "環境衛生週間"
+    },
+    {
+      "month": "10月",
+      "period": "1日～7日",
+      "name": "法の日週間"
+    },
+    {
+      "month": "10月",
+      "period": "1日～7日",
+      "name": "公証週間"
+    },
+    {
+      "month": "10月",
+      "period": "1日～7日",
+      "name": "全国労働衛生週間"
+    },
+    {
+      "month": "10月",
+      "period": "2日～8日",
+      "name": "古紙リサイクル週間"
+    },
+    {
+      "month": "10月",
+      "period": "10日～16日",
+      "name": "40歳からの健康週間"
+    },
+    {
+      "month": "10月",
+      "period": "10日～16日",
+      "name": "精神保健福祉普及週間"
+    },
+    {
+      "month": "10月",
+      "period": "17日～23日",
+      "name": "秋の行政相談週間"
+    },
+    {
+      "month": "10月",
+      "period": "17日～23日",
+      "name": "薬と健康の週間"
+    },
+    {
+      "month": "10月",
+      "period": "27日～11月9日",
+      "name": "読書週間"
+    },
+    {
+      "month": "11月",
+      "period": "1日～7日",
+      "name": "教育・文化週間"
+    },
+    {
+      "month": "11月",
+      "period": "1日～7日",
+      "name": "文化財保護強調週間"
+    },
+    {
+      "month": "11月",
+      "period": "1日～7日",
+      "name": "海洋環境保全推進週間（11月期）"
+    },
+    {
+      "month": "11月",
+      "period": "1日～10日（10日間）",
+      "name": "踏切事故防止キャンペーン"
+    },
+    {
+      "month": "11月",
+      "period": "7日～13日",
+      "name": "全国糖尿病週間"
+    },
+    {
+      "month": "11月",
+      "period": "8日～17日（10日間）",
+      "name": "海上環境事犯一斉取締り"
+    },
+    {
+      "month": "11月",
+      "period": "9日～15日",
+      "name": "秋季全国火災予防運動"
+    },
+    {
+      "month": "11月",
+      "period": "11日～17日",
+      "name": "税を考える週間"
+    },
+    {
+      "month": "11月",
+      "period": "12日～25日（14日間）",
+      "name": "女性に対する暴力をなくす運動"
+    },
+    {
+      "month": "11月",
+      "period": "20日～26日",
+      "name": "医療安全推進週間"
+    },
+    {
+      "month": "11月",
+      "period": "25日～12月1日",
+      "name": "性の健康週間"
+    },
+    {
+      "month": "11月",
+      "period": "25日～12月1日",
+      "name": "犯罪被害者週間"
+    },
+    {
+      "month": "12月",
+      "period": "1日～7日",
+      "name": "雪崩防災週間"
+    },
+    {
+      "month": "12月",
+      "period": "1日～7日",
+      "name": "「いのちの電話」フリーダイヤル週間"
+    },
+    {
+      "month": "12月",
+      "period": "3日～9日",
+      "name": "障害者週間"
+    },
+    {
+      "month": "12月",
+      "period": "4日～10日",
+      "name": "人権週間"
+    },
+    {
+      "month": "12月",
+      "period": "10日～16日",
+      "name": "北朝鮮人権侵害問題啓発週間"
+    },
+    {
+      "month": "12月",
+      "period": "25日～31日",
+      "name": "行政相談週間"
+    }
+  ],
+  "meta": {
+    "title": "日本の週間（啓発週間・強調週間）一覧 - Free Download",
+    "description": "日本で実施される週間（啓発週間・強調週間・運動など）を月別にまとめた一覧。実施月、期間、週間名を収録。 Contains 68 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の週間（啓発週間・強調週間）一覧 | ListBase",
+    "seo_description": "Download 日本の週間（啓発週間・強調週間）一覧 — 68 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 68 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/日本の週間一覧"
+    ]
+  }
+}
