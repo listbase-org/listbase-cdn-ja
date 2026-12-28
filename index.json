@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-28T02:28:08.778Z",
-  "total_datasets": 705,
-  "total_records": 482701,
+  "generated": "2026-12-28T02:28:20.622Z",
+  "total_datasets": 706,
+  "total_records": 482770,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "reference",
-      "dataset_count": 184
+      "dataset_count": 185
     },
     {
       "id": "science",
@@ -11530,6 +11530,30 @@
         "xlsx": {
           "name": "ja-chiyoda-ku-swift-codo_JA.xlsx",
           "size": 7247
+        }
+      }
+    },
+    {
+      "id": "ja-chizu-kigo-ichiran",
+      "name": "日本の地図記号の一覧",
+      "category": "reference",
+      "record_count": 69,
+      "columns": [
+        "name",
+        "meaning_origin",
+        "unicode"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16710,
+      "files": {
+        "csv": {
+          "name": "ja-chizu-kigo-ichiran_JA.csv",
+          "size": 10590
+        },
+        "xlsx": {
+          "name": "ja-chizu-kigo-ichiran_JA.xlsx",
+          "size": 11554
         }
       }
     },
