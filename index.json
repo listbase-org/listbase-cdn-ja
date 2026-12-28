@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-28T02:28:20.622Z",
-  "total_datasets": 706,
-  "total_records": 482770,
+  "generated": "2026-12-28T02:28:32.197Z",
+  "total_datasets": 707,
+  "total_records": 482912,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "food",
@@ -2818,6 +2818,35 @@
         "xlsx": {
           "name": "ja-shinyo-kinko-ichiran_JA.xlsx",
           "size": 21514
+        }
+      }
+    },
+    {
+      "id": "ja-shinyo-kumiai-ichiran",
+      "name": "日本の信用組合一覧",
+      "category": "finance",
+      "record_count": 142,
+      "columns": [
+        "number",
+        "name",
+        "head_office",
+        "branches",
+        "deposits_million_yen",
+        "loans_million_yen",
+        "capital_ratio_pct",
+        "institution_code"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 43479,
+      "files": {
+        "csv": {
+          "name": "ja-shinyo-kumiai-ichiran_JA.csv",
+          "size": 13414
+        },
+        "xlsx": {
+          "name": "ja-shinyo-kumiai-ichiran_JA.xlsx",
+          "size": 16708
         }
       }
     },

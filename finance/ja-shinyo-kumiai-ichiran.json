@@ -1,0 +1,1486 @@
+{
+  "id": "ja-shinyo-kumiai-ichiran",
+  "name": "日本の信用組合一覧",
+  "title": "日本の信用組合一覧",
+  "description": "日本の信用組合の一覧（2026年1月現在）。本店所在地、店舗数、預金・貸出金（2025年3月末）、自己資本比率、金融機関コードを収録。",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 142,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "head_office",
+      "label": "Head Office",
+      "type": "string"
+    },
+    {
+      "key": "branches",
+      "label": "Branches",
+      "type": "number"
+    },
+    {
+      "key": "deposits_million_yen",
+      "label": "Deposits Million Yen",
+      "type": "string"
+    },
+    {
+      "key": "loans_million_yen",
+      "label": "Loans Million Yen",
+      "type": "string"
+    },
+    {
+      "key": "capital_ratio_pct",
+      "label": "Capital Ratio Pct",
+      "type": "number"
+    },
+    {
+      "key": "institution_code",
+      "label": "Institution Code",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "name": "北央信用組合",
+      "head_office": "北海道 札幌市 中央区",
+      "branches": "26",
+      "deposits_million_yen": "199,904",
+      "loans_million_yen": "161,424",
+      "capital_ratio_pct": "7.26",
+      "institution_code": "2011"
+    },
+    {
+      "number": "2",
+      "name": "札幌中央信用組合",
+      "head_office": "北海道札幌市中央区",
+      "branches": "14",
+      "deposits_million_yen": "109,041",
+      "loans_million_yen": "77,914",
+      "capital_ratio_pct": "9.82",
+      "institution_code": "2013"
+    },
+    {
+      "number": "3",
+      "name": "ウリ信用組合",
+      "head_office": "北海道札幌市中央区",
+      "branches": "5",
+      "deposits_million_yen": "100,083",
+      "loans_million_yen": "85,906",
+      "capital_ratio_pct": "9.56",
+      "institution_code": "2014"
+    },
+    {
+      "number": "4",
+      "name": "函館商工信用組合",
+      "head_office": "北海道 函館市",
+      "branches": "5",
+      "deposits_million_yen": "28,621",
+      "loans_million_yen": "19,545",
+      "capital_ratio_pct": "10.36",
+      "institution_code": "2017"
+    },
+    {
+      "number": "5",
+      "name": "空知商工信用組合",
+      "head_office": "北海道 美唄市",
+      "branches": "9",
+      "deposits_million_yen": "80,792",
+      "loans_million_yen": "62,952",
+      "capital_ratio_pct": "10.75",
+      "institution_code": "2019"
+    },
+    {
+      "number": "6",
+      "name": "十勝信用組合",
+      "head_office": "北海道 帯広市",
+      "branches": "8",
+      "deposits_million_yen": "64,052",
+      "loans_million_yen": "50,057",
+      "capital_ratio_pct": "11.30",
+      "institution_code": "2024"
+    },
+    {
+      "number": "7",
+      "name": "釧路信用組合",
+      "head_office": "北海道 釧路市",
+      "branches": "5",
+      "deposits_million_yen": "67,897",
+      "loans_million_yen": "44,238",
+      "capital_ratio_pct": "24.86",
+      "institution_code": "2025"
+    },
+    {
+      "number": "8",
+      "name": "青森県信用組合",
+      "head_office": "青森県 青森市",
+      "branches": "19",
+      "deposits_million_yen": "165,892",
+      "loans_million_yen": "84,033",
+      "capital_ratio_pct": "8.71",
+      "institution_code": "2030"
+    },
+    {
+      "number": "9",
+      "name": "杜陵信用組合",
+      "head_office": "岩手県 盛岡市",
+      "branches": "1",
+      "deposits_million_yen": "17,221",
+      "loans_million_yen": "8,316",
+      "capital_ratio_pct": "25.40",
+      "institution_code": "2045"
+    },
+    {
+      "number": "10",
+      "name": "岩手県医師信用組合",
+      "head_office": "岩手県盛岡市",
+      "branches": "1",
+      "deposits_million_yen": "37,436",
+      "loans_million_yen": "12,433",
+      "capital_ratio_pct": "22.51",
+      "institution_code": "2049"
+    },
+    {
+      "number": "11",
+      "name": "石巻商工信用組合",
+      "head_office": "宮城県 石巻市",
+      "branches": "12",
+      "deposits_million_yen": "103,204",
+      "loans_million_yen": "59,491",
+      "capital_ratio_pct": "21.77",
+      "institution_code": "2061"
+    },
+    {
+      "number": "12",
+      "name": "古川信用組合",
+      "head_office": "宮城県 大崎市",
+      "branches": "9",
+      "deposits_million_yen": "64,492",
+      "loans_million_yen": "47,882",
+      "capital_ratio_pct": "8.50",
+      "institution_code": "2062"
+    },
+    {
+      "number": "13",
+      "name": "仙北信用組合",
+      "head_office": "宮城県 栗原市",
+      "branches": "5",
+      "deposits_million_yen": "33,404",
+      "loans_million_yen": "28,676",
+      "capital_ratio_pct": "8.59",
+      "institution_code": "2063"
+    },
+    {
+      "number": "14",
+      "name": "秋田県信用組合",
+      "head_office": "秋田県 秋田市",
+      "branches": "15",
+      "deposits_million_yen": "95,264",
+      "loans_million_yen": "62,345",
+      "capital_ratio_pct": "9.65",
+      "institution_code": "2075"
+    },
+    {
+      "number": "15",
+      "name": "北郡信用組合",
+      "head_office": "山形県 村山市",
+      "branches": "11",
+      "deposits_million_yen": "104,314",
+      "loans_million_yen": "57,986",
+      "capital_ratio_pct": "9.34",
+      "institution_code": "2083"
+    },
+    {
+      "number": "16",
+      "name": "山形中央信用組合",
+      "head_office": "山形県 長井市",
+      "branches": "8",
+      "deposits_million_yen": "46,216",
+      "loans_million_yen": "27,992",
+      "capital_ratio_pct": "9.47",
+      "institution_code": "2084"
+    },
+    {
+      "number": "17",
+      "name": "山形第一信用組合",
+      "head_office": "山形県 東置賜郡 高畠町",
+      "branches": "7",
+      "deposits_million_yen": "52,562",
+      "loans_million_yen": "30,753",
+      "capital_ratio_pct": "12.95",
+      "institution_code": "2085"
+    },
+    {
+      "number": "18",
+      "name": "山形県医師信用組合",
+      "head_office": "山形県 山形市",
+      "branches": "1",
+      "deposits_million_yen": "13,976",
+      "loans_million_yen": "4,361",
+      "capital_ratio_pct": "13.89",
+      "institution_code": "2087"
+    },
+    {
+      "number": "19",
+      "name": "福島県商工信用組合",
+      "head_office": "福島県 郡山市",
+      "branches": "16",
+      "deposits_million_yen": "179,182",
+      "loans_million_yen": "125,109",
+      "capital_ratio_pct": "8.72",
+      "institution_code": "2090"
+    },
+    {
+      "number": "20",
+      "name": "いわき信用組合",
+      "head_office": "福島県 いわき市",
+      "branches": "15",
+      "deposits_million_yen": "193,851",
+      "loans_million_yen": "121,814",
+      "capital_ratio_pct": "18.40",
+      "institution_code": "2092"
+    },
+    {
+      "number": "21",
+      "name": "相双五城信用組合",
+      "head_office": "福島県 相馬市",
+      "branches": "14",
+      "deposits_million_yen": "86,238",
+      "loans_million_yen": "36,742",
+      "capital_ratio_pct": "37.92",
+      "institution_code": "2095"
+    },
+    {
+      "number": "22",
+      "name": "会津商工信用組合",
+      "head_office": "福島県 会津若松市",
+      "branches": "13",
+      "deposits_million_yen": "95,064",
+      "loans_million_yen": "46,621",
+      "capital_ratio_pct": "9.59",
+      "institution_code": "2096"
+    },
+    {
+      "number": "23",
+      "name": "茨城県信用組合",
+      "head_office": "茨城県 水戸市",
+      "branches": "77",
+      "deposits_million_yen": "1,278,717",
+      "loans_million_yen": "547,791",
+      "capital_ratio_pct": "9.98",
+      "institution_code": "2101"
+    },
+    {
+      "number": "24",
+      "name": "真岡信用組合",
+      "head_office": "栃木県 真岡市",
+      "branches": "6",
+      "deposits_million_yen": "94,534",
+      "loans_million_yen": "49,218",
+      "capital_ratio_pct": "10.60",
+      "institution_code": "2122"
+    },
+    {
+      "number": "25",
+      "name": "那須信用組合",
+      "head_office": "栃木県 那須塩原市",
+      "branches": "9",
+      "deposits_million_yen": "91,692",
+      "loans_million_yen": "46,297",
+      "capital_ratio_pct": "16.45",
+      "institution_code": "2125"
+    },
+    {
+      "number": "26",
+      "name": "あかぎ信用組合",
+      "head_office": "群馬県 前橋市",
+      "branches": "13",
+      "deposits_million_yen": "129,491",
+      "loans_million_yen": "91,686",
+      "capital_ratio_pct": "8.50",
+      "institution_code": "2143"
+    },
+    {
+      "number": "27",
+      "name": "群馬県信用組合",
+      "head_office": "群馬県 安中市",
+      "branches": "22",
+      "deposits_million_yen": "228,473",
+      "loans_million_yen": "83,031",
+      "capital_ratio_pct": "8.57",
+      "institution_code": "2146"
+    },
+    {
+      "number": "28",
+      "name": "ぐんまみらい信用組合",
+      "head_office": "群馬県 高崎市",
+      "branches": "35",
+      "deposits_million_yen": "277,422",
+      "loans_million_yen": "159,747",
+      "capital_ratio_pct": "13.75",
+      "institution_code": "2149"
+    },
+    {
+      "number": "29",
+      "name": "群馬県医師信用組合",
+      "head_office": "群馬県前橋市",
+      "branches": "1",
+      "deposits_million_yen": "20,769",
+      "loans_million_yen": "4,545",
+      "capital_ratio_pct": "16.53",
+      "institution_code": "2151"
+    },
+    {
+      "number": "30",
+      "name": "埼玉県医師信用組合",
+      "head_office": "埼玉県 さいたま市 浦和区",
+      "branches": "1",
+      "deposits_million_yen": "67,778",
+      "loans_million_yen": "16,299",
+      "capital_ratio_pct": "15.36",
+      "institution_code": "2162"
+    },
+    {
+      "number": "31",
+      "name": "熊谷商工信用組合",
+      "head_office": "埼玉県 熊谷市",
+      "branches": "9",
+      "deposits_million_yen": "76,932",
+      "loans_million_yen": "43,237",
+      "capital_ratio_pct": "10.72",
+      "institution_code": "2165"
+    },
+    {
+      "number": "32",
+      "name": "埼玉信用組合",
+      "head_office": "埼玉県 本庄市",
+      "branches": "9",
+      "deposits_million_yen": "120,446",
+      "loans_million_yen": "48,550",
+      "capital_ratio_pct": "9.11",
+      "institution_code": "2167"
+    },
+    {
+      "number": "33",
+      "name": "房総信用組合",
+      "head_office": "千葉県 茂原市",
+      "branches": "10",
+      "deposits_million_yen": "128,539",
+      "loans_million_yen": "61,756",
+      "capital_ratio_pct": "9.60",
+      "institution_code": "2180"
+    },
+    {
+      "number": "34",
+      "name": "銚子商工信用組合",
+      "head_office": "千葉県 銚子市",
+      "branches": "19",
+      "deposits_million_yen": "282,993",
+      "loans_million_yen": "131,314",
+      "capital_ratio_pct": "9.45",
+      "institution_code": "2184"
+    },
+    {
+      "number": "35",
+      "name": "君津信用組合",
+      "head_office": "千葉県 木更津市",
+      "branches": "15",
+      "deposits_million_yen": "148,715",
+      "loans_million_yen": "95,454",
+      "capital_ratio_pct": "8.83",
+      "institution_code": "2190"
+    },
+    {
+      "number": "36",
+      "name": "あすか信用組合",
+      "head_office": "東京都 新宿区",
+      "branches": "16",
+      "deposits_million_yen": "470,224",
+      "loans_million_yen": "392,035",
+      "capital_ratio_pct": "9.59",
+      "institution_code": "2060"
+    },
+    {
+      "number": "37",
+      "name": "全東栄信用組合",
+      "head_office": "東京都 千代田区",
+      "branches": "10",
+      "deposits_million_yen": "86,383",
+      "loans_million_yen": "51,736",
+      "capital_ratio_pct": "9.38",
+      "institution_code": "2202"
+    },
+    {
+      "number": "38",
+      "name": "東浴信用組合",
+      "head_office": "東京都千代田区",
+      "branches": "1",
+      "deposits_million_yen": "49,186",
+      "loans_million_yen": "37,434",
+      "capital_ratio_pct": "32.24",
+      "institution_code": "2210"
+    },
+    {
+      "number": "39",
+      "name": "文化産業信用組合",
+      "head_office": "東京都千代田区",
+      "branches": "1",
+      "deposits_million_yen": "34,699",
+      "loans_million_yen": "20,225",
+      "capital_ratio_pct": "9.67",
+      "institution_code": "2211"
+    },
+    {
+      "number": "40",
+      "name": "東京証券信用組合",
+      "head_office": "東京都 中央区",
+      "branches": "1",
+      "deposits_million_yen": "89,116",
+      "loans_million_yen": "23,123",
+      "capital_ratio_pct": "10.19",
+      "institution_code": "2215"
+    },
+    {
+      "number": "41",
+      "name": "東京厚生信用組合",
+      "head_office": "東京都新宿区",
+      "branches": "4",
+      "deposits_million_yen": "51,968",
+      "loans_million_yen": "38,268",
+      "capital_ratio_pct": "23.14",
+      "institution_code": "2224"
+    },
+    {
+      "number": "42",
+      "name": "東信用組合",
+      "head_office": "東京都 墨田区",
+      "branches": "4",
+      "deposits_million_yen": "34,394",
+      "loans_million_yen": "18,964",
+      "capital_ratio_pct": "10.42",
+      "institution_code": "2226"
+    },
+    {
+      "number": "43",
+      "name": "江東信用組合",
+      "head_office": "東京都 江東区",
+      "branches": "8",
+      "deposits_million_yen": "74,366",
+      "loans_million_yen": "36,710",
+      "capital_ratio_pct": "12.66",
+      "institution_code": "2229"
+    },
+    {
+      "number": "44",
+      "name": "青和信用組合",
+      "head_office": "東京都 葛飾区",
+      "branches": "8",
+      "deposits_million_yen": "160,355",
+      "loans_million_yen": "100,850",
+      "capital_ratio_pct": "8.10",
+      "institution_code": "2231"
+    },
+    {
+      "number": "45",
+      "name": "中ノ郷信用組合",
+      "head_office": "東京都墨田区",
+      "branches": "17",
+      "deposits_million_yen": "202,656",
+      "loans_million_yen": "100,587",
+      "capital_ratio_pct": "10.66",
+      "institution_code": "2235"
+    },
+    {
+      "number": "46",
+      "name": "共立信用組合",
+      "head_office": "東京都 大田区",
+      "branches": "16",
+      "deposits_million_yen": "169,687",
+      "loans_million_yen": "80,148",
+      "capital_ratio_pct": "10.34",
+      "institution_code": "2241"
+    },
+    {
+      "number": "47",
+      "name": "七島信用組合",
+      "head_office": "東京都 大島町",
+      "branches": "7",
+      "deposits_million_yen": "121,486",
+      "loans_million_yen": "52,439",
+      "capital_ratio_pct": "12.15",
+      "institution_code": "2243"
+    },
+    {
+      "number": "48",
+      "name": "大東京信用組合",
+      "head_office": "東京都 港区",
+      "branches": "41",
+      "deposits_million_yen": "661,433",
+      "loans_million_yen": "330,025",
+      "capital_ratio_pct": "10.69",
+      "institution_code": "2248"
+    },
+    {
+      "number": "49",
+      "name": "第一勧業信用組合",
+      "head_office": "東京都新宿区",
+      "branches": "27",
+      "deposits_million_yen": "361,131",
+      "loans_million_yen": "294,218",
+      "capital_ratio_pct": "9.13",
+      "institution_code": "2254"
+    },
+    {
+      "number": "50",
+      "name": "警視庁職員信用組合",
+      "head_office": "東京都千代田区",
+      "branches": "7",
+      "deposits_million_yen": "520,131",
+      "loans_million_yen": "364,027",
+      "capital_ratio_pct": "16.08",
+      "institution_code": "2271"
+    },
+    {
+      "number": "51",
+      "name": "東京消防信用組合",
+      "head_office": "東京都千代田区",
+      "branches": "3",
+      "deposits_million_yen": "69,363",
+      "loans_million_yen": "39,471",
+      "capital_ratio_pct": "15.44",
+      "institution_code": "2274"
+    },
+    {
+      "number": "52",
+      "name": "東京都職員信用組合",
+      "head_office": "東京都新宿区",
+      "branches": "1",
+      "deposits_million_yen": "61,171",
+      "loans_million_yen": "42,619",
+      "capital_ratio_pct": "21.37",
+      "institution_code": "2276"
+    },
+    {
+      "number": "53",
+      "name": "ハナ信用組合",
+      "head_office": "東京都 渋谷区",
+      "branches": "17",
+      "deposits_million_yen": "286,170",
+      "loans_million_yen": "248,405",
+      "capital_ratio_pct": "7.92",
+      "institution_code": "2277"
+    },
+    {
+      "number": "54",
+      "name": "朝日新聞信用組合",
+      "head_office": "東京都中央区",
+      "branches": "2",
+      "deposits_million_yen": "41,986",
+      "loans_million_yen": "12,590",
+      "capital_ratio_pct": "13.69",
+      "institution_code": "2580"
+    },
+    {
+      "number": "55",
+      "name": "神奈川県医師信用組合",
+      "head_office": "神奈川県 横浜市 中区",
+      "branches": "4",
+      "deposits_million_yen": "137,395",
+      "loans_million_yen": "73,875",
+      "capital_ratio_pct": "12.27",
+      "institution_code": "2304"
+    },
+    {
+      "number": "56",
+      "name": "神奈川県歯科医師信用組合",
+      "head_office": "神奈川県横浜市中区",
+      "branches": "2",
+      "deposits_million_yen": "45,404",
+      "loans_million_yen": "24,502",
+      "capital_ratio_pct": "6.89",
+      "institution_code": "2305"
+    },
+    {
+      "number": "57",
+      "name": "横浜幸銀信用組合",
+      "head_office": "神奈川県横浜市中区",
+      "branches": "30",
+      "deposits_million_yen": "673,193",
+      "loans_million_yen": "511,546",
+      "capital_ratio_pct": "9.87",
+      "institution_code": "2306"
+    },
+    {
+      "number": "58",
+      "name": "信用組合横浜華銀",
+      "head_office": "神奈川県横浜市中区",
+      "branches": "1",
+      "deposits_million_yen": "13,456",
+      "loans_million_yen": "10,919",
+      "capital_ratio_pct": "41.55",
+      "institution_code": "2307"
+    },
+    {
+      "number": "59",
+      "name": "小田原第一信用組合",
+      "head_office": "神奈川県 小田原市",
+      "branches": "3",
+      "deposits_million_yen": "34,803",
+      "loans_million_yen": "16,818",
+      "capital_ratio_pct": "11.48",
+      "institution_code": "2315"
+    },
+    {
+      "number": "60",
+      "name": "相愛信用組合",
+      "head_office": "神奈川県 愛甲郡 愛川町",
+      "branches": "4",
+      "deposits_million_yen": "41,890",
+      "loans_million_yen": "16,871",
+      "capital_ratio_pct": "9.38",
+      "institution_code": "2318"
+    },
+    {
+      "number": "61",
+      "name": "新潟縣信用組合",
+      "head_office": "新潟県 新潟市 中央区",
+      "branches": "43",
+      "deposits_million_yen": "434,491",
+      "loans_million_yen": "187,865",
+      "capital_ratio_pct": "9.72",
+      "institution_code": "2351"
+    },
+    {
+      "number": "62",
+      "name": "はばたき信用組合",
+      "head_office": "新潟県新潟市 江南区",
+      "branches": "16",
+      "deposits_million_yen": "154,488",
+      "loans_million_yen": "82,648",
+      "capital_ratio_pct": "13.67",
+      "institution_code": "2357"
+    },
+    {
+      "number": "63",
+      "name": "協栄信用組合",
+      "head_office": "新潟県 燕市",
+      "branches": "14",
+      "deposits_million_yen": "175,165",
+      "loans_million_yen": "83,235",
+      "capital_ratio_pct": "12.99",
+      "institution_code": "2360"
+    },
+    {
+      "number": "64",
+      "name": "巻信用組合",
+      "head_office": "新潟県新潟市 西蒲区",
+      "branches": "8",
+      "deposits_million_yen": "65,176",
+      "loans_million_yen": "21,290",
+      "capital_ratio_pct": "16.74",
+      "institution_code": "2362"
+    },
+    {
+      "number": "65",
+      "name": "新潟大栄信用組合",
+      "head_office": "新潟県燕市",
+      "branches": "10",
+      "deposits_million_yen": "57,462",
+      "loans_million_yen": "16,932",
+      "capital_ratio_pct": "28.58",
+      "institution_code": "2363"
+    },
+    {
+      "number": "66",
+      "name": "ゆきぐに信用組合",
+      "head_office": "新潟県 南魚沼市",
+      "branches": "5",
+      "deposits_million_yen": "38,458",
+      "loans_million_yen": "20,555",
+      "capital_ratio_pct": "13.26",
+      "institution_code": "2365"
+    },
+    {
+      "number": "67",
+      "name": "糸魚川信用組合",
+      "head_office": "新潟県 糸魚川市",
+      "branches": "6",
+      "deposits_million_yen": "69,679",
+      "loans_million_yen": "27,271",
+      "capital_ratio_pct": "6.57",
+      "institution_code": "2366"
+    },
+    {
+      "number": "68",
+      "name": "山梨県民信用組合",
+      "head_office": "山梨県 甲府市",
+      "branches": "23",
+      "deposits_million_yen": "366,487",
+      "loans_million_yen": "194,872",
+      "capital_ratio_pct": "8.12",
+      "institution_code": "2377"
+    },
+    {
+      "number": "69",
+      "name": "都留信用組合",
+      "head_office": "山梨県 富士吉田市",
+      "branches": "21",
+      "deposits_million_yen": "337,754",
+      "loans_million_yen": "171,748",
+      "capital_ratio_pct": "9.04",
+      "institution_code": "2378"
+    },
+    {
+      "number": "70",
+      "name": "長野県信用組合",
+      "head_office": "長野県 長野市",
+      "branches": "52",
+      "deposits_million_yen": "999,423",
+      "loans_million_yen": "345,434",
+      "capital_ratio_pct": "14.33",
+      "institution_code": "2390"
+    },
+    {
+      "number": "71",
+      "name": "富山県医師信用組合",
+      "head_office": "富山県 富山市",
+      "branches": "1",
+      "deposits_million_yen": "37,484",
+      "loans_million_yen": "8,138",
+      "capital_ratio_pct": "23.14",
+      "institution_code": "2402"
+    },
+    {
+      "number": "72",
+      "name": "富山県信用組合",
+      "head_office": "富山県富山市",
+      "branches": "10",
+      "deposits_million_yen": "101,924",
+      "loans_million_yen": "52,027",
+      "capital_ratio_pct": "9.91",
+      "institution_code": "2404"
+    },
+    {
+      "number": "73",
+      "name": "金沢中央信用組合",
+      "head_office": "石川県 金沢市",
+      "branches": "3",
+      "deposits_million_yen": "21,750",
+      "loans_million_yen": "10,813",
+      "capital_ratio_pct": "11.44",
+      "institution_code": "2411"
+    },
+    {
+      "number": "74",
+      "name": "石川県医師信用組合",
+      "head_office": "石川県金沢市",
+      "branches": "1",
+      "deposits_million_yen": "41,987",
+      "loans_million_yen": "8,167",
+      "capital_ratio_pct": "18.07",
+      "institution_code": "2417"
+    },
+    {
+      "number": "75",
+      "name": "福泉信用組合",
+      "head_office": "福井県 福井市",
+      "branches": "2",
+      "deposits_million_yen": "93,811",
+      "loans_million_yen": "20,295",
+      "capital_ratio_pct": "16.31",
+      "institution_code": "2430"
+    },
+    {
+      "number": "76",
+      "name": "福井県医師信用組合",
+      "head_office": "福井県福井市",
+      "branches": "1",
+      "deposits_million_yen": "21,485",
+      "loans_million_yen": "3,116",
+      "capital_ratio_pct": "36.38",
+      "institution_code": "2435"
+    },
+    {
+      "number": "77",
+      "name": "静岡県医師信用組合",
+      "head_office": "静岡県 静岡市 葵区",
+      "branches": "1",
+      "deposits_million_yen": "65,997",
+      "loans_million_yen": "23,106",
+      "capital_ratio_pct": "21.52",
+      "institution_code": "2332"
+    },
+    {
+      "number": "78",
+      "name": "丸八信用組合",
+      "head_office": "愛知県 名古屋市 中区",
+      "branches": "1",
+      "deposits_million_yen": "30,913",
+      "loans_million_yen": "6,332",
+      "capital_ratio_pct": "18.31",
+      "institution_code": "2440"
+    },
+    {
+      "number": "79",
+      "name": "信用組合愛知商銀",
+      "head_office": "愛知県名古屋市 中村区",
+      "branches": "8",
+      "deposits_million_yen": "118,726",
+      "loans_million_yen": "91,505",
+      "capital_ratio_pct": "10.23",
+      "institution_code": "2442"
+    },
+    {
+      "number": "80",
+      "name": "愛知県警察信用組合",
+      "head_office": "愛知県名古屋市中区",
+      "branches": "1",
+      "deposits_million_yen": "51,978",
+      "loans_million_yen": "39,290",
+      "capital_ratio_pct": "15.80",
+      "institution_code": "2443"
+    },
+    {
+      "number": "81",
+      "name": "名古屋青果物信用組合",
+      "head_office": "愛知県 西春日井郡 豊山町",
+      "branches": "2",
+      "deposits_million_yen": "8,828",
+      "loans_million_yen": "2,003",
+      "capital_ratio_pct": "10.13",
+      "institution_code": "2444"
+    },
+    {
+      "number": "82",
+      "name": "愛知県医療信用組合",
+      "head_office": "愛知県名古屋市中区",
+      "branches": "1",
+      "deposits_million_yen": "11,541",
+      "loans_million_yen": "1,596",
+      "capital_ratio_pct": "12.56",
+      "institution_code": "2446"
+    },
+    {
+      "number": "83",
+      "name": "愛知県医師信用組合",
+      "head_office": "愛知県名古屋市 港区",
+      "branches": "1",
+      "deposits_million_yen": "86,577",
+      "loans_million_yen": "28,910",
+      "capital_ratio_pct": "21.77",
+      "institution_code": "2447"
+    },
+    {
+      "number": "84",
+      "name": "豊橋商工信用組合",
+      "head_office": "愛知県 豊橋市",
+      "branches": "12",
+      "deposits_million_yen": "154,593",
+      "loans_million_yen": "82,965",
+      "capital_ratio_pct": "9.22",
+      "institution_code": "2448"
+    },
+    {
+      "number": "85",
+      "name": "愛知県中央信用組合",
+      "head_office": "愛知県 碧南市",
+      "branches": "12",
+      "deposits_million_yen": "164,875",
+      "loans_million_yen": "102,815",
+      "capital_ratio_pct": "9.91",
+      "institution_code": "2451"
+    },
+    {
+      "number": "86",
+      "name": "岐阜商工信用組合",
+      "head_office": "岐阜県 岐阜市",
+      "branches": "19",
+      "deposits_million_yen": "252,780",
+      "loans_million_yen": "191,216",
+      "capital_ratio_pct": "12.21",
+      "institution_code": "2470"
+    },
+    {
+      "number": "87",
+      "name": "イオ信用組合",
+      "head_office": "岐阜県岐阜市",
+      "branches": "13",
+      "deposits_million_yen": "126,086",
+      "loans_million_yen": "106,846",
+      "capital_ratio_pct": "5.79",
+      "institution_code": "2471"
+    },
+    {
+      "number": "88",
+      "name": "岐阜県医師信用組合",
+      "head_office": "岐阜県岐阜市",
+      "branches": "1",
+      "deposits_million_yen": "43,076",
+      "loans_million_yen": "4,371",
+      "capital_ratio_pct": "26.87",
+      "institution_code": "2473"
+    },
+    {
+      "number": "89",
+      "name": "飛騨信用組合",
+      "head_office": "岐阜県 高山市",
+      "branches": "16",
+      "deposits_million_yen": "317,016",
+      "loans_million_yen": "114,021",
+      "capital_ratio_pct": "20.36",
+      "institution_code": "2476"
+    },
+    {
+      "number": "90",
+      "name": "益田信用組合",
+      "head_office": "岐阜県 下呂市",
+      "branches": "6",
+      "deposits_million_yen": "67,484",
+      "loans_million_yen": "32,599",
+      "capital_ratio_pct": "12.71",
+      "institution_code": "2481"
+    },
+    {
+      "number": "91",
+      "name": "三重県職員信用組合",
+      "head_office": "三重県 津市",
+      "branches": "1",
+      "deposits_million_yen": "15,311",
+      "loans_million_yen": "5,480",
+      "capital_ratio_pct": "24.62",
+      "institution_code": "2485"
+    },
+    {
+      "number": "92",
+      "name": "滋賀県民信用組合",
+      "head_office": "滋賀県 大津市",
+      "branches": "6",
+      "deposits_million_yen": "30,956",
+      "loans_million_yen": "13,567",
+      "capital_ratio_pct": "32.87",
+      "institution_code": "2504"
+    },
+    {
+      "number": "93",
+      "name": "滋賀県信用組合",
+      "head_office": "滋賀県 甲賀市",
+      "branches": "11",
+      "deposits_million_yen": "137,515",
+      "loans_million_yen": "103,466",
+      "capital_ratio_pct": "12.42",
+      "institution_code": "2505"
+    },
+    {
+      "number": "94",
+      "name": "京滋信用組合",
+      "head_office": "京都府 京都市 右京区",
+      "branches": "5",
+      "deposits_million_yen": "63,820",
+      "loans_million_yen": "49,897",
+      "capital_ratio_pct": "9.31",
+      "institution_code": "2526"
+    },
+    {
+      "number": "95",
+      "name": "大同信用組合",
+      "head_office": "大阪府 大阪市 西区",
+      "branches": "16",
+      "deposits_million_yen": "703,170",
+      "loans_million_yen": "470,762",
+      "capital_ratio_pct": "12.25",
+      "institution_code": "2540"
+    },
+    {
+      "number": "96",
+      "name": "成協信用組合",
+      "head_office": "大阪府 東大阪市",
+      "branches": "15",
+      "deposits_million_yen": "481,551",
+      "loans_million_yen": "402,353",
+      "capital_ratio_pct": "7.45",
+      "institution_code": "2541"
+    },
+    {
+      "number": "97",
+      "name": "大阪協栄信用組合",
+      "head_office": "大阪府大阪市 中央区",
+      "branches": "14",
+      "deposits_million_yen": "858,289",
+      "loans_million_yen": "554,311",
+      "capital_ratio_pct": "13.00",
+      "institution_code": "2543"
+    },
+    {
+      "number": "98",
+      "name": "大阪貯蓄信用組合",
+      "head_office": "大阪府大阪市 淀川区",
+      "branches": "3",
+      "deposits_million_yen": "21,279",
+      "loans_million_yen": "21,220",
+      "capital_ratio_pct": "8.37",
+      "institution_code": "2548"
+    },
+    {
+      "number": "99",
+      "name": "のぞみ信用組合",
+      "head_office": "大阪府大阪市中央区",
+      "branches": "14",
+      "deposits_million_yen": "221,850",
+      "loans_million_yen": "146,780",
+      "capital_ratio_pct": "10.43",
+      "institution_code": "2549"
+    },
+    {
+      "number": "100",
+      "name": "中央信用組合",
+      "head_office": "大阪府大阪市 福島区",
+      "branches": "2",
+      "deposits_million_yen": "8,389",
+      "loans_million_yen": "2,578",
+      "capital_ratio_pct": "14.10",
+      "institution_code": "2556"
+    },
+    {
+      "number": "101",
+      "name": "大阪府医師信用組合",
+      "head_office": "大阪府大阪市 天王寺区",
+      "branches": "2",
+      "deposits_million_yen": "88,202",
+      "loans_million_yen": "56,376",
+      "capital_ratio_pct": "14.22",
+      "institution_code": "2560"
+    },
+    {
+      "number": "102",
+      "name": "大阪府警察信用組合",
+      "head_office": "大阪府大阪市中央区",
+      "branches": "1",
+      "deposits_million_yen": "115,541",
+      "loans_million_yen": "63,767",
+      "capital_ratio_pct": "16.08",
+      "institution_code": "2566"
+    },
+    {
+      "number": "103",
+      "name": "近畿産業信用組合",
+      "head_office": "大阪府大阪市中央区",
+      "branches": "33",
+      "deposits_million_yen": "1,607,946",
+      "loans_million_yen": "1,204,751",
+      "capital_ratio_pct": "11.32",
+      "institution_code": "2567"
+    },
+    {
+      "number": "104",
+      "name": "毎日信用組合",
+      "head_office": "大阪府大阪市 北区",
+      "branches": "3",
+      "deposits_million_yen": "12,489",
+      "loans_million_yen": "2,830",
+      "capital_ratio_pct": "18.40",
+      "institution_code": "2581"
+    },
+    {
+      "number": "105",
+      "name": "ミレ信用組合",
+      "head_office": "大阪府大阪市北区",
+      "branches": "9",
+      "deposits_million_yen": "263,184",
+      "loans_million_yen": "183,734",
+      "capital_ratio_pct": "8.35",
+      "institution_code": "2582"
+    },
+    {
+      "number": "106",
+      "name": "兵庫県警察信用組合",
+      "head_office": "兵庫県 神戸市 中央区",
+      "branches": "1",
+      "deposits_million_yen": "61,260",
+      "loans_million_yen": "33,405",
+      "capital_ratio_pct": "18.79",
+      "institution_code": "2602"
+    },
+    {
+      "number": "107",
+      "name": "兵庫県医療信用組合",
+      "head_office": "兵庫県神戸市中央区",
+      "branches": "4",
+      "deposits_million_yen": "81,841",
+      "loans_million_yen": "38,907",
+      "capital_ratio_pct": "12.03",
+      "institution_code": "2605"
+    },
+    {
+      "number": "108",
+      "name": "兵庫県信用組合",
+      "head_office": "兵庫県神戸市中央区",
+      "branches": "24",
+      "deposits_million_yen": "411,460",
+      "loans_million_yen": "265,248",
+      "capital_ratio_pct": "16.71",
+      "institution_code": "2606"
+    },
+    {
+      "number": "109",
+      "name": "神戸市職員信用組合",
+      "head_office": "兵庫県神戸市中央区",
+      "branches": "1",
+      "deposits_million_yen": "73,535",
+      "loans_million_yen": "10,075",
+      "capital_ratio_pct": "21.61",
+      "institution_code": "2610"
+    },
+    {
+      "number": "110",
+      "name": "淡陽信用組合",
+      "head_office": "兵庫県 洲本市",
+      "branches": "22",
+      "deposits_million_yen": "263,606",
+      "loans_million_yen": "113,853",
+      "capital_ratio_pct": "11.96",
+      "institution_code": "2616"
+    },
+    {
+      "number": "111",
+      "name": "兵庫ひまわり信用組合",
+      "head_office": "兵庫県神戸市 長田区",
+      "branches": "7",
+      "deposits_million_yen": "90,582",
+      "loans_million_yen": "70,071",
+      "capital_ratio_pct": "7.72",
+      "institution_code": "2620"
+    },
+    {
+      "number": "112",
+      "name": "和歌山県医師信用組合",
+      "head_office": "和歌山県 和歌山市",
+      "branches": "1",
+      "deposits_million_yen": "32,434",
+      "loans_million_yen": "7,540",
+      "capital_ratio_pct": "11.97",
+      "institution_code": "2634"
+    },
+    {
+      "number": "113",
+      "name": "島根益田信用組合",
+      "head_office": "島根県 益田市",
+      "branches": "5",
+      "deposits_million_yen": "24,731",
+      "loans_million_yen": "18,474",
+      "capital_ratio_pct": "11.95",
+      "institution_code": "2661"
+    },
+    {
+      "number": "114",
+      "name": "朝銀西信用組合",
+      "head_office": "岡山県 岡山市 北区",
+      "branches": "13",
+      "deposits_million_yen": "188,603",
+      "loans_million_yen": "133,640",
+      "capital_ratio_pct": "7.72",
+      "institution_code": "2672"
+    },
+    {
+      "number": "115",
+      "name": "笠岡信用組合",
+      "head_office": "岡山県 笠岡市",
+      "branches": "17",
+      "deposits_million_yen": "568,373",
+      "loans_million_yen": "327,572",
+      "capital_ratio_pct": "10.99",
+      "institution_code": "2674"
+    },
+    {
+      "number": "116",
+      "name": "広島市信用組合",
+      "head_office": "広島県 広島市 中区",
+      "branches": "35",
+      "deposits_million_yen": "883,915",
+      "loans_million_yen": "804,865",
+      "capital_ratio_pct": "12.02",
+      "institution_code": "2680"
+    },
+    {
+      "number": "117",
+      "name": "広島県信用組合",
+      "head_office": "広島県広島市中区",
+      "branches": "25",
+      "deposits_million_yen": "379,902",
+      "loans_million_yen": "273,709",
+      "capital_ratio_pct": "8.85",
+      "institution_code": "2681"
+    },
+    {
+      "number": "118",
+      "name": "信用組合広島商銀",
+      "head_office": "広島県広島市中区",
+      "branches": "11",
+      "deposits_million_yen": "161,582",
+      "loans_million_yen": "121,074",
+      "capital_ratio_pct": "9.06",
+      "institution_code": "2684"
+    },
+    {
+      "number": "119",
+      "name": "呉市職員信用組合",
+      "head_office": "広島県 呉市",
+      "branches": "1",
+      "deposits_million_yen": "3,816",
+      "loans_million_yen": "363",
+      "capital_ratio_pct": "29.21",
+      "institution_code": "2686"
+    },
+    {
+      "number": "120",
+      "name": "両備信用組合",
+      "head_office": "広島県 府中市",
+      "branches": "14",
+      "deposits_million_yen": "146,494",
+      "loans_million_yen": "94,615",
+      "capital_ratio_pct": "11.74",
+      "institution_code": "2690"
+    },
+    {
+      "number": "121",
+      "name": "備後信用組合",
+      "head_office": "広島県 福山市",
+      "branches": "13",
+      "deposits_million_yen": "67,968",
+      "loans_million_yen": "40,016",
+      "capital_ratio_pct": "21.89",
+      "institution_code": "2696"
+    },
+    {
+      "number": "122",
+      "name": "山口県信用組合",
+      "head_office": "山口県 山陽小野田市",
+      "branches": "4",
+      "deposits_million_yen": "26,767",
+      "loans_million_yen": "20,407",
+      "capital_ratio_pct": "10.31",
+      "institution_code": "2703"
+    },
+    {
+      "number": "123",
+      "name": "香川県信用組合",
+      "head_office": "香川県 高松市",
+      "branches": "17",
+      "deposits_million_yen": "116,360",
+      "loans_million_yen": "83,418",
+      "capital_ratio_pct": "9.09",
+      "institution_code": "2721"
+    },
+    {
+      "number": "124",
+      "name": "土佐信用組合",
+      "head_office": "高知県 土佐市",
+      "branches": "2",
+      "deposits_million_yen": "36,443",
+      "loans_million_yen": "2,479",
+      "capital_ratio_pct": "10.94",
+      "institution_code": "2740"
+    },
+    {
+      "number": "125",
+      "name": "宿毛商銀信用組合",
+      "head_office": "高知県 宿毛市",
+      "branches": "2",
+      "deposits_million_yen": "22,426",
+      "loans_million_yen": "9,476",
+      "capital_ratio_pct": "8.25",
+      "institution_code": "2741"
+    },
+    {
+      "number": "126",
+      "name": "福岡県庁信用組合",
+      "head_office": "福岡県 福岡市 博多区",
+      "branches": "1",
+      "deposits_million_yen": "4,815",
+      "loans_million_yen": "806",
+      "capital_ratio_pct": "13.61",
+      "institution_code": "2751"
+    },
+    {
+      "number": "127",
+      "name": "福岡県医師信用組合",
+      "head_office": "福岡県福岡市博多区",
+      "branches": "1",
+      "deposits_million_yen": "76,935",
+      "loans_million_yen": "20,621",
+      "capital_ratio_pct": "13.47",
+      "institution_code": "2753"
+    },
+    {
+      "number": "128",
+      "name": "福岡県信用組合",
+      "head_office": "福岡県福岡市 中央区",
+      "branches": "39",
+      "deposits_million_yen": "340,333",
+      "loans_million_yen": "271,741",
+      "capital_ratio_pct": "8.87",
+      "institution_code": "2773"
+    },
+    {
+      "number": "129",
+      "name": "佐賀県医師信用組合",
+      "head_office": "佐賀県 佐賀市",
+      "branches": "1",
+      "deposits_million_yen": "36,285",
+      "loans_million_yen": "5,857",
+      "capital_ratio_pct": "14.46",
+      "institution_code": "2802"
+    },
+    {
+      "number": "130",
+      "name": "佐賀東信用組合",
+      "head_office": "佐賀県佐賀市",
+      "branches": "8",
+      "deposits_million_yen": "79,213",
+      "loans_million_yen": "36,778",
+      "capital_ratio_pct": "8.07",
+      "institution_code": "2803"
+    },
+    {
+      "number": "131",
+      "name": "佐賀西信用組合",
+      "head_office": "佐賀県 鹿島市",
+      "branches": "10",
+      "deposits_million_yen": "72,544",
+      "loans_million_yen": "37,196",
+      "capital_ratio_pct": "17.70",
+      "institution_code": "2808"
+    },
+    {
+      "number": "132",
+      "name": "長崎三菱信用組合",
+      "head_office": "長崎県 長崎市",
+      "branches": "7",
+      "deposits_million_yen": "118,035",
+      "loans_million_yen": "65,072",
+      "capital_ratio_pct": "8.70",
+      "institution_code": "2820"
+    },
+    {
+      "number": "133",
+      "name": "長崎県医師信用組合",
+      "head_office": "長崎県長崎市",
+      "branches": "1",
+      "deposits_million_yen": "49,125",
+      "loans_million_yen": "5,648",
+      "capital_ratio_pct": "18.35",
+      "institution_code": "2821"
+    },
+    {
+      "number": "134",
+      "name": "西海みずき信用組合",
+      "head_office": "長崎県 佐世保市",
+      "branches": "6",
+      "deposits_million_yen": "40,383",
+      "loans_million_yen": "36,178",
+      "capital_ratio_pct": "8.61",
+      "institution_code": "2825"
+    },
+    {
+      "number": "135",
+      "name": "福江信用組合",
+      "head_office": "長崎県 五島市",
+      "branches": "2",
+      "deposits_million_yen": "14,487",
+      "loans_million_yen": "9,124",
+      "capital_ratio_pct": "11.98",
+      "institution_code": "2833"
+    },
+    {
+      "number": "136",
+      "name": "熊本県医師信用組合",
+      "head_office": "熊本県 熊本市 中央区",
+      "branches": "1",
+      "deposits_million_yen": "22,168",
+      "loans_million_yen": "4,191",
+      "capital_ratio_pct": "14.82",
+      "institution_code": "2842"
+    },
+    {
+      "number": "137",
+      "name": "熊本県信用組合",
+      "head_office": "熊本県熊本市中央区",
+      "branches": "18",
+      "deposits_million_yen": "107,202",
+      "loans_million_yen": "73,091",
+      "capital_ratio_pct": "9.56",
+      "institution_code": "2845"
+    },
+    {
+      "number": "138",
+      "name": "大分県信用組合",
+      "head_office": "大分県 大分市",
+      "branches": "38",
+      "deposits_million_yen": "512,073",
+      "loans_million_yen": "317,369",
+      "capital_ratio_pct": "9.43",
+      "institution_code": "2870"
+    },
+    {
+      "number": "139",
+      "name": "宮崎県南部信用組合",
+      "head_office": "宮崎県 日南市",
+      "branches": "1",
+      "deposits_million_yen": "8,222",
+      "loans_million_yen": "6,412",
+      "capital_ratio_pct": "7.12",
+      "institution_code": "2884"
+    },
+    {
+      "number": "140",
+      "name": "鹿児島興業信用組合",
+      "head_office": "鹿児島県 鹿児島市",
+      "branches": "25",
+      "deposits_million_yen": "135,706",
+      "loans_million_yen": "94,099",
+      "capital_ratio_pct": "9.93",
+      "institution_code": "2890"
+    },
+    {
+      "number": "141",
+      "name": "鹿児島県医師信用組合",
+      "head_office": "鹿児島県鹿児島市",
+      "branches": "1",
+      "deposits_million_yen": "39,526",
+      "loans_million_yen": "8,721",
+      "capital_ratio_pct": "17.49",
+      "institution_code": "2891"
+    },
+    {
+      "number": "142",
+      "name": "奄美信用組合",
+      "head_office": "鹿児島県 奄美市",
+      "branches": "14",
+      "deposits_million_yen": "85,909",
+      "loans_million_yen": "49,148",
+      "capital_ratio_pct": "9.00",
+      "institution_code": "2895"
+    }
+  ],
+  "meta": {
+    "title": "日本の信用組合一覧 - Free Download",
+    "description": "日本の信用組合の一覧（2026年1月現在）。本店所在地、店舗数、預金・貸出金（2025年3月末）、自己資本比率、金融機関コードを収録。 Contains 142 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の信用組合一覧 | ListBase",
+    "seo_description": "Download 日本の信用組合一覧 — 142 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 142 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
