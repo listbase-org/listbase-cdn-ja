@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-25T02:11:30.643Z",
-  "total_datasets": 704,
-  "total_records": 481442,
+  "generated": "2026-12-28T02:28:08.778Z",
+  "total_datasets": 705,
+  "total_records": 482701,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "economy",
@@ -922,6 +922,30 @@
         "xlsx": {
           "name": "ja-todofuken-symbol_JA.xlsx",
           "size": 9822
+        }
+      }
+    },
+    {
+      "id": "ja-yokai-ichiran",
+      "name": "日本の妖怪一覧",
+      "category": "culture",
+      "record_count": 1259,
+      "columns": [
+        "name",
+        "reading",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 141688,
+      "files": {
+        "csv": {
+          "name": "ja-yokai-ichiran_JA.csv",
+          "size": 64992
+        },
+        "xlsx": {
+          "name": "ja-yokai-ichiran_JA.xlsx",
+          "size": 50655
         }
       }
     },
