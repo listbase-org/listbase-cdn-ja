@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-28T02:28:32.197Z",
-  "total_datasets": 707,
-  "total_records": 482912,
+  "generated": "2026-12-29T02:29:44.203Z",
+  "total_datasets": 708,
+  "total_records": 482961,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "language",
@@ -8443,6 +8443,32 @@
         "xlsx": {
           "name": "ja-ryoseikoku_JA.xlsx",
           "size": 11055
+        }
+      }
+    },
+    {
+      "id": "ja-sanfuranshisuko-heiwa-joyaku-hijun",
+      "name": "サンフランシスコ平和条約の署名国と批准状況",
+      "category": "history",
+      "record_count": 49,
+      "columns": [
+        "country",
+        "ratification_date",
+        "foreign_ministry_notice_date",
+        "notice_number",
+        "us_state_department_circular"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E3%81%A8%E3%81%AE%E5%B9%B3%E5%92%8C%E6%9D%A1%E7%B4%84",
+      "updated": "2026-12",
+      "size": 13771,
+      "files": {
+        "csv": {
+          "name": "ja-sanfuranshisuko-heiwa-joyaku-hijun_JA.csv",
+          "size": 3904
+        },
+        "xlsx": {
+          "name": "ja-sanfuranshisuko-heiwa-joyaku-hijun_JA.xlsx",
+          "size": 8979
         }
       }
     },

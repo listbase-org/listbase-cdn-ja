@@ -1,0 +1,394 @@
+{
+  "id": "ja-sanfuranshisuko-heiwa-joyaku-hijun",
+  "name": "サンフランシスコ平和条約の署名国と批准状況",
+  "title": "サンフランシスコ平和条約の署名国と批准状況",
+  "description": "日本国との平和条約（サンフランシスコ平和条約）の署名国と、各国の批准日および外務省告示の一覧。",
+  "category": "history",
+  "source": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E3%81%A8%E3%81%AE%E5%B9%B3%E5%92%8C%E6%9D%A1%E7%B4%84",
+  "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E3%81%A8%E3%81%AE%E5%B9%B3%E5%92%8C%E6%9D%A1%E7%B4%84",
+  "updated": "2026-12",
+  "record_count": 49,
+  "columns": [
+    {
+      "key": "country",
+      "label": "Country",
+      "type": "string"
+    },
+    {
+      "key": "ratification_date",
+      "label": "Ratification Date",
+      "type": "string"
+    },
+    {
+      "key": "foreign_ministry_notice_date",
+      "label": "Foreign Ministry Notice Date",
+      "type": "string"
+    },
+    {
+      "key": "notice_number",
+      "label": "Notice Number",
+      "type": "string"
+    },
+    {
+      "key": "us_state_department_circular",
+      "label": "Us State Department Circular",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "country": "アルゼンチン",
+      "ratification_date": "1952年4月9日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "オーストラリア（イギリス連邦）",
+      "ratification_date": "1952年4月10日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ベルギー",
+      "ratification_date": "1952年8月22日",
+      "foreign_ministry_notice_date": "1952年10月13日",
+      "notice_number": "第59号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ボリビア",
+      "ratification_date": "1977年8月11日",
+      "foreign_ministry_notice_date": "1980年9月25日",
+      "notice_number": "第330号",
+      "us_state_department_circular": "1980年2月12日"
+    },
+    {
+      "country": "ブラジル",
+      "ratification_date": "1952年5月20日",
+      "foreign_ministry_notice_date": "1952年7月14日",
+      "notice_number": "第28号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "カンボジア（フランス連合）",
+      "ratification_date": "1952年6月2日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "カナダ（イギリス連邦）",
+      "ratification_date": "1952年4月17日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "セイロン（イギリス連邦）",
+      "ratification_date": "1952年4月28日",
+      "foreign_ministry_notice_date": "1952年5月10日",
+      "notice_number": "第14号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "チリ",
+      "ratification_date": "1954年4月28日",
+      "foreign_ministry_notice_date": "1954年6月7日",
+      "notice_number": "第61号",
+      "us_state_department_circular": "1954年5月7日"
+    },
+    {
+      "country": "コロンビア ※",
+      "ratification_date": "",
+      "foreign_ministry_notice_date": "",
+      "notice_number": "",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "コスタリカ",
+      "ratification_date": "1952年9月17日",
+      "foreign_ministry_notice_date": "1952年10月27日",
+      "notice_number": "第64号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "キューバ",
+      "ratification_date": "1952年8月12日",
+      "foreign_ministry_notice_date": "1952年10月13日",
+      "notice_number": "第59号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ドミニカ共和国",
+      "ratification_date": "1952年6月6日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "エクアドル",
+      "ratification_date": "1955年12月20日",
+      "foreign_ministry_notice_date": "1956年2月11日",
+      "notice_number": "第18号",
+      "us_state_department_circular": "1956年1月16日"
+    },
+    {
+      "country": "エジプト王国王国",
+      "ratification_date": "1952年12月30日",
+      "foreign_ministry_notice_date": "1953年3月7日",
+      "notice_number": "第11号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "エルサルバドル",
+      "ratification_date": "1952年5月6日",
+      "foreign_ministry_notice_date": "1952年7月23日",
+      "notice_number": "第31号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "エチオピア帝国",
+      "ratification_date": "1952年6月12日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "フランス（第四共和政）",
+      "ratification_date": "1952年4月18日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ギリシャ王国",
+      "ratification_date": "1953年5月19日",
+      "foreign_ministry_notice_date": "1953年7月6日",
+      "notice_number": "第54号",
+      "us_state_department_circular": "1953年6月4日"
+    },
+    {
+      "country": "グアテマラ",
+      "ratification_date": "1954年9月20日",
+      "foreign_ministry_notice_date": "1954年11月6日",
+      "notice_number": "第131号",
+      "us_state_department_circular": "1954年10月11日"
+    },
+    {
+      "country": "ハイチ",
+      "ratification_date": "1953年5月1日",
+      "foreign_ministry_notice_date": "1953年7月6日",
+      "notice_number": "第54号",
+      "us_state_department_circular": "1953年6月4日"
+    },
+    {
+      "country": "ホンジュラス",
+      "ratification_date": "1953年9月4日",
+      "foreign_ministry_notice_date": "1953年11月24日",
+      "notice_number": "第130号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "インドネシア ※",
+      "ratification_date": "",
+      "foreign_ministry_notice_date": "",
+      "notice_number": "",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "イラン帝国",
+      "ratification_date": "1956年8月29日",
+      "foreign_ministry_notice_date": "1956年9月17日",
+      "notice_number": "第103号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "イラク王国王国",
+      "ratification_date": "1955年8月18日",
+      "foreign_ministry_notice_date": "1955年9月16日",
+      "notice_number": "第105号",
+      "us_state_department_circular": "1955年8月23日"
+    },
+    {
+      "country": "ラオス王国（フランス連合）",
+      "ratification_date": "1952年6月20日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "レバノン",
+      "ratification_date": "1954年1月7日",
+      "foreign_ministry_notice_date": "1954年2月22日",
+      "notice_number": "第23号",
+      "us_state_department_circular": "1954年4月5日"
+    },
+    {
+      "country": "リベリア",
+      "ratification_date": "1952年12月29日",
+      "foreign_ministry_notice_date": "1953年3月7日",
+      "notice_number": "第11号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ルクセンブルク大公国 ※",
+      "ratification_date": "",
+      "foreign_ministry_notice_date": "",
+      "notice_number": "",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "メキシコ",
+      "ratification_date": "1952年3月3日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "オランダ",
+      "ratification_date": "1952年6月17日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ニュージーランド（イギリス連邦）",
+      "ratification_date": "1952年4月10日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ニカラグア",
+      "ratification_date": "1952年11月4日",
+      "foreign_ministry_notice_date": "1952年12月13日",
+      "notice_number": "第77号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ノルウェー",
+      "ratification_date": "1952年6月19日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "パキスタン（イギリス連邦）",
+      "ratification_date": "1952年4月17日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "パナマ",
+      "ratification_date": "1953年4月10日",
+      "foreign_ministry_notice_date": "1953年5月21日",
+      "notice_number": "第34号",
+      "us_state_department_circular": "1953年4月29日"
+    },
+    {
+      "country": "パラグアイ",
+      "ratification_date": "1953年1月15日",
+      "foreign_ministry_notice_date": "1953年3月7日",
+      "notice_number": "第11号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ペルー",
+      "ratification_date": "1952年6月17日",
+      "foreign_ministry_notice_date": "1952年7月14日",
+      "notice_number": "第29号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "フィリピン",
+      "ratification_date": "1956年7月23日",
+      "foreign_ministry_notice_date": "1956年7月25日",
+      "notice_number": "第79号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "サウジアラビア",
+      "ratification_date": "1954年3月13日",
+      "foreign_ministry_notice_date": "1954年4月24日",
+      "notice_number": "第42号",
+      "us_state_department_circular": "1954年4月5日"
+    },
+    {
+      "country": "シリア",
+      "ratification_date": "1952年12月29日",
+      "foreign_ministry_notice_date": "1953年3月7日",
+      "notice_number": "第11号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "トルコ",
+      "ratification_date": "1952年7月24日",
+      "foreign_ministry_notice_date": "1952年9月10日",
+      "notice_number": "第48号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "南アフリカ連邦（イギリス連邦王国）",
+      "ratification_date": "1952年9月10日",
+      "foreign_ministry_notice_date": "1952年10月13日",
+      "notice_number": "第59号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "グレートブリテン及び北アイルランド連合王国（イギリス、英国）",
+      "ratification_date": "1952年1月3日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "アメリカ合衆国（米国）",
+      "ratification_date": "1952年4月28日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ウルグアイ",
+      "ratification_date": "1952年12月2日",
+      "foreign_ministry_notice_date": "1952年12月22日",
+      "notice_number": "第79号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ベネズエラ",
+      "ratification_date": "1952年6月20日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "ベトナム国",
+      "ratification_date": "1952年6月18日",
+      "foreign_ministry_notice_date": "1952年8月26日",
+      "notice_number": "第41号",
+      "us_state_department_circular": ""
+    },
+    {
+      "country": "日本",
+      "ratification_date": "1951年11月28日",
+      "foreign_ministry_notice_date": "1952年4月28日",
+      "notice_number": "第10号",
+      "us_state_department_circular": ""
+    }
+  ],
+  "meta": {
+    "title": "サンフランシスコ平和条約の署名国と批准状況 - Free Download",
+    "description": "日本国との平和条約（サンフランシスコ平和条約）の署名国と、各国の批准日および外務省告示の一覧。 Contains 49 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "サンフランシスコ平和条約の署名国と批准状況 | ListBase",
+    "seo_description": "Download サンフランシスコ平和条約の署名国と批准状況 — 49 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 49 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9B%BD%E3%81%A8%E3%81%AE%E5%B9%B3%E5%92%8C%E6%9D%A1%E7%B4%84"
+    ]
+  }
+}
