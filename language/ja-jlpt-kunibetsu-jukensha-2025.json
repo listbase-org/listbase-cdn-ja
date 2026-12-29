@@ -1,0 +1,135 @@
+{
+  "id": "ja-jlpt-kunibetsu-jukensha-2025",
+  "name": "日本語能力試験 国・地域別受験者数（2025年）",
+  "title": "日本語能力試験 国・地域別受験者数（2025年）",
+  "description": "2025年の日本語能力試験における国・地域別の海外受験者数と日本国内の受験者数（7月、12月、合計）。",
+  "category": "language",
+  "source": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%83%BD%E5%8A%9B%E8%A9%A6%E9%A8%93",
+  "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%83%BD%E5%8A%9B%E8%A9%A6%E9%A8%93",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "country_region",
+      "label": "Country Region",
+      "type": "string"
+    },
+    {
+      "key": "july",
+      "label": "July",
+      "type": "string"
+    },
+    {
+      "key": "december",
+      "label": "December",
+      "type": "string"
+    },
+    {
+      "key": "total",
+      "label": "Total",
+      "type": "string"
+    },
+    {
+      "key": "share",
+      "label": "Share",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "country_region": "中国",
+      "july": "145,384",
+      "december": "145,966",
+      "total": "291,350",
+      "share": "31.7%"
+    },
+    {
+      "country_region": "ミャンマー",
+      "july": "76,960",
+      "december": "69,246",
+      "total": "146,206",
+      "share": "15.9%"
+    },
+    {
+      "country_region": "韓国",
+      "july": "58,252",
+      "december": "59,990",
+      "total": "118,242",
+      "share": "12.9%"
+    },
+    {
+      "country_region": "台湾",
+      "july": "27,010",
+      "december": "36,700",
+      "total": "63,710",
+      "share": "6.9%"
+    },
+    {
+      "country_region": "ベトナム",
+      "july": "30,175",
+      "december": "30,040",
+      "total": "60,215",
+      "share": "6.6%"
+    },
+    {
+      "country_region": "インドネシア",
+      "july": "22,645",
+      "december": "26,490",
+      "total": "49,135",
+      "share": "5.3%"
+    },
+    {
+      "country_region": "インド",
+      "july": "17,918",
+      "december": "16,677",
+      "total": "34,595",
+      "share": "3.8%"
+    },
+    {
+      "country_region": "タイ",
+      "july": "13,528",
+      "december": "16,302",
+      "total": "29,830",
+      "share": "3.2%"
+    },
+    {
+      "country_region": "バングラデシュ",
+      "july": "12,419",
+      "december": "15,123",
+      "total": "27,542",
+      "share": "3.0%"
+    },
+    {
+      "country_region": "スリランカ",
+      "july": "8,215",
+      "december": "7,851",
+      "total": "16,166",
+      "share": "1.7%"
+    },
+    {
+      "country_region": "その他",
+      "july": "31,957",
+      "december": "49,871",
+      "total": "81,828",
+      "share": "8.9%"
+    },
+    {
+      "country_region": "日本国内",
+      "july": "324,766",
+      "december": "402,228",
+      "total": "726,994",
+      "share": "-"
+    }
+  ],
+  "meta": {
+    "title": "日本語能力試験 国・地域別受験者数（2025年） - Free Download",
+    "description": "2025年の日本語能力試験における国・地域別の海外受験者数と日本国内の受験者数（7月、12月、合計）。 Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本語能力試験 国・地域別受験者数（2025年） | ListBase",
+    "seo_description": "Download 日本語能力試験 国・地域別受験者数（2025年） — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%83%BD%E5%8A%9B%E8%A9%A6%E9%A8%93"
+    ]
+  }
+}

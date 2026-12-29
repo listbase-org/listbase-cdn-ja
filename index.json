@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-29T02:29:44.203Z",
-  "total_datasets": 708,
-  "total_records": 482961,
+  "generated": "2026-12-29T02:29:57.255Z",
+  "total_datasets": 709,
+  "total_records": 482973,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -8683,6 +8683,32 @@
         "xlsx": {
           "name": "ja-jinmeiyo-kanji_JA.xlsx",
           "size": 33455
+        }
+      }
+    },
+    {
+      "id": "ja-jlpt-kunibetsu-jukensha-2025",
+      "name": "日本語能力試験 国・地域別受験者数（2025年）",
+      "category": "language",
+      "record_count": 12,
+      "columns": [
+        "country_region",
+        "july",
+        "december",
+        "total",
+        "share"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%83%BD%E5%8A%9B%E8%A9%A6%E9%A8%93",
+      "updated": "2026-12",
+      "size": 3776,
+      "files": {
+        "csv": {
+          "name": "ja-jlpt-kunibetsu-jukensha-2025_JA.csv",
+          "size": 638
+        },
+        "xlsx": {
+          "name": "ja-jlpt-kunibetsu-jukensha-2025_JA.xlsx",
+          "size": 7371
         }
       }
     },
