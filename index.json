@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-29T02:29:57.255Z",
-  "total_datasets": 709,
-  "total_records": 482973,
+  "generated": "2026-12-29T02:30:07.883Z",
+  "total_datasets": 710,
+  "total_records": 483083,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -18143,6 +18143,35 @@
         "xlsx": {
           "name": "ja-yokozuna-ichiran_JA.xlsx",
           "size": 13938
+        }
+      }
+    },
+    {
+      "id": "ja-zenkoku-koko-rugby-rekidai-yusho",
+      "name": "全国高等学校ラグビーフットボール大会 歴代優勝校",
+      "category": "sports",
+      "record_count": 110,
+      "columns": [
+        "edition",
+        "year",
+        "winner",
+        "winner_prefecture",
+        "score",
+        "runner_up",
+        "runner_up_prefecture",
+        "venue"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC%E3%83%95%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E5%A4%A7%E4%BC%9A",
+      "updated": "2026-12",
+      "size": 32638,
+      "files": {
+        "csv": {
+          "name": "ja-zenkoku-koko-rugby-rekidai-yusho_JA.csv",
+          "size": 11133
+        },
+        "xlsx": {
+          "name": "ja-zenkoku-koko-rugby-rekidai-yusho_JA.xlsx",
+          "size": 12746
         }
       }
     },

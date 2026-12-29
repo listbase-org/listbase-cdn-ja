@@ -1,0 +1,1166 @@
+{
+  "id": "ja-zenkoku-koko-rugby-rekidai-yusho",
+  "name": "全国高等学校ラグビーフットボール大会 歴代優勝校",
+  "title": "全国高等学校ラグビーフットボール大会 歴代優勝校",
+  "description": "全国高等学校ラグビーフットボール大会の歴代優勝校、準優勝校、決勝スコアと開催会場の一覧。",
+  "category": "sports",
+  "source": "https://ja.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC%E3%83%95%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E5%A4%A7%E4%BC%9A",
+  "source_url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC%E3%83%95%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E5%A4%A7%E4%BC%9A",
+  "updated": "2026-12",
+  "record_count": 110,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "number"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "winner_prefecture",
+      "label": "Winner Prefecture",
+      "type": "string"
+    },
+    {
+      "key": "score",
+      "label": "Score",
+      "type": "string"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    },
+    {
+      "key": "runner_up_prefecture",
+      "label": "Runner Up Prefecture",
+      "type": "string"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "1",
+      "year": "1917年",
+      "winner": "全同志社(1)",
+      "winner_prefecture": "京都",
+      "score": "31－0",
+      "runner_up": "京都一商",
+      "runner_up_prefecture": "京都",
+      "venue": "豊中グラウンド"
+    },
+    {
+      "edition": "2",
+      "year": "1918年",
+      "winner": "三高",
+      "winner_prefecture": "京都",
+      "score": "24－0",
+      "runner_up": "同志社中",
+      "runner_up_prefecture": "京都",
+      "venue": "豊中グラウンド"
+    },
+    {
+      "edition": "3",
+      "year": "1919年",
+      "winner": "同志社中(1)",
+      "winner_prefecture": "京都",
+      "score": "3－0",
+      "runner_up": "京都一商",
+      "runner_up_prefecture": "京都",
+      "venue": "豊中グラウンド"
+    },
+    {
+      "edition": "4",
+      "year": "1920年",
+      "winner": "同志社中(2)",
+      "winner_prefecture": "京都",
+      "score": "6－0",
+      "runner_up": "京都一商",
+      "runner_up_prefecture": "京都",
+      "venue": "豊中グラウンド"
+    },
+    {
+      "edition": "5",
+      "year": "1921年",
+      "winner": "同志社中(3)",
+      "winner_prefecture": "京都",
+      "score": "6－0",
+      "runner_up": "京都一商",
+      "runner_up_prefecture": "京都",
+      "venue": "豊中グラウンド"
+    },
+    {
+      "edition": "6",
+      "year": "1922年",
+      "winner": "同志社中(4)",
+      "winner_prefecture": "京都",
+      "score": "14－0",
+      "runner_up": "立命館中",
+      "runner_up_prefecture": "京都",
+      "venue": "宝塚グラウンド"
+    },
+    {
+      "edition": "7",
+      "year": "1923年",
+      "winner": "同志社中(5)",
+      "winner_prefecture": "京都",
+      "score": "6－0",
+      "runner_up": "京都一商",
+      "runner_up_prefecture": "京都",
+      "venue": "宝塚グラウンド"
+    },
+    {
+      "edition": "8",
+      "year": "1924年",
+      "winner": "京都一商",
+      "winner_prefecture": "京都",
+      "score": "12－0",
+      "runner_up": "天王寺中",
+      "runner_up_prefecture": "大阪",
+      "venue": "甲子園大運動場"
+    },
+    {
+      "edition": "9",
+      "year": "1925年",
+      "winner": "同志社中(6)",
+      "winner_prefecture": "京都",
+      "score": "6－3",
+      "runner_up": "南満工",
+      "runner_up_prefecture": "満州",
+      "venue": "甲子園大運動場"
+    },
+    {
+      "edition": "10",
+      "year": "1927年",
+      "winner": "同志社中(7)",
+      "winner_prefecture": "京都",
+      "score": "11－0",
+      "runner_up": "天王寺中",
+      "runner_up_prefecture": "大阪",
+      "venue": "甲子園大運動場"
+    },
+    {
+      "edition": "11",
+      "year": "1928年",
+      "winner": "同志社中(8)",
+      "winner_prefecture": "京都",
+      "score": "41－0",
+      "runner_up": "早稲田実",
+      "runner_up_prefecture": "東京",
+      "venue": "甲子園大運動場"
+    },
+    {
+      "edition": "12",
+      "year": "1929年",
+      "winner": "慶應義塾普通部(1)",
+      "winner_prefecture": "東京",
+      "score": "8－6",
+      "runner_up": "同志社中",
+      "runner_up_prefecture": "京都",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "13",
+      "year": "1930年",
+      "winner": "京城師範(1)",
+      "winner_prefecture": "朝鮮",
+      "score": "34－3",
+      "runner_up": "天理中",
+      "runner_up_prefecture": "奈良",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "14",
+      "year": "1931年",
+      "winner": "京城師範(2)",
+      "winner_prefecture": "朝鮮",
+      "score": "30－5",
+      "runner_up": "同志社中",
+      "runner_up_prefecture": "京都",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "15",
+      "year": "1932年",
+      "winner": "京城師範(3)",
+      "winner_prefecture": "朝鮮",
+      "score": "32－5",
+      "runner_up": "天理中",
+      "runner_up_prefecture": "奈良",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "16",
+      "year": "1933年",
+      "winner": "秋田工(1)",
+      "winner_prefecture": "秋田",
+      "score": "8－5",
+      "runner_up": "京城師範",
+      "runner_up_prefecture": "朝鮮",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "17",
+      "year": "1934年",
+      "winner": "鞍山中",
+      "winner_prefecture": "満州",
+      "score": "3－3",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "17",
+      "year": "1934年",
+      "winner": "台北一中",
+      "winner_prefecture": "台湾",
+      "score": "3－3",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "18",
+      "year": "1935年",
+      "winner": "天理中(1)",
+      "winner_prefecture": "奈良",
+      "score": "14－5",
+      "runner_up": "神戸一中",
+      "runner_up_prefecture": "兵庫",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "19",
+      "year": "1936年",
+      "winner": "培材高普",
+      "winner_prefecture": "朝鮮",
+      "score": "9－8",
+      "runner_up": "台北一中",
+      "runner_up_prefecture": "台湾",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "20",
+      "year": "1937年",
+      "winner": "秋田工(2)",
+      "winner_prefecture": "秋田",
+      "score": "3－0",
+      "runner_up": "養正普",
+      "runner_up_prefecture": "朝鮮",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "21",
+      "year": "1938年",
+      "winner": "撫順中(1)",
+      "winner_prefecture": "満州",
+      "score": "14－11",
+      "runner_up": "秋田工",
+      "runner_up_prefecture": "秋田",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "22",
+      "year": "1939年",
+      "winner": "撫順中(2)",
+      "winner_prefecture": "満州",
+      "score": "11－3",
+      "runner_up": "秋田工",
+      "runner_up_prefecture": "秋田",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "23",
+      "year": "1940年",
+      "winner": "台北一中",
+      "winner_prefecture": "台湾",
+      "score": "3－0",
+      "runner_up": "福岡中",
+      "runner_up_prefecture": "福岡",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "24",
+      "year": "1941年; 関西大会",
+      "winner": "北野中",
+      "winner_prefecture": "大阪",
+      "score": "12－3",
+      "runner_up": "天王寺中",
+      "runner_up_prefecture": "大阪",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "24",
+      "year": "1941年; 九州大会",
+      "winner": "福岡中(1)",
+      "winner_prefecture": "福岡",
+      "score": "9－8",
+      "runner_up": "鞍山中",
+      "runner_up_prefecture": "朝鮮",
+      "venue": "春日原球場"
+    },
+    {
+      "edition": "25",
+      "year": "1942年",
+      "winner": "天王寺中(1)",
+      "winner_prefecture": "大阪",
+      "score": "6－0",
+      "runner_up": "福岡中",
+      "runner_up_prefecture": "福岡",
+      "venue": "甲子園南運動場"
+    },
+    {
+      "edition": "26",
+      "year": "1946年",
+      "winner": "福岡中(2)",
+      "winner_prefecture": "福岡",
+      "score": "6－0",
+      "runner_up": "神戸二中",
+      "runner_up_prefecture": "兵庫",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "27",
+      "year": "1947年",
+      "winner": "秋田工(3)",
+      "winner_prefecture": "秋田",
+      "score": "6－6",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "27",
+      "year": "1947年",
+      "winner": "函館市中",
+      "winner_prefecture": "北海道",
+      "score": "6－6",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "28",
+      "year": "1948年",
+      "winner": "秋田工(4)",
+      "winner_prefecture": "秋田",
+      "score": "13－3",
+      "runner_up": "四条畷",
+      "runner_up_prefecture": "大阪",
+      "venue": "東京ラグビー場"
+    },
+    {
+      "edition": "29",
+      "year": "1949年",
+      "winner": "秋田工(5)",
+      "winner_prefecture": "秋田",
+      "score": "14－3",
+      "runner_up": "福岡",
+      "runner_up_prefecture": "福岡",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "30",
+      "year": "1950年",
+      "winner": "天王寺(2)",
+      "winner_prefecture": "大阪",
+      "score": "8－0",
+      "runner_up": "秋田工",
+      "runner_up_prefecture": "秋田",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "31",
+      "year": "1951年",
+      "winner": "秋田工(6)",
+      "winner_prefecture": "秋田",
+      "score": "13－3",
+      "runner_up": "北見北斗",
+      "runner_up_prefecture": "北海道",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "32",
+      "year": "1952年",
+      "winner": "秋田工(7)",
+      "winner_prefecture": "秋田",
+      "score": "8－0",
+      "runner_up": "北見北斗",
+      "runner_up_prefecture": "北海道",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "33",
+      "year": "1953年",
+      "winner": "福岡(3)",
+      "winner_prefecture": "福岡",
+      "score": "5－0",
+      "runner_up": "保善",
+      "runner_up_prefecture": "東京",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "34",
+      "year": "1954年",
+      "winner": "慶應義塾(2)",
+      "winner_prefecture": "神奈川",
+      "score": "6－5",
+      "runner_up": "秋田工",
+      "runner_up_prefecture": "秋田",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "35",
+      "year": "1955年",
+      "winner": "秋田工(8)",
+      "winner_prefecture": "秋田",
+      "score": "14－0",
+      "runner_up": "保善",
+      "runner_up_prefecture": "東京",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "36",
+      "year": "1956年",
+      "winner": "秋田工(9)",
+      "winner_prefecture": "秋田",
+      "score": "14－3",
+      "runner_up": "盛岡工",
+      "runner_up_prefecture": "岩手",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "37",
+      "year": "1957年",
+      "winner": "保善(1)",
+      "winner_prefecture": "東京",
+      "score": "14－3",
+      "runner_up": "日大二",
+      "runner_up_prefecture": "東京",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "38",
+      "year": "1958年",
+      "winner": "秋田工(10)",
+      "winner_prefecture": "秋田",
+      "score": "6－0",
+      "runner_up": "盛岡工",
+      "runner_up_prefecture": "岩手",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "39",
+      "year": "1959年",
+      "winner": "保善(2)",
+      "winner_prefecture": "東京",
+      "score": "9－0",
+      "runner_up": "北見北斗",
+      "runner_up_prefecture": "北海道",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "40",
+      "year": "1960年",
+      "winner": "秋田工(11)",
+      "winner_prefecture": "秋田",
+      "score": "13－6",
+      "runner_up": "保善",
+      "runner_up_prefecture": "東京",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "41",
+      "year": "1961年",
+      "winner": "保善(3)",
+      "winner_prefecture": "東京",
+      "score": "9－5",
+      "runner_up": "京王",
+      "runner_up_prefecture": "東京",
+      "venue": "西宮球技場"
+    },
+    {
+      "edition": "42",
+      "year": "1962年",
+      "winner": "天理(2)",
+      "winner_prefecture": "奈良",
+      "score": "8－3",
+      "runner_up": "北見北斗",
+      "runner_up_prefecture": "北海道",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "43",
+      "year": "1963年",
+      "winner": "保善(4)",
+      "winner_prefecture": "東京",
+      "score": "6－3",
+      "runner_up": "京王",
+      "runner_up_prefecture": "東京",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "44",
+      "year": "1964年",
+      "winner": "秋田工(12)",
+      "winner_prefecture": "秋田",
+      "score": "6－3",
+      "runner_up": "天理",
+      "runner_up_prefecture": "奈良",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "45",
+      "year": "1965年",
+      "winner": "盛岡工(1)",
+      "winner_prefecture": "岩手",
+      "score": "6－5",
+      "runner_up": "天理",
+      "runner_up_prefecture": "奈良",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "46",
+      "year": "1966年",
+      "winner": "天理(3)",
+      "winner_prefecture": "奈良",
+      "score": "14－10",
+      "runner_up": "京王",
+      "runner_up_prefecture": "東京",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "47",
+      "year": "1967年",
+      "winner": "福岡電波",
+      "winner_prefecture": "福岡",
+      "score": "11－5",
+      "runner_up": "目黒",
+      "runner_up_prefecture": "東京",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "48",
+      "year": "1968年",
+      "winner": "秋田工(13)",
+      "winner_prefecture": "秋田",
+      "score": "26－6",
+      "runner_up": "目黒",
+      "runner_up_prefecture": "東京",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "49",
+      "year": "1969年",
+      "winner": "目黒(1)",
+      "winner_prefecture": "東京",
+      "score": "20－16",
+      "runner_up": "諫早農",
+      "runner_up_prefecture": "長崎",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "50",
+      "year": "1970年",
+      "winner": "盛岡工(2)",
+      "winner_prefecture": "岩手",
+      "score": "20－9",
+      "runner_up": "天理",
+      "runner_up_prefecture": "奈良",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "51",
+      "year": "1971年",
+      "winner": "天理(4)",
+      "winner_prefecture": "奈良",
+      "score": "17－13",
+      "runner_up": "目黒",
+      "runner_up_prefecture": "東京",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "52",
+      "year": "1972年",
+      "winner": "目黒(2)",
+      "winner_prefecture": "東京",
+      "score": "27－0",
+      "runner_up": "花園",
+      "runner_up_prefecture": "京都",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "53",
+      "year": "1973年",
+      "winner": "目黒(3)",
+      "winner_prefecture": "東京",
+      "score": "19－8",
+      "runner_up": "大分舞鶴",
+      "runner_up_prefecture": "大分",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "54",
+      "year": "1974年",
+      "winner": "大分舞鶴",
+      "winner_prefecture": "大分",
+      "score": "14－8",
+      "runner_up": "花園",
+      "runner_up_prefecture": "京都",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "55",
+      "year": "1975年",
+      "winner": "國學院久我山(1)",
+      "winner_prefecture": "東京",
+      "score": "25－9",
+      "runner_up": "目黒",
+      "runner_up_prefecture": "東京",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "56",
+      "year": "1976年",
+      "winner": "目黒(4)",
+      "winner_prefecture": "東京",
+      "score": "29－9",
+      "runner_up": "花園",
+      "runner_up_prefecture": "京都",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "57",
+      "year": "1977年",
+      "winner": "大阪工大高(1)",
+      "winner_prefecture": "大阪",
+      "score": "20－12",
+      "runner_up": "秋田工",
+      "runner_up_prefecture": "秋田",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "58",
+      "year": "1978年",
+      "winner": "國學院久我山(2)",
+      "winner_prefecture": "東京",
+      "score": "40－6",
+      "runner_up": "黒沢尻工",
+      "runner_up_prefecture": "岩手",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "59",
+      "year": "1979年",
+      "winner": "目黒(5)",
+      "winner_prefecture": "東京",
+      "score": "16－14",
+      "runner_up": "國學院久我山",
+      "runner_up_prefecture": "東京",
+      "venue": "花園ラグビー場"
+    },
+    {
+      "edition": "60",
+      "year": "1980年",
+      "winner": "伏見工(1)",
+      "winner_prefecture": "京都",
+      "score": "7－3",
+      "runner_up": "大阪工大高",
+      "runner_up_prefecture": "大阪",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "61",
+      "year": "1981年",
+      "winner": "大阪工大高(2)",
+      "winner_prefecture": "大阪",
+      "score": "13－4",
+      "runner_up": "秋田工",
+      "runner_up_prefecture": "秋田",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "62",
+      "year": "1982年",
+      "winner": "國學院久我山(3)",
+      "winner_prefecture": "東京",
+      "score": "31－0",
+      "runner_up": "目黒",
+      "runner_up_prefecture": "東京",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "63",
+      "year": "1983年",
+      "winner": "天理(5)",
+      "winner_prefecture": "奈良",
+      "score": "18－16",
+      "runner_up": "大分舞鶴",
+      "runner_up_prefecture": "大分",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "64",
+      "year": "1984年",
+      "winner": "秋田工(14)",
+      "winner_prefecture": "秋田",
+      "score": "9－4",
+      "runner_up": "相模台工",
+      "runner_up_prefecture": "神奈川",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "65",
+      "year": "1985年",
+      "winner": "大東大一",
+      "winner_prefecture": "東京",
+      "score": "8－0",
+      "runner_up": "本郷",
+      "runner_up_prefecture": "東京",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "66",
+      "year": "1986年",
+      "winner": "國學院久我山(4)",
+      "winner_prefecture": "東京",
+      "score": "22－6",
+      "runner_up": "熊谷工",
+      "runner_up_prefecture": "埼玉",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "67",
+      "year": "1987年",
+      "winner": "秋田工(15)",
+      "winner_prefecture": "秋田",
+      "score": "9－4",
+      "runner_up": "相模台工",
+      "runner_up_prefecture": "神奈川",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "68",
+      "year": "1988年",
+      "winner": "茗溪学園",
+      "winner_prefecture": "茨城",
+      "score": "中止",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "68",
+      "year": "1988年",
+      "winner": "大阪工大高(3)",
+      "winner_prefecture": "大阪",
+      "score": "中止",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "69",
+      "year": "1989年",
+      "winner": "天理(6)",
+      "winner_prefecture": "奈良",
+      "score": "14－4",
+      "runner_up": "啓光学園",
+      "runner_up_prefecture": "大阪",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "70",
+      "year": "1990年",
+      "winner": "熊谷工",
+      "winner_prefecture": "埼玉",
+      "score": "19－9",
+      "runner_up": "天理",
+      "runner_up_prefecture": "奈良",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "71",
+      "year": "1991年",
+      "winner": "啓光学園(1)",
+      "winner_prefecture": "大阪",
+      "score": "28－8",
+      "runner_up": "國學院久我山",
+      "runner_up_prefecture": "東京",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "72",
+      "year": "1992年",
+      "winner": "伏見工(2)",
+      "winner_prefecture": "京都",
+      "score": "15－10",
+      "runner_up": "啓光学園",
+      "runner_up_prefecture": "大阪",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "73",
+      "year": "1993年",
+      "winner": "相模台工(1)",
+      "winner_prefecture": "神奈川",
+      "score": "19－6",
+      "runner_up": "東農大二",
+      "runner_up_prefecture": "群馬",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "74",
+      "year": "1994年",
+      "winner": "相模台工(2)",
+      "winner_prefecture": "神奈川",
+      "score": "27－12",
+      "runner_up": "長崎北陽台",
+      "runner_up_prefecture": "長崎",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "75",
+      "year": "1995年",
+      "winner": "大阪工大高(4)",
+      "winner_prefecture": "大阪",
+      "score": "50－10",
+      "runner_up": "秋田工",
+      "runner_up_prefecture": "秋田",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "76",
+      "year": "1996年",
+      "winner": "西陵商",
+      "winner_prefecture": "愛知",
+      "score": "26－25",
+      "runner_up": "啓光学園",
+      "runner_up_prefecture": "大阪",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "77",
+      "year": "1997年",
+      "winner": "國學院久我山(5)",
+      "winner_prefecture": "東京",
+      "score": "33－29",
+      "runner_up": "伏見工",
+      "runner_up_prefecture": "京都",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "78",
+      "year": "1998年",
+      "winner": "啓光学園(2)",
+      "winner_prefecture": "大阪",
+      "score": "15－12",
+      "runner_up": "大阪工大高",
+      "runner_up_prefecture": "大阪",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "79",
+      "year": "1999年",
+      "winner": "東海大仰星(1)",
+      "winner_prefecture": "大阪",
+      "score": "31－7",
+      "runner_up": "埼工大深谷",
+      "runner_up_prefecture": "埼玉",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "80",
+      "year": "2000年",
+      "winner": "伏見工(3)",
+      "winner_prefecture": "京都",
+      "score": "21－3",
+      "runner_up": "佐賀工",
+      "runner_up_prefecture": "佐賀",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "81",
+      "year": "2001年",
+      "winner": "啓光学園(3)",
+      "winner_prefecture": "大阪",
+      "score": "50－17",
+      "runner_up": "東福岡",
+      "runner_up_prefecture": "福岡",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "82",
+      "year": "2002年",
+      "winner": "啓光学園(4)",
+      "winner_prefecture": "大阪",
+      "score": "26－20",
+      "runner_up": "東福岡",
+      "runner_up_prefecture": "福岡",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "83",
+      "year": "2003年",
+      "winner": "啓光学園(5)",
+      "winner_prefecture": "大阪",
+      "score": "15－0",
+      "runner_up": "大分舞鶴",
+      "runner_up_prefecture": "大分",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "84",
+      "year": "2004年",
+      "winner": "啓光学園(6)",
+      "winner_prefecture": "大阪",
+      "score": "31－14",
+      "runner_up": "天理",
+      "runner_up_prefecture": "奈良",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "85",
+      "year": "2005年",
+      "winner": "伏見工(4)",
+      "winner_prefecture": "京都",
+      "score": "36－12",
+      "runner_up": "桐蔭学園",
+      "runner_up_prefecture": "神奈川",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "86",
+      "year": "2006年",
+      "winner": "東海大仰星(2)",
+      "winner_prefecture": "大阪",
+      "score": "19－5",
+      "runner_up": "東福岡",
+      "runner_up_prefecture": "福岡",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "87",
+      "year": "2007年",
+      "winner": "東福岡(1)",
+      "winner_prefecture": "福岡",
+      "score": "12－7",
+      "runner_up": "伏見工",
+      "runner_up_prefecture": "京都",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "88",
+      "year": "2008年",
+      "winner": "常翔啓光学園(7)",
+      "winner_prefecture": "大阪",
+      "score": "24－15",
+      "runner_up": "御所工・実",
+      "runner_up_prefecture": "奈良",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "89",
+      "year": "2009年",
+      "winner": "東福岡(2)",
+      "winner_prefecture": "福岡",
+      "score": "31－5",
+      "runner_up": "桐蔭学園",
+      "runner_up_prefecture": "神奈川",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "90",
+      "year": "2010年",
+      "winner": "東福岡(3)",
+      "winner_prefecture": "福岡",
+      "score": "31－31",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "90",
+      "year": "2010年",
+      "winner": "桐蔭学園(1)",
+      "winner_prefecture": "神奈川",
+      "score": "31－31",
+      "runner_up": "（両校優勝）",
+      "runner_up_prefecture": "（両校優勝）",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "91",
+      "year": "2011年",
+      "winner": "東福岡(4)",
+      "winner_prefecture": "福岡",
+      "score": "36－24",
+      "runner_up": "東海大仰星",
+      "runner_up_prefecture": "大阪",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "92",
+      "year": "2012年",
+      "winner": "常翔学園(5)",
+      "winner_prefecture": "大阪",
+      "score": "17－14",
+      "runner_up": "御所実",
+      "runner_up_prefecture": "奈良",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "93",
+      "year": "2013年",
+      "winner": "東海大仰星(3)",
+      "winner_prefecture": "大阪",
+      "score": "19－14",
+      "runner_up": "桐蔭学園",
+      "runner_up_prefecture": "神奈川",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "94",
+      "year": "2014年",
+      "winner": "東福岡(5)",
+      "winner_prefecture": "福岡",
+      "score": "57－5",
+      "runner_up": "御所実",
+      "runner_up_prefecture": "奈良",
+      "venue": "近鉄花園ラグビー場"
+    },
+    {
+      "edition": "95",
+      "year": "2015年",
+      "winner": "東海大仰星(4)",
+      "winner_prefecture": "大阪",
+      "score": "37－31",
+      "runner_up": "桐蔭学園",
+      "runner_up_prefecture": "神奈川",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "96",
+      "year": "2016年",
+      "winner": "東福岡(6)",
+      "winner_prefecture": "福岡",
+      "score": "28－21",
+      "runner_up": "東海大仰星",
+      "runner_up_prefecture": "大阪",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "97",
+      "year": "2017年",
+      "winner": "東海大仰星(5)",
+      "winner_prefecture": "大阪",
+      "score": "27－20",
+      "runner_up": "大阪桐蔭",
+      "runner_up_prefecture": "大阪",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "98",
+      "year": "2018年",
+      "winner": "大阪桐蔭",
+      "winner_prefecture": "大阪",
+      "score": "26－24",
+      "runner_up": "桐蔭学園",
+      "runner_up_prefecture": "神奈川",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "99",
+      "year": "2019年",
+      "winner": "桐蔭学園(2)",
+      "winner_prefecture": "神奈川",
+      "score": "23－14",
+      "runner_up": "御所実",
+      "runner_up_prefecture": "奈良",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "100",
+      "year": "2020年",
+      "winner": "桐蔭学園(3)",
+      "winner_prefecture": "神奈川",
+      "score": "32－15",
+      "runner_up": "京都成章",
+      "runner_up_prefecture": "京都",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "101",
+      "year": "2021年",
+      "winner": "東海大大阪仰星(6)",
+      "winner_prefecture": "大阪",
+      "score": "36－5",
+      "runner_up": "國學院栃木",
+      "runner_up_prefecture": "栃木",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "102",
+      "year": "2022年",
+      "winner": "東福岡(7)",
+      "winner_prefecture": "福岡",
+      "score": "41－10",
+      "runner_up": "報徳学園",
+      "runner_up_prefecture": "兵庫",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "103",
+      "year": "2023年",
+      "winner": "桐蔭学園(4)",
+      "winner_prefecture": "神奈川",
+      "score": "8－5",
+      "runner_up": "東福岡",
+      "runner_up_prefecture": "福岡",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "104",
+      "year": "2024年",
+      "winner": "桐蔭学園(5)",
+      "winner_prefecture": "神奈川",
+      "score": "40－17",
+      "runner_up": "東海大大阪仰星",
+      "runner_up_prefecture": "大阪",
+      "venue": "東大阪市花園ラグビー場"
+    },
+    {
+      "edition": "105",
+      "year": "2025年",
+      "winner": "桐蔭学園(6)",
+      "winner_prefecture": "神奈川",
+      "score": "36－15",
+      "runner_up": "京都成章",
+      "runner_up_prefecture": "京都",
+      "venue": "東大阪市花園ラグビー場"
+    }
+  ],
+  "meta": {
+    "title": "全国高等学校ラグビーフットボール大会 歴代優勝校 - Free Download",
+    "description": "全国高等学校ラグビーフットボール大会の歴代優勝校、準優勝校、決勝スコアと開催会場の一覧。 Contains 110 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "全国高等学校ラグビーフットボール大会 歴代優勝校 | ListBase",
+    "seo_description": "Download 全国高等学校ラグビーフットボール大会 歴代優勝校 — 110 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 110 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC%E3%83%95%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E5%A4%A7%E4%BC%9A"
+    ]
+  }
+}
