@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-30T02:25:02.017Z",
-  "total_datasets": 711,
-  "total_records": 483095,
+  "generated": "2026-12-30T02:25:16.680Z",
+  "total_datasets": 712,
+  "total_records": 483174,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "transport",
@@ -19047,6 +19047,29 @@
         "xlsx": {
           "name": "ja-kankochi-ichiran_JA.xlsx",
           "size": 35600
+        }
+      }
+    },
+    {
+      "id": "ja-kyoto-nihon-teien",
+      "name": "京都にある日本庭園とその所在施設",
+      "category": "tourism",
+      "record_count": 79,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/Category%3A%E4%BA%AC%E9%83%BD%E3%81%AB%E3%81%82%E3%82%8B%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92",
+      "updated": "2026-12",
+      "size": 17123,
+      "files": {
+        "csv": {
+          "name": "ja-kyoto-nihon-teien_JA.csv",
+          "size": 11613
+        },
+        "xlsx": {
+          "name": "ja-kyoto-nihon-teien_JA.xlsx",
+          "size": 11242
         }
       }
     },
