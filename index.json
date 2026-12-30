@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-29T02:30:07.883Z",
-  "total_datasets": 710,
-  "total_records": 483083,
+  "generated": "2026-12-30T02:25:02.017Z",
+  "total_datasets": 711,
+  "total_records": 483095,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -7992,6 +7992,29 @@
         "xlsx": {
           "name": "ja-kokuritsu-byoin-ryoyojo_JA.xlsx",
           "size": 22831
+        }
+      }
+    },
+    {
+      "id": "ja-nihon-no-kogaibyo",
+      "name": "日本の公害病と関連する公害事件",
+      "category": "health",
+      "record_count": 12,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/Category%3A%E6%97%A5%E6%9C%AC%E3%81%AE%E5%85%AC%E5%AE%B3%E7%97%85",
+      "updated": "2026-12",
+      "size": 5018,
+      "files": {
+        "csv": {
+          "name": "ja-nihon-no-kogaibyo_JA.csv",
+          "size": 2958
+        },
+        "xlsx": {
+          "name": "ja-nihon-no-kogaibyo_JA.xlsx",
+          "size": 8218
         }
       }
     },
