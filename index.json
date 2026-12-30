@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-30T02:25:16.680Z",
-  "total_datasets": 712,
-  "total_records": 483174,
+  "generated": "2026-12-30T02:25:31.052Z",
+  "total_datasets": 713,
+  "total_records": 483252,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "music",
@@ -9217,6 +9217,29 @@
         "xlsx": {
           "name": "ja-kitsuen-kanren-horei_JA.xlsx",
           "size": 15007
+        }
+      }
+    },
+    {
+      "id": "ja-nihon-no-hanrei",
+      "name": "日本の判例一覧",
+      "category": "law",
+      "record_count": 78,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/Category%3A%E6%97%A5%E6%9C%AC%E3%81%AE%E5%88%A4%E4%BE%8B",
+      "updated": "2026-12",
+      "size": 28155,
+      "files": {
+        "csv": {
+          "name": "ja-nihon-no-hanrei_JA.csv",
+          "size": 22967
+        },
+        "xlsx": {
+          "name": "ja-nihon-no-hanrei_JA.xlsx",
+          "size": 16460
         }
       }
     },
