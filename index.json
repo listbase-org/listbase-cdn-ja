@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-31T02:25:13.115Z",
-  "total_datasets": 715,
-  "total_records": 483310,
+  "generated": "2026-12-31T02:25:19.984Z",
+  "total_datasets": 716,
+  "total_records": 483419,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -2530,6 +2530,29 @@
         "xlsx": {
           "name": "ja-shokubutsuen-ichiran_JA.xlsx",
           "size": 13828
+        }
+      }
+    },
+    {
+      "id": "ja-tokutei-gairai-seibutsu",
+      "name": "日本の特定外来生物",
+      "category": "environment",
+      "record_count": 109,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%3A%E7%89%B9%E5%AE%9A%E5%A4%96%E6%9D%A5%E7%94%9F%E7%89%A9",
+      "updated": "2026-12",
+      "size": 20632,
+      "files": {
+        "csv": {
+          "name": "ja-tokutei-gairai-seibutsu_JA.csv",
+          "size": 13714
+        },
+        "xlsx": {
+          "name": "ja-tokutei-gairai-seibutsu_JA.xlsx",
+          "size": 12618
         }
       }
     },

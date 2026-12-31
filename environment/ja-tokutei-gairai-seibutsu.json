@@ -1,0 +1,472 @@
+{
+  "id": "ja-tokutei-gairai-seibutsu",
+  "name": "日本の特定外来生物",
+  "title": "日本の特定外来生物",
+  "description": "日本の特定外来生物としてウィキペディアのカテゴリに収録されている生物と、その説明の一覧。",
+  "category": "environment",
+  "source": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%3A%E7%89%B9%E5%AE%9A%E5%A4%96%E6%9D%A5%E7%94%9F%E7%89%A9",
+  "source_url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%3A%E7%89%B9%E5%AE%9A%E5%A4%96%E6%9D%A5%E7%94%9F%E7%89%A9",
+  "updated": "2026-12",
+  "record_count": 109,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "アカカミアリ",
+      "description": "ハチ目アリ科の昆虫"
+    },
+    {
+      "name": "アカゲザル",
+      "description": "オナガザル科のサル"
+    },
+    {
+      "name": "アカシカ",
+      "description": "哺乳綱偶蹄目シカ科シカ属に分類されるシカの一種"
+    },
+    {
+      "name": "アカボシゴマダラ",
+      "description": "アカボシゴマダラ（Hestina assimilis）は、チョウ目・タテハチョウ科に属するチョウの一種。"
+    },
+    {
+      "name": "アクシスジカ",
+      "description": "アクシスジカ（Axis axis）は、哺乳綱偶蹄目（鯨偶蹄目とする説もあり）シカ科アクシスジカ属に分類される偶蹄類（シカ）である。"
+    },
+    {
+      "name": "アジアジムグリガエル",
+      "description": "アジアジムグリガエル（亜細亜地潜蛙、Kaloula pulchra）は、ヒメアマガエル科ジムグリガエル属に分類されるカエル。"
+    },
+    {
+      "name": "アムールハリネズミ",
+      "description": "アムールハリネズミ（Erinaceus amurensis）は、東アジアから北東アジアに生息するハリネズミの一種。"
+    },
+    {
+      "name": "アムールパイク",
+      "description": "アムールパイク（英:Amur pike 、学名:Esox reichertii）は、サケ目カワカマス科に分類される淡水魚。"
+    },
+    {
+      "name": "アメリカナマズ",
+      "description": "ナマズ目アメリカナマズ科の魚"
+    },
+    {
+      "name": "アライグマ",
+      "description": "哺乳綱食肉目アライグマ科アライグマ属に分類される哺乳類"
+    },
+    {
+      "name": "アルゼンチンアリ",
+      "description": "カタアリ亜科に分類されるアリ"
+    },
+    {
+      "name": "アレチウリ",
+      "description": "ウリ科の植物"
+    },
+    {
+      "name": "ウシガエル",
+      "description": "アカガエル科に属するカエルの一種"
+    },
+    {
+      "name": "ウチダザリガニ",
+      "description": "北米大陸原産の淡水ザリガニの一種"
+    },
+    {
+      "name": "エフクレタヌキモ",
+      "description": "エフクレタヌキモ（学名：Utricularia inflata）は、ゴマノハグサ目・タヌキモ科に分類される多年草の一種。"
+    },
+    {
+      "name": "オオカワヂシャ",
+      "description": "オオバコ科の種"
+    },
+    {
+      "name": "オオガシラ属 (ナミヘビ科)",
+      "description": "オオガシラ属（オオガシラぞく、Boiga）は、爬虫綱有鱗目ナミヘビ科に分類される属。"
+    },
+    {
+      "name": "オオキンケイギク",
+      "description": "キク科の植物の一種で、黄色い花を咲かせる。北アメリカ原産の宿根草"
+    },
+    {
+      "name": "オオクチバス",
+      "description": "サンフィッシュ科オオクチバス属の魚"
+    },
+    {
+      "name": "オオタナゴ",
+      "description": "オオタナゴ（大鱮 Acheilognathus macropterus）は、タナゴ属に属する淡水魚の一種。"
+    },
+    {
+      "name": "オオハンゴンソウ",
+      "description": "オオハンゴンソウ（大反魂草、学名：Rudbeckia laciniata）は、キク科オオハンゴンソウ属の多年草。"
+    },
+    {
+      "name": "オオバナミズキンバイ",
+      "description": "オオバナミズキンバイ（大花水金梅、Ludwigia grandiflora subsp grandiflora）は、アカバナ科チョウジタデ属の水生植物。"
+    },
+    {
+      "name": "オオヒキガエル",
+      "description": "ヒキガエル科のカエル"
+    },
+    {
+      "name": "オオフサモ",
+      "description": "アリノトウグサ科の水生植物"
+    },
+    {
+      "name": "オブトサソリ",
+      "description": "オブトサソリ（尾太蠍）は、節足動物鋏角亜門サソリ目キョクトウサソリ科に属するサソリ類の総称。"
+    },
+    {
+      "name": "カオグロガビチョウ",
+      "description": "カオグロガビチョウ（学名: Pterorhinus perspicillatus）は、スズメ目ソウシチョウ科カオグロガビチョウ属に分類される鳥類の一種。"
+    },
+    {
+      "name": "カオジロガビチョウ",
+      "description": "カオジロガビチョウ（学名: Pterorhinus sannio）は、スズメ目ソウシチョウ科カオグロガビチョウ属に分類される鳥類の一種。"
+    },
+    {
+      "name": "カダヤシ",
+      "description": "カダヤシ科カダヤシ属の魚の一種"
+    },
+    {
+      "name": "カナダガン",
+      "description": "カモ目カモ科の動物"
+    },
+    {
+      "name": "カニクイアライグマ",
+      "description": "アライグマ科に分類される哺乳類"
+    },
+    {
+      "name": "カニクイザル",
+      "description": "オナガザル科のサル"
+    },
+    {
+      "name": "カミツキガメ",
+      "description": "カミツキガメ科カミツキガメ属のカメ"
+    },
+    {
+      "name": "カラミアジカ",
+      "description": "カラミアジカ（Axis calamianensis）は、シカ科に分類されるシカの一種。"
+    },
+    {
+      "name": "カワヒバリガイ",
+      "description": "カワヒバリガイ（川雲雀貝、学名 Limnoperna fortunei）は、イガイ目イガイ科に分類される淡水生二枚貝の一種。"
+    },
+    {
+      "name": "ガビチョウ",
+      "description": "スズメ目ソウシチョウ科の鳥の一種"
+    },
+    {
+      "name": "ガーマンアノール",
+      "description": "ガーマンアノール（学名：Anolis garmani）は、アノールトカゲ科に分類されるトカゲの一種。"
+    },
+    {
+      "name": "ガー目",
+      "description": "条鰭綱に所属する魚類の分類群のひとつ"
+    },
+    {
+      "name": "キタリス",
+      "description": "キタリス（北栗鼠、Sciurus vulgaris）は、ネズミ目（齧歯目）リス科リス属に分類されるリスの一種。"
+    },
+    {
+      "name": "キューバズツキガエル",
+      "description": "キューバズツキガエル（Osteopilus septentrionalis）は、両生綱無尾目アマガエル科に分類されるカエル。"
+    },
+    {
+      "name": "キョン",
+      "description": "鯨偶蹄目シカ科の動物"
+    },
+    {
+      "name": "キンイロヒキガエル",
+      "description": "キンイロヒキガエル（金色蟇蛙、Bufo guttatus）は、ヒキガエル科ヒキガエル属に分類されるカエル。"
+    },
+    {
+      "name": "クチジロジカ",
+      "description": "クチジロジカ（口白鹿、学名：Cervus albirostris）は、哺乳綱ウシ目（偶蹄目）シカ科に分類されるシカ。"
+    },
+    {
+      "name": "クビアカツヤカミキリ",
+      "description": "アオカミキリ族ジャコウカミキリ属のカミキリムシの一種（日本では2012年に愛知県で報告された外来種）"
+    },
+    {
+      "name": "クロゴケグモ",
+      "description": "クロゴケグモ（黒後家蜘蛛、学名：Latrodectus mactans）は、英名では「ブラックウィドウ（black widow）」、あるいはSouthern black widowと呼ばれ、ゴケグモ属に属する北アメリカ原産のクモの一種である。"
+    },
+    {
+      "name": "クワッガガイ",
+      "description": "クワッガガイ（学名：Dreissena bugensis）はオオノガイ目カワホトトギス科に分類される二枚貝の一種。"
+    },
+    {
+      "name": "グリーンアノール",
+      "description": "トカゲ"
+    },
+    {
+      "name": "ケツギョ",
+      "description": "ケツギョ（鱖魚、桂魚、Siniperca chuatsi）は、ケツギョ科に分類される魚類。"
+    },
+    {
+      "name": "コウライギギ",
+      "description": "コウライギギ（高麗義義、学名：Pseudobagrus fulvidraco、英語：Korean bullhead）は、ナマズ目ギギ科の魚。"
+    },
+    {
+      "name": "コウライケツギョ",
+      "description": "スズキ目ケツギョ科の魚"
+    },
+    {
+      "name": "コキーコヤスガエル",
+      "description": "コキーコヤスガエル (学名：Eleutherodactylus coqui) は、コヤスガエル科に属するカエルの1種。"
+    },
+    {
+      "name": "コクチバス",
+      "description": "サンフィッシュ科オオクチバス属の魚"
+    },
+    {
+      "name": "サンバー",
+      "description": "サンバー（英: Sambar、学名：Rusa unicolor）は、哺乳綱偶蹄目シカ科サンバー属に分類されるシカ。"
+    },
+    {
+      "name": "シフゾウ",
+      "description": "哺乳類の種"
+    },
+    {
+      "name": "シママングース",
+      "description": "シママングース（Mungos mungo）は、マングース科ガンビアマングース属に分類される食肉類。"
+    },
+    {
+      "name": "シリアカヒヨドリ",
+      "description": "シリアカヒヨドリ（尻赤鵯、Pycnonotus cafer）は、スズメ目ヒヨドリ科シロガシラ属に分類される鳥。"
+    },
+    {
+      "name": "シロアゴガエル",
+      "description": "シロアゴガエル（白顎蛙、Polypedates leucomystax）は、両生綱無尾目アオガエル科シロアゴガエル属に分類されるカエル。"
+    },
+    {
+      "name": "ジャワマングース",
+      "description": "ジャワマングース（学名：Urva javanica）は、哺乳綱食肉目マングース科に分類される哺乳類。"
+    },
+    {
+      "name": "スウィンホーキノボリトカゲ",
+      "description": "爬虫類の一種"
+    },
+    {
+      "name": "スジオナメラ",
+      "description": "スジオナメラ（Elaphe taeniura）は、爬虫綱有鱗目ナミヘビ科ナメラ属（Orthriophis属とする説もあり）に分類されるヘビ。"
+    },
+    {
+      "name": "ストライプドバス",
+      "description": "ストライプドバス Morone saxatilis はモロネ科に分類される魚。"
+    },
+    {
+      "name": "セアカゴケグモ",
+      "description": "クモ目ヒメグモ科の有毒の動物"
+    },
+    {
+      "name": "セイヨウオオマルハナバチ",
+      "description": "セイヨウオオマルハナバチ（西洋大丸花蜂、Bombus terrestris）は、昆虫綱・ハチ目（膜翅目）・ミツバチ科に分類されるマルハナバチの一種。"
+    },
+    {
+      "name": "ソウシチョウ",
+      "description": "ソウシチョウ科の鳥"
+    },
+    {
+      "name": "タイリクモモンガ",
+      "description": "ネズミ目リス科の動物"
+    },
+    {
+      "name": "タイワンザル",
+      "description": "霊長目オナガザル科マカク属のサル"
+    },
+    {
+      "name": "タイワンハブ",
+      "description": "クサリヘビ科のヘビ"
+    },
+    {
+      "name": "タイワンリス",
+      "description": "ネズミ目リス科の動物"
+    },
+    {
+      "name": "ターミンジカ",
+      "description": "ターミンジカ（Rucervus eldii または Panolia eldii）は、哺乳綱偶蹄目シカ科に分類されるシカの一種。"
+    },
+    {
+      "name": "ダマジカ",
+      "description": "偶蹄目シカ科ダマジカ属に分類されるシカの一種"
+    },
+    {
+      "name": "チュウゴクモクズガニ",
+      "description": "中国および朝鮮半島東岸部原産のイワガニ科のカニの一種"
+    },
+    {
+      "name": "ツマアカスズメバチ",
+      "description": "スズメバチ科の昆虫"
+    },
+    {
+      "name": "ツヤハダゴマダラカミキリ",
+      "description": "ツヤハダゴマダラカミキリ（学名：Anoplophora glabripennis）は、コウチュウ目（鞘翅目）カミキリムシ科に分類される、甲虫の一種。"
+    },
+    {
+      "name": "テナガコガネ",
+      "description": "テナガコガネとは、昆虫綱甲虫目コガネムシ科テナガコガネ亜科に属する昆虫の総称。"
+    },
+    {
+      "name": "ディケロガマルス・ヴィロースス",
+      "description": "ディケロガマルス・ヴィロースス（学名：Dikerogammarus villosus）は、ヨコエビ科Dikerogammarus属の甲殻類である。"
+    },
+    {
+      "name": "トウブハイイロリス",
+      "description": "リス科リス属のリス"
+    },
+    {
+      "name": "ナイトアノール",
+      "description": "ナイトアノール（学名：Anolis equestris）は、アノールトカゲ科に分類されるトカゲ。"
+    },
+    {
+      "name": "ナイルパーチ",
+      "description": "アカメ科に属する魚類"
+    },
+    {
+      "name": "ナガエツルノゲイトウ",
+      "description": "ナデシコ目ヒユ科の植物"
+    },
+    {
+      "name": "ナガエモウセンゴケ",
+      "description": "ナガエモウセンゴケ（長柄毛氈苔、学名：Drosera intermedia）は、モウセンゴケ科に属する食虫植物の一種。"
+    },
+    {
+      "name": "ナミハリネズミ",
+      "description": "ナミハリネズミ (Erinaceus europaeus) は、哺乳綱真無盲腸目ハリネズミ科ハリネズミ属に分類される哺乳類。"
+    },
+    {
+      "name": "ナルトサワギク",
+      "description": "ナルトサワギク（鳴門沢菊、学名：Senecio madagascariensis ) はキク科の一年生または多年生の草本で、マダガスカルおよびアフリカ南部原産の帰化植物。"
+    },
+    {
+      "name": "ニューギニアヤリガタリクウズムシ",
+      "description": "リクウズムシ亜科に属する陸生プラナリアの一種"
+    },
+    {
+      "name": "ヌートリア",
+      "description": "齧歯目アメリカトゲネズミ科の哺乳類"
+    },
+    {
+      "name": "ノーザンパイク",
+      "description": "ノーザンパイク (Northern pike, 学名：Esox lucius) は、カワカマス属の1種の淡水魚・汽水魚。"
+    },
+    {
+      "name": "ハイイロゴケグモ",
+      "description": "ハイイロゴケグモ（灰色後家蜘蛛、Latrodectus geometricus）は、ヒメグモ科の毒をもつ小さなクモの一種。"
+    },
+    {
+      "name": "ハナガメ",
+      "description": "イシガメ科イシガメ属のカメ"
+    },
+    {
+      "name": "ハリネズミ属",
+      "description": "ハリネズミ属（ハリネズミぞく、Erinaceus）は、哺乳綱真無盲腸目ハリネズミ科に分類される属。"
+    },
+    {
+      "name": "バラシンガジカ",
+      "description": "バラシンガジカ（バラシンガ鹿、学名: Rucervus duvaucelii）は、哺乳綱偶蹄目シカ科ヌマジカ属に分類される偶蹄類。"
+    },
+    {
+      "name": "バラマンディ",
+      "description": "バラマンディ （学名 Lates calcarifer） は、アジ目アカメ科に属する魚の一種。"
+    },
+    {
+      "name": "ヒアリ",
+      "description": "南米大陸原産のハチ目（膜翅目）アリ科フタフシアリ亜科に属するアリの一種"
+    },
+    {
+      "name": "フィンレイソンリス",
+      "description": "フィンレイソンリスは、ネズミ目リス科ハイガシラリス属に属する哺乳類。"
+    },
+    {
+      "name": "フイリマングース",
+      "description": "フイリマングース（Urva auropunctata）は、食肉目マングース科カニクイマングース属に分類される哺乳類。"
+    },
+    {
+      "name": "フクロギツネ",
+      "description": "フクロギツネ（袋狐、Trichosurus vulpecula、英名 : Common brushtail possum）は、哺乳綱双前歯目クスクス科フクロギツネ属に分類される有袋類。"
+    },
+    {
+      "name": "ブラジルチドメグサ",
+      "description": "ブラジルチドメグサ (Hydrocotyle ranunculoides) は、ウコギ科チドメグサ属の植物。"
+    },
+    {
+      "name": "ブルーギル",
+      "description": "サンフィッシュ目サンフィッシュ科の魚"
+    },
+    {
+      "name": "ヘリグロヒキガエル",
+      "description": "ヘリグロヒキガエル（縁黒蟇蛙、Bufo melanostictus）は、両生綱無尾目ヒキガエル科ヒキガエル属に分類されるカエル。"
+    },
+    {
+      "name": "ホワイトバス",
+      "description": "ホワイトバス（学名：Morone chrysops）はモロネ科に分類される魚の一種。"
+    },
+    {
+      "name": "ボタンウキクサ",
+      "description": "ボタンウキクサ（牡丹浮草、Pistia stratiotes / 英名：ウォーターレタス (Water Lettuce)）は、単子葉植物サトイモ科に属する水面に浮かぶ熱帯性の水草である。"
+    },
+    {
+      "name": "マスクラット",
+      "description": "キヌゲネズミ科マスクラット属に分類される齧歯類"
+    },
+    {
+      "name": "マーレーコッド",
+      "description": "スズキ目の大型捕食性淡水魚"
+    },
+    {
+      "name": "ミズヒマワリ",
+      "description": "植物種"
+    },
+    {
+      "name": "ミナミオオガシラ",
+      "description": "爬虫綱・有鱗目・ヘビ亜目・ナミヘビ科に分類されるヘビ"
+    },
+    {
+      "name": "ミンク",
+      "description": "北米原産の哺乳類"
+    },
+    {
+      "name": "モクズガニ属",
+      "description": "モクズガニ属（モクズガニぞく、藻屑蟹属、学名：Eriocheir） は、エビ目（十脚目）短尾下目、モクズガニ科に分類されるカニのうち、日本各地で食用にされているモクズガニ、食用として有名な「上海蟹」（チュウゴクモクズガニ）などが属する分類群の一つである。"
+    },
+    {
+      "name": "ヤマヒタチオビ",
+      "description": "ヤマヒタチオビ（Euglandina rosea）は、軟体動物門腹足綱有肺目ヤマヒタチオビ科に属する陸生の巻貝で、肉食性のカタツムリの一種である。"
+    },
+    {
+      "name": "ヨーロッパオオナマズ",
+      "description": "ヨーロッパオオナマズ（学名 Silurus glanis）は、ナマズ科ナマズ属に分類される淡水魚であり、ヨーロッパに分布する大型のナマズである。"
+    },
+    {
+      "name": "ヨーロッパザリガニ",
+      "description": "ヨーロッパザリガニ （学名：Astacus astacus）は、エビ目（十脚目）・ザリガニ下目・ザリガニ科に分類されるザリガニの一種。"
+    },
+    {
+      "name": "ヨーロピアンパーチ",
+      "description": "ヨーロピアンパーチ（Perca fluviatilis）は、ペルカ目ペルカ科に所属する魚類。"
+    },
+    {
+      "name": "ラッフ",
+      "description": "ラッフ（学名：Gymnocephalus cernua）は、ペルカ目ペルカ科に属する淡水魚の一種。"
+    }
+  ],
+  "meta": {
+    "title": "日本の特定外来生物 - Free Download",
+    "description": "日本の特定外来生物としてウィキペディアのカテゴリに収録されている生物と、その説明の一覧。 Contains 109 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の特定外来生物 | ListBase",
+    "seo_description": "Download 日本の特定外来生物 — 109 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 109 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%3A%E7%89%B9%E5%AE%9A%E5%A4%96%E6%9D%A5%E7%94%9F%E7%89%A9"
+    ]
+  }
+}
