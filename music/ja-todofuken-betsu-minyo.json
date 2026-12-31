@@ -1,0 +1,224 @@
+{
+  "id": "ja-todofuken-betsu-minyo",
+  "name": "都道府県別の日本の民謡",
+  "title": "都道府県別の日本の民謡",
+  "description": "各都道府県を代表する日本の民謡の例をまとめた一覧。",
+  "category": "music",
+  "source": "https://ja.wikipedia.org/wiki/%E6%B0%91%E8%AC%A1",
+  "source_url": "https://ja.wikipedia.org/wiki/%E6%B0%91%E8%AC%A1",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "prefecture",
+      "label": "Prefecture",
+      "type": "string"
+    },
+    {
+      "key": "folk_songs",
+      "label": "Folk Songs",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "prefecture": "北海道",
+      "folk_songs": "江差追分、北海盆唄、ソーラン節、道南口説、江差船方節、北海よされ節、鰊場作業唄"
+    },
+    {
+      "prefecture": "青森県",
+      "folk_songs": "津軽じょんから節、田名部おしまこ、津軽あいや節、津軽よされ節、十三の砂山、鰺ヶ沢甚句"
+    },
+    {
+      "prefecture": "岩手県",
+      "folk_songs": "南部牛追唄、南部俵積み唄、外山節、沢内甚句"
+    },
+    {
+      "prefecture": "宮城県",
+      "folk_songs": "大漁唄い込み（前唄「ドヤ節」・中唄「斎太郎節」・後唄「遠島甚句」）、さんさ時雨、塩釜甚句"
+    },
+    {
+      "prefecture": "秋田県",
+      "folk_songs": "秋田音頭、ドンパン節、秋田おばこ、長者の山、秋田船方節、喜代節、生保内節、ひでこ節、おこさ節、本荘追分、秋田大黒舞"
+    },
+    {
+      "prefecture": "山形県",
+      "folk_songs": "真室川音頭、花笠音頭、紅花摘唄､庄内おばこ、新庄節、菊と桔梗、あがらしゃれ、もみすり唄"
+    },
+    {
+      "prefecture": "福島県",
+      "folk_songs": "会津磐梯山、相馬盆唄、新相馬節、相馬二遍返し、相馬流れ山"
+    },
+    {
+      "prefecture": "茨城県",
+      "folk_songs": "磯節、常磐炭坑節、潮来音頭"
+    },
+    {
+      "prefecture": "千葉県",
+      "folk_songs": "銚子大漁節、木更津甚句、おいとこそうだよ"
+    },
+    {
+      "prefecture": "栃木県",
+      "folk_songs": "日光和楽踊り、足尾石刀節、鬼怒の船頭唄"
+    },
+    {
+      "prefecture": "群馬県",
+      "folk_songs": "八木節、草津節"
+    },
+    {
+      "prefecture": "埼玉県",
+      "folk_songs": "秩父音頭、大滝木挽き唄"
+    },
+    {
+      "prefecture": "東京都",
+      "folk_songs": "お江戸日本橋、深川節、大島節"
+    },
+    {
+      "prefecture": "神奈川県",
+      "folk_songs": "だんちょね節、箱根馬子唄、チャッキラコ"
+    },
+    {
+      "prefecture": "山梨県",
+      "folk_songs": "縁故節、市川文殊"
+    },
+    {
+      "prefecture": "長野県",
+      "folk_songs": "木曽節、伊那節、小諸馬子唄"
+    },
+    {
+      "prefecture": "岐阜県",
+      "folk_songs": "郡上節、ホッチョセ、おばば (岐阜音頭)、ぜんぜのこ"
+    },
+    {
+      "prefecture": "新潟県",
+      "folk_songs": "佐渡おけさ、新潟おけさ、米山甚句、三階節、浦佐サンヨ節、佐渡甚句"
+    },
+    {
+      "prefecture": "富山県",
+      "folk_songs": "越中おわら節、こきりこ節、越中麦屋節、せり込み蝶六、といちんさ、新川古代神"
+    },
+    {
+      "prefecture": "石川県",
+      "folk_songs": "森本めでた、山中節、能登麦屋節、能登まだら〔輪島まだら・七尾まだら〕、百万石音頭"
+    },
+    {
+      "prefecture": "福井県",
+      "folk_songs": "三国節、芦原節"
+    },
+    {
+      "prefecture": "静岡県",
+      "folk_songs": "ノーエ節、鷲津節"
+    },
+    {
+      "prefecture": "愛知県",
+      "folk_songs": "名古屋甚句、設楽さんさ、岡崎五万石"
+    },
+    {
+      "prefecture": "三重県",
+      "folk_songs": "桑名の殿様、伊勢音頭、尾鷲節"
+    },
+    {
+      "prefecture": "滋賀県",
+      "folk_songs": "淡海節、大津絵節"
+    },
+    {
+      "prefecture": "京都府",
+      "folk_songs": "竹田の子守唄、福知山音頭、宮津節"
+    },
+    {
+      "prefecture": "大阪府",
+      "folk_songs": "河内音頭、三十石船唄、淀の川瀬"
+    },
+    {
+      "prefecture": "奈良県",
+      "folk_songs": "祭文音頭、金魚踊り、千本杵餅つき唄、茶摘み唄、吉野筏流し歌、三輪素麺掛け唄、吉野木挽唄"
+    },
+    {
+      "prefecture": "兵庫県",
+      "folk_songs": "菅笠節、デカンショ節"
+    },
+    {
+      "prefecture": "和歌山県",
+      "folk_songs": "串本節、紀ノ川舟唄、和歌の海苔採り唄、有田みかん摘み唄、紀州幟上げ音頭、紀州梅音頭、鯨唄"
+    },
+    {
+      "prefecture": "鳥取県",
+      "folk_songs": "貝殻節、元唄貝殻節"
+    },
+    {
+      "prefecture": "島根県",
+      "folk_songs": "安来節、関の五本松、キンニャモニャ、しげさ節、はかま踊り、浜田節、隠岐祝い音頭"
+    },
+    {
+      "prefecture": "岡山県",
+      "folk_songs": "中国地方の子守唄、下津井節"
+    },
+    {
+      "prefecture": "広島県",
+      "folk_songs": "三原やっさ節、音戸の舟唄、敦盛さん"
+    },
+    {
+      "prefecture": "山口県",
+      "folk_songs": "男なら、ヨイショコショ節"
+    },
+    {
+      "prefecture": "徳島県",
+      "folk_songs": "阿波よしこの、鳴門馬子唄ばやし、鳴門大漁節、せきぞろ、祖谷甚句、祖谷の粉ひき唄"
+    },
+    {
+      "prefecture": "香川県",
+      "folk_songs": "金比羅船々、一合まいた、野球拳"
+    },
+    {
+      "prefecture": "愛媛県",
+      "folk_songs": "伊予節、伊予万歳、宇和島さんさ"
+    },
+    {
+      "prefecture": "高知県",
+      "folk_songs": "よさこい節、しばてん音頭"
+    },
+    {
+      "prefecture": "福岡県",
+      "folk_songs": "黒田節、炭坑節、小倉節、博多節、博多子守唄、ぼんち可愛いや"
+    },
+    {
+      "prefecture": "佐賀県",
+      "folk_songs": "梅干 (民謡)、岳の新太郎さん、佐賀の菱売り唄"
+    },
+    {
+      "prefecture": "長崎県",
+      "folk_songs": "長崎ぶらぶら節、長崎浜節、平戸節、のんのこ節、陽気節"
+    },
+    {
+      "prefecture": "大分県",
+      "folk_songs": "コツコツ節、宇目の唄げんか"
+    },
+    {
+      "prefecture": "熊本県",
+      "folk_songs": "おてもやん、五木の子守唄、東雲節、球磨の六調子、よへほ節、キンキラキン、ポンポコニャ、田原坂"
+    },
+    {
+      "prefecture": "宮崎県",
+      "folk_songs": "ひえつき節、刈干切唄、日向木挽唄"
+    },
+    {
+      "prefecture": "鹿児島県",
+      "folk_songs": "鹿児島おはら節、鹿児島ハンヤ節、鹿児島三下り、鹿児島よさこい節、鹿児島角力取節、串木野さのさ、朝花節、行きゅんにゃ加那"
+    },
+    {
+      "prefecture": "沖縄県",
+      "folk_songs": "谷茶前節、唐船ドーイ、安里屋ユンタ、クイチャー、デンサ節、てぃんさぐぬ花、赤田首里殿内"
+    }
+  ],
+  "meta": {
+    "title": "都道府県別の日本の民謡 - Free Download",
+    "description": "各都道府県を代表する日本の民謡の例をまとめた一覧。 Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "都道府県別の日本の民謡 | ListBase",
+    "seo_description": "Download 都道府県別の日本の民謡 — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E6%B0%91%E8%AC%A1"
+    ]
+  }
+}

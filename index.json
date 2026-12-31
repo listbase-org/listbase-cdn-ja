@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-30T02:25:31.052Z",
-  "total_datasets": 713,
-  "total_records": 483252,
+  "generated": "2026-12-31T02:24:58.324Z",
+  "total_datasets": 714,
+  "total_records": 483299,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "politics",
@@ -9727,6 +9727,29 @@
         "xlsx": {
           "name": "ja-suisogaku-renmei-shibu_JA.xlsx",
           "size": 8587
+        }
+      }
+    },
+    {
+      "id": "ja-todofuken-betsu-minyo",
+      "name": "都道府県別の日本の民謡",
+      "category": "music",
+      "record_count": 47,
+      "columns": [
+        "prefecture",
+        "folk_songs"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E6%B0%91%E8%AC%A1",
+      "updated": "2026-12",
+      "size": 7952,
+      "files": {
+        "csv": {
+          "name": "ja-todofuken-betsu-minyo_JA.csv",
+          "size": 4153
+        },
+        "xlsx": {
+          "name": "ja-todofuken-betsu-minyo_JA.xlsx",
+          "size": 9433
         }
       }
     },
