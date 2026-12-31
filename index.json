@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-31T02:24:58.324Z",
-  "total_datasets": 714,
-  "total_records": 483299,
+  "generated": "2026-12-31T02:25:13.115Z",
+  "total_datasets": 715,
+  "total_records": 483310,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 14
+      "dataset_count": 15
     }
   ],
   "datasets": [
@@ -21939,6 +21939,30 @@
         "xlsx": {
           "name": "ja-nagasa-tani-kansan_JA.xlsx",
           "size": 7275
+        }
+      }
+    },
+    {
+      "id": "ja-nihonshu-inyo-ondo",
+      "name": "日本酒の飲用温度と呼び方",
+      "category": "units",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "serving_temperature",
+        "notes"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E9%85%92",
+      "updated": "2026-12",
+      "size": 3439,
+      "files": {
+        "csv": {
+          "name": "ja-nihonshu-inyo-ondo_JA.csv",
+          "size": 1211
+        },
+        "xlsx": {
+          "name": "ja-nihonshu-inyo-ondo_JA.xlsx",
+          "size": 7489
         }
       }
     },

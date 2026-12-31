@@ -1,0 +1,96 @@
+{
+  "id": "ja-nihonshu-inyo-ondo",
+  "name": "日本酒の飲用温度と呼び方",
+  "title": "日本酒の飲用温度と呼び方",
+  "description": "日本酒を飲むときの温度と、熱燗・ぬる燗・花冷えなどの呼び方の一覧。",
+  "category": "units",
+  "source": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E9%85%92",
+  "source_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E9%85%92",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "serving_temperature",
+      "label": "Serving Temperature",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "飛び切り燗（とびきりかん）",
+      "serving_temperature": "55度前後",
+      "notes": "香りが凝縮し、最も辛口に感じられる。"
+    },
+    {
+      "name": "熱燗（あつかん）",
+      "serving_temperature": "50度前後",
+      "notes": "香りはシャープに、味わいはキレがよくなる。"
+    },
+    {
+      "name": "上燗",
+      "serving_temperature": "45度前後",
+      "notes": "香りがきりっと締まり、味わいは柔らかさと引き締まりが出る。"
+    },
+    {
+      "name": "ぬる燗",
+      "serving_temperature": "40度前後",
+      "notes": "香りが最も大きくなり、味わいにふくらみが出る。"
+    },
+    {
+      "name": "人肌燗",
+      "serving_temperature": "37度前後",
+      "notes": "米や麹の香りが引き立ちサラサラとした味わい。"
+    },
+    {
+      "name": "日向燗（ひなたかん）",
+      "serving_temperature": "33度前後",
+      "notes": "香りが立ってくる。なめらかな味わい。"
+    },
+    {
+      "name": "冷や",
+      "serving_temperature": "常温",
+      "notes": "冷蔵庫などで冷やしたものが「冷や」ではない。"
+    },
+    {
+      "name": "涼冷え（すずびえ）",
+      "serving_temperature": "15度前後",
+      "notes": "フルーティーさやフレッシュさが感じられる。"
+    },
+    {
+      "name": "花冷え",
+      "serving_temperature": "10度前後",
+      "notes": "最近は「冷や」と区別するために「冷やして」などともいう。"
+    },
+    {
+      "name": "雪冷え",
+      "serving_temperature": "5度前後",
+      "notes": "いわゆる「キンキンに冷やした」もの。"
+    },
+    {
+      "name": "霙（みぞれ）",
+      "serving_temperature": "-10度前後",
+      "notes": "冷凍庫で短時間、静かに冷やした後、注ぐと透明からシャーベット状に変化する。"
+    }
+  ],
+  "meta": {
+    "title": "日本酒の飲用温度と呼び方 - Free Download",
+    "description": "日本酒を飲むときの温度と、熱燗・ぬる燗・花冷えなどの呼び方の一覧。 Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本酒の飲用温度と呼び方 | ListBase",
+    "seo_description": "Download 日本酒の飲用温度と呼び方 — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E9%85%92"
+    ]
+  }
+}
