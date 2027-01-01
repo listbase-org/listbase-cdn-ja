@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2026-12-31T02:25:19.984Z",
-  "total_datasets": 716,
-  "total_records": 483419,
+  "generated": "2027-01-01T02:23:05.049Z",
+  "total_datasets": 717,
+  "total_records": 483442,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "sports",
@@ -17408,6 +17408,29 @@
         "xlsx": {
           "name": "ja-onshisho-nihon-gakushiin_JA.xlsx",
           "size": 18589
+        }
+      }
+    },
+    {
+      "id": "ja-homeless-ninzu-nenji",
+      "name": "日本のホームレス人数の推移（1999年以降）",
+      "category": "society",
+      "record_count": 23,
+      "columns": [
+        "year",
+        "people"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AC%E3%82%B9",
+      "updated": "2027-01",
+      "size": 2949,
+      "files": {
+        "csv": {
+          "name": "ja-homeless-ninzu-nenji_JA.csv",
+          "size": 371
+        },
+        "xlsx": {
+          "name": "ja-homeless-ninzu-nenji_JA.xlsx",
+          "size": 7136
         }
       }
     },
