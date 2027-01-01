@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2027-01-01T02:23:19.473Z",
-  "total_datasets": 718,
-  "total_records": 483454,
+  "generated": "2027-01-01T02:23:33.564Z",
+  "total_datasets": 719,
+  "total_records": 483563,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "law",
@@ -8911,6 +8911,30 @@
         "xlsx": {
           "name": "ja-makurakotoba-ichiran_JA.xlsx",
           "size": 18913
+        }
+      }
+    },
+    {
+      "id": "ja-manyogana-ichiji-ichion",
+      "name": "万葉仮名一覧（1字1音）",
+      "category": "language",
+      "record_count": 109,
+      "columns": [
+        "consonant_group",
+        "vowel_group",
+        "characters"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E4%B8%87%E8%91%89%E4%BB%AE%E5%90%8D",
+      "updated": "2027-01",
+      "size": 16536,
+      "files": {
+        "csv": {
+          "name": "ja-manyogana-ichiji-ichion_JA.csv",
+          "size": 6243
+        },
+        "xlsx": {
+          "name": "ja-manyogana-ichiji-ichion_JA.xlsx",
+          "size": 10300
         }
       }
     },
