@@ -1,0 +1,101 @@
+{
+  "id": "ja-dentoteki-jikoku-jushinkoku",
+  "name": "日本の伝統的な時刻（時鐘と辰刻）",
+  "title": "日本の伝統的な時刻（時鐘と辰刻）",
+  "description": "日本の伝統的な時鐘の呼び名と十二支による辰刻、現在の時刻とのおおよその対応。",
+  "category": "time",
+  "source": "https://ja.wikipedia.org/wiki/%E6%99%82%E5%88%BB",
+  "source_url": "https://ja.wikipedia.org/wiki/%E6%99%82%E5%88%BB",
+  "updated": "2027-01",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "bell",
+      "label": "Bell",
+      "type": "string"
+    },
+    {
+      "key": "traditional_time",
+      "label": "Traditional Time",
+      "type": "string"
+    },
+    {
+      "key": "modern_time",
+      "label": "Modern Time",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "bell": "夜/暁九つ",
+      "traditional_time": "子の刻",
+      "modern_time": "0時ごろ"
+    },
+    {
+      "bell": "夜/暁八つ",
+      "traditional_time": "丑の刻",
+      "modern_time": "2時ごろ"
+    },
+    {
+      "bell": "暁七つ",
+      "traditional_time": "寅の刻",
+      "modern_time": "4時ごろ"
+    },
+    {
+      "bell": "明六つ",
+      "traditional_time": "卯の刻",
+      "modern_time": "6時ごろ"
+    },
+    {
+      "bell": "朝五つ",
+      "traditional_time": "辰の刻",
+      "modern_time": "8時ごろ"
+    },
+    {
+      "bell": "朝/昼四つ",
+      "traditional_time": "巳の刻",
+      "modern_time": "10時ごろ"
+    },
+    {
+      "bell": "昼九つ",
+      "traditional_time": "午の刻",
+      "modern_time": "12時ごろ"
+    },
+    {
+      "bell": "昼八つ",
+      "traditional_time": "未の刻",
+      "modern_time": "14時ごろ"
+    },
+    {
+      "bell": "昼/夕七つ",
+      "traditional_time": "申の刻",
+      "modern_time": "16時ごろ"
+    },
+    {
+      "bell": "暮六つ",
+      "traditional_time": "酉の刻",
+      "modern_time": "18時ごろ"
+    },
+    {
+      "bell": "夜/宵五つ",
+      "traditional_time": "戌の刻",
+      "modern_time": "20時ごろ"
+    },
+    {
+      "bell": "夜四つ",
+      "traditional_time": "亥の刻",
+      "modern_time": "22時ごろ"
+    }
+  ],
+  "meta": {
+    "title": "日本の伝統的な時刻（時鐘と辰刻） - Free Download",
+    "description": "日本の伝統的な時鐘の呼び名と十二支による辰刻、現在の時刻とのおおよその対応。 Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の伝統的な時刻（時鐘と辰刻） | ListBase",
+    "seo_description": "Download 日本の伝統的な時刻（時鐘と辰刻） — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E6%99%82%E5%88%BB"
+    ]
+  }
+}

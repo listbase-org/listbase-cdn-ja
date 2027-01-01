@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2027-01-01T02:23:05.049Z",
-  "total_datasets": 717,
-  "total_records": 483442,
+  "generated": "2027-01-01T02:23:19.473Z",
+  "total_datasets": 718,
+  "total_records": 483454,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "tourism",
@@ -18680,6 +18680,30 @@
         "xlsx": {
           "name": "ja-uchuki-ichiran_JA.xlsx",
           "size": 24076
+        }
+      }
+    },
+    {
+      "id": "ja-dentoteki-jikoku-jushinkoku",
+      "name": "日本の伝統的な時刻（時鐘と辰刻）",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "bell",
+        "traditional_time",
+        "modern_time"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E6%99%82%E5%88%BB",
+      "updated": "2027-01",
+      "size": 2924,
+      "files": {
+        "csv": {
+          "name": "ja-dentoteki-jikoku-jushinkoku_JA.csv",
+          "size": 513
+        },
+        "xlsx": {
+          "name": "ja-dentoteki-jikoku-jushinkoku_JA.xlsx",
+          "size": 7114
         }
       }
     },
