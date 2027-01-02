@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2027-01-02T02:30:57.812Z",
-  "total_datasets": 720,
-  "total_records": 483576,
+  "generated": "2027-01-02T02:31:12.108Z",
+  "total_datasets": 721,
+  "total_records": 483594,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "time",
@@ -18698,6 +18698,33 @@
         "xlsx": {
           "name": "ja-shigai-kyokuban_JA.xlsx",
           "size": 45572
+        }
+      }
+    },
+    {
+      "id": "ja-suica-sogo-riyo-ic-card",
+      "name": "Suicaと相互利用できる交通系ICカード一覧",
+      "category": "tech",
+      "record_count": 18,
+      "columns": [
+        "card",
+        "issuer",
+        "usage_area",
+        "fare_interoperability_start",
+        "electronic_money_interoperability_start",
+        "usage_area_description"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/Suica",
+      "updated": "2027-01",
+      "size": 8886,
+      "files": {
+        "csv": {
+          "name": "ja-suica-sogo-riyo-ic-card_JA.csv",
+          "size": 3725
+        },
+        "xlsx": {
+          "name": "ja-suica-sogo-riyo-ic-card_JA.xlsx",
+          "size": 8055
         }
       }
     },

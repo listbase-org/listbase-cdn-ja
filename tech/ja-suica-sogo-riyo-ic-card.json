@@ -1,0 +1,200 @@
+{
+  "id": "ja-suica-sogo-riyo-ic-card",
+  "name": "Suicaと相互利用できる交通系ICカード一覧",
+  "title": "Suicaと相互利用できる交通系ICカード一覧",
+  "description": "Suicaとの相互利用サービスに対応する交通系ICカードの発行者、利用範囲および相互利用の開始日。",
+  "category": "tech",
+  "source": "https://ja.wikipedia.org/wiki/Suica",
+  "source_url": "https://ja.wikipedia.org/wiki/Suica",
+  "updated": "2027-01",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "card",
+      "label": "Card",
+      "type": "string"
+    },
+    {
+      "key": "issuer",
+      "label": "Issuer",
+      "type": "string"
+    },
+    {
+      "key": "usage_area",
+      "label": "Usage Area",
+      "type": "string"
+    },
+    {
+      "key": "fare_interoperability_start",
+      "label": "Fare Interoperability Start",
+      "type": "string"
+    },
+    {
+      "key": "electronic_money_interoperability_start",
+      "label": "Electronic Money Interoperability Start",
+      "type": "string"
+    },
+    {
+      "key": "usage_area_description",
+      "label": "Usage Area Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "card": "PASMO",
+      "issuer": "パスモ加盟各社局",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2007年（平成19年）3月18日",
+      "electronic_money_interoperability_start": "2007年（平成19年）3月18日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "Kitaca",
+      "issuer": "JR北海道",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2009年（平成21年）3月14日",
+      "electronic_money_interoperability_start": "2009年（平成21年）3月14日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "TOICA",
+      "issuer": "JR東海",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2008年（平成20年）3月29日",
+      "electronic_money_interoperability_start": "2010年（平成22年）3月13日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "ICOCA",
+      "issuer": "JR西日本",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2004年（平成16年）8月1日",
+      "electronic_money_interoperability_start": "2008年（平成20年）3月18日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "SUGOCA",
+      "issuer": "JR九州",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2010年（平成22年）3月13日",
+      "electronic_money_interoperability_start": "2010年（平成22年）3月13日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "nimoca",
+      "issuer": "ニモカ加盟各社",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2010年（平成22年）3月13日",
+      "electronic_money_interoperability_start": "2010年（平成22年）3月13日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "はやかけん",
+      "issuer": "福岡市交通局",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2010年（平成22年）3月13日",
+      "electronic_money_interoperability_start": "2010年（平成22年）3月13日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "PiTaPa",
+      "issuer": "スルッとKANSAI加盟各社局",
+      "usage_area": "○",
+      "fare_interoperability_start": "2013年（平成25年）3月23日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "乗車券機能のみ相互利用可能、電子マネーは相互利用不可"
+    },
+    {
+      "card": "manaca",
+      "issuer": "名古屋交通開発機構; エムアイシー加盟各社局",
+      "usage_area": "◎",
+      "fare_interoperability_start": "2013年（平成25年）3月23日",
+      "electronic_money_interoperability_start": "2013年（平成25年）3月23日",
+      "usage_area_description": "乗車券機能・電子マネー機能とも相互利用可能"
+    },
+    {
+      "card": "りゅーと",
+      "issuer": "新潟交通",
+      "usage_area": "△",
+      "fare_interoperability_start": "2013年（平成25年）3月23日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    },
+    {
+      "card": "LuLuCa",
+      "issuer": "静岡鉄道",
+      "usage_area": "△",
+      "fare_interoperability_start": "2013年（平成25年）3月23日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    },
+    {
+      "card": "SAPICA",
+      "issuer": "札幌総合情報センター加盟各社局",
+      "usage_area": "△",
+      "fare_interoperability_start": "2013年（平成25年）6月22日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    },
+    {
+      "card": "熊本地域振興ICカード",
+      "issuer": "肥銀コンピュータサービス加盟各社",
+      "usage_area": "×",
+      "fare_interoperability_start": "2016年（平成28年）3月23日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "乗車券機能・電子マネー機能とも利用不可"
+    },
+    {
+      "card": "icsca",
+      "issuer": "仙台市交通局",
+      "usage_area": "△",
+      "fare_interoperability_start": "2016年（平成28年）3月26日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    },
+    {
+      "card": "emica",
+      "issuer": "三重交通",
+      "usage_area": "△",
+      "fare_interoperability_start": "2016年（平成28年）4月1日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    },
+    {
+      "card": "IruCa",
+      "issuer": "高松琴平電気鉄道",
+      "usage_area": "△",
+      "fare_interoperability_start": "2018年（平成30年）3月3日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    },
+    {
+      "card": "PASPY",
+      "issuer": "公益社団法人広島県バス協会",
+      "usage_area": "△",
+      "fare_interoperability_start": "2018年（平成30年）3月17日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    },
+    {
+      "card": "エヌタスTカード",
+      "issuer": "株式会社エヌタス",
+      "usage_area": "△",
+      "fare_interoperability_start": "2020年（令和2年）2月16日",
+      "electronic_money_interoperability_start": "N/A",
+      "usage_area_description": "Suicaほか10種類のICカードは乗車券機能の利用可能、利用先のICカードは他のICカードエリアでは利用不可"
+    }
+  ],
+  "meta": {
+    "title": "Suicaと相互利用できる交通系ICカード一覧 - Free Download",
+    "description": "Suicaとの相互利用サービスに対応する交通系ICカードの発行者、利用範囲および相互利用の開始日。 Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suicaと相互利用できる交通系ICカード一覧 | ListBase",
+    "seo_description": "Download Suicaと相互利用できる交通系ICカード一覧 — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/Suica"
+    ]
+  }
+}
