@@ -1,0 +1,124 @@
+{
+  "id": "ja-tsuyu-heinenchi-chiho",
+  "name": "日本の地方別・梅雨入りと梅雨明けの平年値（1991年〜2020年）",
+  "title": "日本の地方別・梅雨入りと梅雨明けの平年値（1991年〜2020年）",
+  "description": "1991年から2020年までの平年値に基づく、日本の地方別の梅雨入り、梅雨明けおよび梅雨の日数。",
+  "category": "science",
+  "source": "https://ja.wikipedia.org/wiki/%E6%A2%85%E9%9B%A8",
+  "source_url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E9%9B%A8",
+  "updated": "2027-01",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "rainy_season_start",
+      "label": "Rainy Season Start",
+      "type": "string"
+    },
+    {
+      "key": "rainy_season_end",
+      "label": "Rainy Season End",
+      "type": "string"
+    },
+    {
+      "key": "duration",
+      "label": "Duration",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "region": "北海道",
+      "rainy_season_start": "–",
+      "rainy_season_end": "–",
+      "duration": "–"
+    },
+    {
+      "region": "東北北部",
+      "rainy_season_start": "6月15日頃",
+      "rainy_season_end": "7月28日頃",
+      "duration": "約44日"
+    },
+    {
+      "region": "東北南部",
+      "rainy_season_start": "6月12日頃",
+      "rainy_season_end": "7月24日頃",
+      "duration": "約43日"
+    },
+    {
+      "region": "北陸",
+      "rainy_season_start": "6月11日頃",
+      "rainy_season_end": "7月23日頃",
+      "duration": "約43日"
+    },
+    {
+      "region": "関東甲信",
+      "rainy_season_start": "6月7日頃",
+      "rainy_season_end": "7月19日頃",
+      "duration": "約43日"
+    },
+    {
+      "region": "東海",
+      "rainy_season_start": "6月6日頃",
+      "rainy_season_end": "7月19日頃",
+      "duration": "約44日"
+    },
+    {
+      "region": "近畿",
+      "rainy_season_start": "6月6日頃",
+      "rainy_season_end": "7月19日頃",
+      "duration": "約44日"
+    },
+    {
+      "region": "中国",
+      "rainy_season_start": "6月6日頃",
+      "rainy_season_end": "7月19日頃",
+      "duration": "約44日"
+    },
+    {
+      "region": "四国",
+      "rainy_season_start": "6月5日頃",
+      "rainy_season_end": "7月17日頃",
+      "duration": "約43日"
+    },
+    {
+      "region": "九州北部",
+      "rainy_season_start": "6月4日頃",
+      "rainy_season_end": "7月19日頃",
+      "duration": "約46日"
+    },
+    {
+      "region": "九州南部",
+      "rainy_season_start": "5月30日頃",
+      "rainy_season_end": "7月15日頃",
+      "duration": "約47日"
+    },
+    {
+      "region": "奄美",
+      "rainy_season_start": "5月12日頃",
+      "rainy_season_end": "6月29日頃",
+      "duration": "約49日"
+    },
+    {
+      "region": "沖縄",
+      "rainy_season_start": "5月10日頃",
+      "rainy_season_end": "6月21日頃",
+      "duration": "約43日"
+    }
+  ],
+  "meta": {
+    "title": "日本の地方別・梅雨入りと梅雨明けの平年値（1991年〜2020年） - Free Download",
+    "description": "1991年から2020年までの平年値に基づく、日本の地方別の梅雨入り、梅雨明けおよび梅雨の日数。 Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "日本の地方別・梅雨入りと梅雨明けの平年値（1991年〜2020年） | ListBase",
+    "seo_description": "Download 日本の地方別・梅雨入りと梅雨明けの平年値（1991年〜2020年） — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ja.wikipedia.org/wiki/%E6%A2%85%E9%9B%A8"
+    ]
+  }
+}

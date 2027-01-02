@@ -1,8 +1,8 @@
 {
   "lang": "ja",
-  "generated": "2027-01-01T02:23:33.564Z",
-  "total_datasets": 719,
-  "total_records": 483563,
+  "generated": "2027-01-02T02:30:57.812Z",
+  "total_datasets": 720,
+  "total_records": 483576,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "society",
@@ -17432,6 +17432,31 @@
         "xlsx": {
           "name": "ja-onshisho-nihon-gakushiin_JA.xlsx",
           "size": 18589
+        }
+      }
+    },
+    {
+      "id": "ja-tsuyu-heinenchi-chiho",
+      "name": "日本の地方別・梅雨入りと梅雨明けの平年値（1991年〜2020年）",
+      "category": "science",
+      "record_count": 13,
+      "columns": [
+        "region",
+        "rainy_season_start",
+        "rainy_season_end",
+        "duration"
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E6%A2%85%E9%9B%A8",
+      "updated": "2027-01",
+      "size": 3853,
+      "files": {
+        "csv": {
+          "name": "ja-tsuyu-heinenchi-chiho_JA.csv",
+          "size": 716
+        },
+        "xlsx": {
+          "name": "ja-tsuyu-heinenchi-chiho_JA.xlsx",
+          "size": 7216
         }
       }
     },
